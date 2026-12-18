@@ -1,0 +1,24 @@
+{
+  "name": "cleopatra-shorts-1080x1920",
+  "version": "2.0.0",
+  "private": true,
+  "description": "1080x1920 (30fps) Remotion Shorts upgrade: 8-viseme lip-sync, pose-to-pose acting, dialogue vs inner monologue split, 4-track audio mix, speaker-coded captions",
+  "scripts": {
+    "dev": "..\\cleopatra_vespera\\node_modules\\.bin\\remotion.cmd studio src/index.ts",
+    "build": "..\\cleopatra_vespera\\node_modules\\.bin\\remotion.cmd bundle src/index.ts",
+    "typecheck": "..\\cleopatra_vespera\\node_modules\\.bin\\tsc.cmd --noEmit -p tsconfig.json",
+    "render": "..\\cleopatra_vespera\\node_modules\\.bin\\remotion.cmd render src/index.ts CleopatraShorts1080x1920 output/cleopatra_shorts_1080x1920.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.280",
+    "@remotion/media-utils": "^4.0.280",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.7.2"
+  }
+}

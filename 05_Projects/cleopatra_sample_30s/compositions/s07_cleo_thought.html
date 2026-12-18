@@ -1,0 +1,58 @@
+<template>
+  <style>
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  #root { position: absolute; inset: 0; overflow: hidden; background: #090707; font-family: 'Inter', sans-serif; }
+  .stage-clip { position: absolute; inset: 0; overflow: hidden; }
+  .cam-stage { position: absolute; inset: 0; transform-origin: center center; }
+  .plate-img { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; display: block; }
+  .rig-overlay { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; }
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(10,6,6,0) 54%, rgba(7,4,4,0.68) 100%); pointer-events: none; }
+  .ember { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle, rgba(255,214,130,0.92) 0%, rgba(226,130,45,0) 72%); pointer-events: none; }
+  .nameplate {
+    position: absolute; left: 64px; top: 96px;
+    border-left: 4px solid #d4a64a; padding: 10px 22px;
+    background: linear-gradient(90deg, rgba(12,9,8,0.86) 0%, rgba(12,9,8,0.16) 100%);
+    pointer-events: none;
+  }
+  .tag-main { font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; letter-spacing: 0.12em; color: #f5e2ba; line-height: 1.15; }
+  .tag-sub { font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: 0.14em; color: #d4a64a; margin-top: 4px; }
+
+
+  </style>
+  <div id="root" data-composition-id="s07_cleo_thought" data-start="15.050" data-duration="2.050" data-width="1920" data-height="1080">
+    <div class="stage-clip" data-layout-allow-overflow>
+      <div id="cam-07" class="cam-stage">
+        <img class="plate-img" src="assets/images/plate_03_cleopatra_react.jpg" alt="Cleopatra reaction" />
+        <svg class="rig-overlay" data-layout-ignore viewBox="0 0 1920 1080" width="1920" height="1080" aria-hidden="true"><defs><radialGradient id="r07-skin-blend" cx="50%" cy="42%" r="52%"><stop offset="0%" stop-color="#aa5e49" stop-opacity="0.88" /><stop offset="55%" stop-color="#aa5e49" stop-opacity="0.55" /><stop offset="100%" stop-color="#aa5e49" stop-opacity="0" /></radialGradient><radialGradient id="r07-eye-lid" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#a86a45" stop-opacity="0.98" /><stop offset="85%" stop-color="#431f1a" stop-opacity="0.92" /><stop offset="100%" stop-color="#a86a45" stop-opacity="0" /></radialGradient><radialGradient id="r07-royal-aura" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#c9953b" stop-opacity="0.28" /><stop offset="48%" stop-color="#7c4dff" stop-opacity="0.16" /><stop offset="100%" stop-color="#7c4dff" stop-opacity="0" /></radialGradient></defs><g id="r07-aura" opacity="0.48"><ellipse cx="1026.0" cy="575.1" rx="567.4" ry="658.3" fill="url(#r07-royal-aura)" /></g><g id="r07-blinks" opacity="0"><ellipse cx="994.2" cy="391.4" rx="42.7" ry="19.1" fill="url(#r07-eye-lid)" /><path d="M 955.1 393.4 Q 994.2 406.7 1033.3 393.4" stroke="#120908" stroke-width="3.2" fill="none" stroke-linecap="round" /><ellipse cx="1155.7" cy="400.0" rx="42.7" ry="19.1" fill="url(#r07-eye-lid)" /><path d="M 1116.6 402.0 Q 1155.7 415.3 1194.8 402.0" stroke="#120908" stroke-width="3.2" fill="none" stroke-linecap="round" /></g><g transform="translate(1064.7, 596.0) rotate(3.39)"><g id="r07-v-A" opacity="0"><path d="M -48.3 0 Q 0 3.9 48.3 0 Q 0 -1.7 -48.3 0 Z" fill="#190807" /><path d="M -51.7 0 Q -18.0 -10.1 0 -5.6 Q 18.0 -10.1 51.7 0 Q 0 1.7 -51.7 0 Z" fill="#572017" opacity="0.90" /><path d="M -43.8 1.1 Q 0 13.5 43.8 1.1 Q 0 2.8 -43.8 1.1 Z" fill="#b06857" opacity="0.94" /></g><g id="r07-v-B" opacity="0"><path d="M -45.0 -1.7 Q 0 -4.5 45.0 -1.7 Q 0 11.2 -45.0 -1.7 Z" fill="#190807" /><path d="M -31.5 -2.2 Q 0 -3.9 31.5 -2.2 L 27.0 3.4 Q 0 4.5 -27.0 3.4 Z" fill="#cab7a5" opacity="0.78" /><path d="M -51.7 0 Q -18.0 -11.8 0 -6.7 Q 18.0 -11.8 51.7 0 Q 0 -3.4 -51.7 0 Z" fill="#572017" opacity="0.90" /><path d="M -42.7 3.9 Q 0 16.9 42.7 3.9 Q 0 10.1 -42.7 3.9 Z" fill="#b06857" opacity="0.94" /></g><g id="r07-v-C" opacity="0"><ellipse cx="0" cy="6.7" rx="50.6" ry="20.2" fill="url(#r07-skin-blend)" /><path d="M -46.1 -1.7 Q 0 -5.6 46.1 -1.7 Q 30.3 18.0 0 19.1 Q -30.3 18.0 -46.1 -1.7 Z" fill="#190807" /><path d="M -23.6 14.1 Q 0 7.9 23.6 14.1 Q 0 18.5 -23.6 14.1 Z" fill="#6e2e28" opacity="0.86" /><path d="M -31.5 -3.4 Q 0 -5.1 31.5 -3.4 L 27.0 3.4 Q 0 4.5 -27.0 3.4 Z" fill="#cab7a5" opacity="0.78" /><path d="M -52.8 -0.6 Q -18.0 -12.9 0 -7.3 Q 18.0 -12.9 52.8 -0.6 Q 0 -4.5 -52.8 -0.6 Z" fill="#572017" opacity="0.90" /><path d="M -43.8 6.7 Q 0 25.9 43.8 6.7 Q 0 18.0 -43.8 6.7 Z" fill="#b06857" opacity="0.94" /></g><g id="r07-v-D" opacity="0"><ellipse cx="0" cy="6.7" rx="50.6" ry="24.7" fill="url(#r07-skin-blend)" /><path d="M -45.0 -2.2 Q 0 -6.7 45.0 -2.2 Q 31.5 25.9 0 27.5 Q -31.5 25.9 -45.0 -2.2 Z" fill="#190807" /><path d="M -25.9 19.1 Q 0 11.2 25.9 19.1 Q 0 26.4 -25.9 19.1 Z" fill="#6e2e28" opacity="0.86" /><path d="M -31.5 -3.9 Q 0 -6.2 31.5 -3.9 L 27.0 3.4 Q 0 5.1 -27.0 3.4 Z" fill="#cab7a5" opacity="0.78" /><path d="M -51.7 -1.1 Q -18.0 -13.5 0 -7.9 Q 18.0 -13.5 51.7 -1.1 Q 0 -5.6 -51.7 -1.1 Z" fill="#572017" opacity="0.90" /><path d="M -41.6 10.1 Q 0 33.7 41.6 10.1 Q 0 25.9 -41.6 10.1 Z" fill="#b06857" opacity="0.94" /></g><g id="r07-v-E" opacity="0"><ellipse cx="0" cy="6.7" rx="47.2" ry="19.1" fill="url(#r07-skin-blend)" /><path d="M -33.7 0.6 Q 0 -5.6 33.7 0.6 Q 27.0 14.6 0 15.7 Q -27.0 14.6 -33.7 0.6 Z" fill="#190807" /><path d="M -19.1 11.2 Q 0 6.7 19.1 11.2 Q 0 14.6 -19.1 11.2 Z" fill="#6e2e28" opacity="0.86" /><path d="M -42.7 0.6 Q -13.5 -10.1 0 -6.2 Q 13.5 -10.1 42.7 0.6 Q 0 -3.9 -42.7 0.6 Z" fill="#572017" opacity="0.90" /><path d="M -37.1 5.6 Q 0 20.2 37.1 5.6 Q 0 13.5 -37.1 5.6 Z" fill="#b06857" opacity="0.94" /></g><g id="r07-v-F" opacity="0"><path d="M -24.7 1.1 Q 0 -4.5 24.7 1.1 Q 20.2 11.2 0 12.4 Q -20.2 11.2 -24.7 1.1 Z" fill="#190807" /><path d="M -36.0 1.1 Q 0 -9.0 36.0 1.1 Q 0 -2.8 -36.0 1.1 Z" fill="#572017" opacity="0.90" /><path d="M -31.5 4.5 Q 0 18.0 31.5 4.5 Q 0 11.2 -31.5 4.5 Z" fill="#b06857" opacity="0.94" /></g><g id="r07-v-G" opacity="0"><path d="M -41.6 -0.6 Q 0 -3.9 41.6 -0.6 Q 0 7.9 -41.6 -0.6 Z" fill="#190807" /><path d="M -29.2 -1.7 L 29.2 -1.7 L 25.9 4.5 Q 0 5.6 -25.9 4.5 Z" fill="#cab7a5" opacity="0.78" /><path d="M -49.5 -0.6 Q -15.7 -11.2 0 -6.7 Q 15.7 -11.2 49.5 -0.6 Q 0 -3.4 -49.5 -0.6 Z" fill="#572017" opacity="0.90" /><path d="M -41.6 2.8 Q 0 15.7 41.6 2.8 Q 0 7.3 -41.6 2.8 Z" fill="#b06857" opacity="0.94" /></g><g id="r07-v-H" opacity="0"><ellipse cx="0" cy="6.7" rx="49.5" ry="19.1" fill="url(#r07-skin-blend)" /><path d="M -42.7 -1.1 Q 0 -5.6 42.7 -1.1 Q 28.1 16.9 0 18.0 Q -28.1 16.9 -42.7 -1.1 Z" fill="#190807" /><path d="M -22.5 12.4 Q 0 1.7 22.5 12.4 Q 0 16.9 -22.5 12.4 Z" fill="#6e2e28" opacity="0.86" /><path d="M -29.2 -2.8 Q 0 -3.9 29.2 -2.8 L 24.7 2.8 Q 0 3.9 -24.7 2.8 Z" fill="#cab7a5" opacity="0.78" /><path d="M -50.6 0 Q -16.9 -11.8 0 -6.7 Q 16.9 -11.8 50.6 0 Q 0 -3.9 -50.6 0 Z" fill="#572017" opacity="0.90" /><path d="M -41.6 5.6 Q 0 23.6 41.6 5.6 Q 0 16.9 -41.6 5.6 Z" fill="#b06857" opacity="0.94" /></g></g></svg>
+      </div>
+    </div>
+    <div class="vignette" data-layout-ignore></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    function bindRig(tl, uid, cues, blinks) {
+      const seen = {};
+      for (const [val, t0, t1] of cues) {
+        const sel = "#" + uid + "-v-" + val;
+        const fi = Math.min(0.025, (t1 - t0) * 0.35);
+        const fo = Math.min(0.028, (t1 - t0) * 0.35);
+        const first = !seen[sel];
+        seen[sel] = true;
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: fi, ease: "none", immediateRender: first }, t0);
+        tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: fo, ease: "none", immediateRender: false }, Math.max(t0 + fi, t1 - fo));
+      }
+      blinks.forEach((bt, i) => {
+        const sel = "#" + uid + "-blinks";
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "power2.in", immediateRender: i === 0 }, bt);
+        tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: 0.10, ease: "power2.out", immediateRender: false }, bt + 0.10);
+      });
+    }
+
+    tl.fromTo("#cam-07", { scale: 1.05, x: -10, y: 4 }, { scale: 1.11, x: 8, y: -4, duration: 2.05, ease: "sine.inOut" }, 0);
+    bindRig(tl, "r07", [["B", 0.2, 0.28], ["C", 0.28, 0.42], ["B", 0.42, 0.49], ["C", 0.49, 0.63], ["E", 0.63, 0.77], ["F", 0.77, 0.84], ["B", 0.84, 1.12], ["C", 1.12, 1.26], ["B", 1.26, 1.54], ["C", 1.54, 1.61], ["B", 1.61, 2.03]], [0.95]);
+    window.__timelines["s07_cleo_thought"] = tl;
+    tl.seek(0);
+  </script>
+</template>

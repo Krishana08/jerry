@@ -1,0 +1,1250 @@
+{
+  "fps": 30,
+  "durationSec": 30.0,
+  "tracks": {
+    "VO_Dialogue": "assets/audio/VO_Dialogue.wav",
+    "VO_InnerMonologue": "assets/audio/VO_InnerMonologue.wav",
+    "SFX_Ambience": "assets/audio/SFX_Ambience.wav",
+    "Music_Score": "assets/audio/Music_Score.wav"
+  },
+  "lines": [
+    {
+      "id": "line_01",
+      "speaker": "cleopatra",
+      "type": "inner_monologue",
+      "startSec": 1.15,
+      "endSec": 6.19,
+      "durationSec": 5.04,
+      "text": "Three hundred years before Alexandria fell, I woke inside Pella's poisoned feast.",
+      "mouthCues": [
+        {
+          "startSec": 1.15,
+          "endSec": 1.16,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        },
+        {
+          "startSec": 1.16,
+          "endSec": 1.34,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 1.34,
+          "endSec": 1.48,
+          "rhubarb": "D",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 1.48,
+          "endSec": 1.69,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 1.69,
+          "endSec": 1.83,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 1.83,
+          "endSec": 1.97,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 1.97,
+          "endSec": 2.18,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 2.18,
+          "endSec": 2.25,
+          "rhubarb": "G",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 2.25,
+          "endSec": 2.32,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 2.32,
+          "endSec": 2.39,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 2.39,
+          "endSec": 2.46,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 2.46,
+          "endSec": 2.53,
+          "rhubarb": "H",
+          "viseme": "E"
+        },
+        {
+          "startSec": 2.53,
+          "endSec": 2.67,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 2.67,
+          "endSec": 2.74,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 2.74,
+          "endSec": 2.95,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 2.95,
+          "endSec": 3.02,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 3.02,
+          "endSec": 3.09,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 3.09,
+          "endSec": 3.23,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 3.23,
+          "endSec": 3.44,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 3.44,
+          "endSec": 3.73,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 3.73,
+          "endSec": 3.77,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 3.77,
+          "endSec": 3.81,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 3.81,
+          "endSec": 3.88,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 3.88,
+          "endSec": 3.95,
+          "rhubarb": "F",
+          "viseme": "U"
+        },
+        {
+          "startSec": 3.95,
+          "endSec": 4.02,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 4.02,
+          "endSec": 4.37,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 4.37,
+          "endSec": 4.47,
+          "rhubarb": "D",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 4.47,
+          "endSec": 4.51,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 4.51,
+          "endSec": 4.63,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 4.63,
+          "endSec": 4.81,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 4.81,
+          "endSec": 5.16,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 5.16,
+          "endSec": 5.23,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 5.23,
+          "endSec": 5.58,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 5.58,
+          "endSec": 5.65,
+          "rhubarb": "G",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 5.65,
+          "endSec": 6.14,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 6.14,
+          "endSec": 6.19,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        }
+      ],
+      "captionChunks": [
+        {
+          "text": "Three hundred years",
+          "startSec": 1.16,
+          "endSec": 2.373
+        },
+        {
+          "text": "before Alexandria fell,",
+          "startSec": 2.373,
+          "endSec": 3.842
+        },
+        {
+          "text": "I woke inside",
+          "startSec": 3.842,
+          "endSec": 4.672
+        },
+        {
+          "text": "Pella's poisoned feast.",
+          "startSec": 4.672,
+          "endSec": 6.19
+        }
+      ]
+    },
+    {
+      "id": "line_02",
+      "speaker": "cleopatra",
+      "type": "inner_monologue",
+      "startSec": 6.45,
+      "endSec": 11.085,
+      "durationSec": 4.635,
+      "text": "Here, Philip's courtiers watch every breath. One slip, and my bloodline ends.",
+      "mouthCues": [
+        {
+          "startSec": 6.45,
+          "endSec": 6.46,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        },
+        {
+          "startSec": 6.46,
+          "endSec": 6.58,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 6.58,
+          "endSec": 6.65,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 6.65,
+          "endSec": 6.79,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 6.79,
+          "endSec": 6.93,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 6.93,
+          "endSec": 7.01,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 7.01,
+          "endSec": 7.11,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 7.11,
+          "endSec": 7.32,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 7.32,
+          "endSec": 7.67,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 7.67,
+          "endSec": 7.74,
+          "rhubarb": "H",
+          "viseme": "E"
+        },
+        {
+          "startSec": 7.74,
+          "endSec": 7.88,
+          "rhubarb": "D",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 7.88,
+          "endSec": 7.95,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 7.95,
+          "endSec": 8.02,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 8.02,
+          "endSec": 8.09,
+          "rhubarb": "G",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 8.09,
+          "endSec": 8.16,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 8.16,
+          "endSec": 8.26,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 8.26,
+          "endSec": 8.34,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 8.34,
+          "endSec": 8.48,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 8.48,
+          "endSec": 8.55,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 8.55,
+          "endSec": 9.04,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        },
+        {
+          "startSec": 9.04,
+          "endSec": 9.19,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 9.19,
+          "endSec": 9.27,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 9.27,
+          "endSec": 9.42,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 9.42,
+          "endSec": 9.49,
+          "rhubarb": "H",
+          "viseme": "E"
+        },
+        {
+          "startSec": 9.49,
+          "endSec": 9.77,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 9.77,
+          "endSec": 9.85,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 9.85,
+          "endSec": 9.93,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 9.93,
+          "endSec": 10.07,
+          "rhubarb": "H",
+          "viseme": "E"
+        },
+        {
+          "startSec": 10.07,
+          "endSec": 10.21,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 10.21,
+          "endSec": 10.28,
+          "rhubarb": "H",
+          "viseme": "E"
+        },
+        {
+          "startSec": 10.28,
+          "endSec": 10.35,
+          "rhubarb": "D",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 10.35,
+          "endSec": 10.98,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 10.98,
+          "endSec": 11.08,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        }
+      ],
+      "captionChunks": [
+        {
+          "text": "Here, Philip's courtiers",
+          "startSec": 6.46,
+          "endSec": 7.926
+        },
+        {
+          "text": "watch every breath.",
+          "startSec": 7.926,
+          "endSec": 9.086
+        },
+        {
+          "text": "One slip,",
+          "startSec": 9.086,
+          "endSec": 9.636
+        },
+        {
+          "text": "and my bloodline ends.",
+          "startSec": 9.636,
+          "endSec": 11.03
+        }
+      ]
+    },
+    {
+      "id": "line_03",
+      "speaker": "philip",
+      "type": "dialogue",
+      "startSec": 11.2,
+      "endSec": 14.765,
+      "durationSec": 3.565,
+      "text": "You have an Egyptian tongue, Vespera. Who sent you to my table?",
+      "mouthCues": [
+        {
+          "startSec": 11.2,
+          "endSec": 11.34,
+          "rhubarb": "F",
+          "viseme": "U"
+        },
+        {
+          "startSec": 11.34,
+          "endSec": 11.41,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 11.41,
+          "endSec": 11.49,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 11.49,
+          "endSec": 11.83,
+          "rhubarb": "B",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 11.83,
+          "endSec": 11.91,
+          "rhubarb": "A",
+          "viseme": "E"
+        },
+        {
+          "startSec": 11.91,
+          "endSec": 12.21,
+          "rhubarb": "B",
+          "viseme": "E"
+        },
+        {
+          "startSec": 12.21,
+          "endSec": 12.35,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 12.35,
+          "endSec": 12.56,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 12.56,
+          "endSec": 12.65,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 12.65,
+          "endSec": 12.83,
+          "rhubarb": "C",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 12.83,
+          "endSec": 12.96,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 12.96,
+          "endSec": 13.2,
+          "rhubarb": "B",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 13.2,
+          "endSec": 13.51,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        },
+        {
+          "startSec": 13.51,
+          "endSec": 13.58,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 13.58,
+          "endSec": 13.65,
+          "rhubarb": "F",
+          "viseme": "U"
+        },
+        {
+          "startSec": 13.65,
+          "endSec": 13.72,
+          "rhubarb": "B",
+          "viseme": "E"
+        },
+        {
+          "startSec": 13.72,
+          "endSec": 13.86,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 13.86,
+          "endSec": 14.07,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 14.07,
+          "endSec": 14.15,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 14.15,
+          "endSec": 14.41,
+          "rhubarb": "C",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 14.41,
+          "endSec": 14.56,
+          "rhubarb": "A",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 14.56,
+          "endSec": 14.75,
+          "rhubarb": "B",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 14.75,
+          "endSec": 14.76,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        }
+      ],
+      "captionChunks": [
+        {
+          "text": "You have an",
+          "startSec": 11.2,
+          "endSec": 11.88
+        },
+        {
+          "text": "Egyptian tongue, Vespera.",
+          "startSec": 11.88,
+          "endSec": 13.2
+        },
+        {
+          "text": "Who sent you",
+          "startSec": 13.5,
+          "endSec": 14.07
+        },
+        {
+          "text": "to my table?",
+          "startSec": 14.07,
+          "endSec": 14.8
+        }
+      ]
+    },
+    {
+      "id": "line_04",
+      "speaker": "cleopatra",
+      "type": "inner_monologue",
+      "startSec": 15.2,
+      "endSec": 18.377,
+      "durationSec": 3.177,
+      "text": "He doesn't know he raised the dynasty that claims his crown.",
+      "mouthCues": [
+        {
+          "startSec": 15.2,
+          "endSec": 15.21,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        },
+        {
+          "startSec": 15.21,
+          "endSec": 15.29,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 15.29,
+          "endSec": 15.64,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 15.64,
+          "endSec": 15.78,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 15.78,
+          "endSec": 16.06,
+          "rhubarb": "F",
+          "viseme": "U"
+        },
+        {
+          "startSec": 16.06,
+          "endSec": 16.13,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 16.13,
+          "endSec": 16.2,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 16.2,
+          "endSec": 16.48,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 16.48,
+          "endSec": 16.69,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 16.69,
+          "endSec": 17.11,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 17.11,
+          "endSec": 17.25,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 17.25,
+          "endSec": 17.32,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 17.32,
+          "endSec": 17.39,
+          "rhubarb": "G",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 17.39,
+          "endSec": 17.46,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 17.46,
+          "endSec": 17.95,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 17.95,
+          "endSec": 18.02,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 18.02,
+          "endSec": 18.09,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 18.09,
+          "endSec": 18.3,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 18.3,
+          "endSec": 18.37,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        }
+      ],
+      "captionChunks": [
+        {
+          "text": "He doesn't know",
+          "startSec": 15.21,
+          "endSec": 16.009
+        },
+        {
+          "text": "he raised the dynasty",
+          "startSec": 16.009,
+          "endSec": 17.128
+        },
+        {
+          "text": "that claims his crown.",
+          "startSec": 17.128,
+          "endSec": 18.35
+        }
+      ]
+    },
+    {
+      "id": "line_05",
+      "speaker": "cleopatra",
+      "type": "dialogue",
+      "startSec": 18.85,
+      "endSec": 23.303,
+      "durationSec": 4.453,
+      "text": "Just a Macedonian exile, my King. Cleopatra never stepped foot here.",
+      "mouthCues": [
+        {
+          "startSec": 18.85,
+          "endSec": 18.96,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 18.96,
+          "endSec": 19.03,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 19.03,
+          "endSec": 19.17,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 19.17,
+          "endSec": 19.25,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 19.25,
+          "endSec": 19.39,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 19.39,
+          "endSec": 19.53,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 19.53,
+          "endSec": 19.6,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 19.6,
+          "endSec": 19.67,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 19.67,
+          "endSec": 19.74,
+          "rhubarb": "F",
+          "viseme": "U"
+        },
+        {
+          "startSec": 19.74,
+          "endSec": 20.09,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 20.09,
+          "endSec": 20.23,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 20.23,
+          "endSec": 20.3,
+          "rhubarb": "D",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 20.3,
+          "endSec": 20.37,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 20.37,
+          "endSec": 20.51,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 20.51,
+          "endSec": 20.6,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 20.6,
+          "endSec": 20.7,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 20.7,
+          "endSec": 20.84,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 20.84,
+          "endSec": 21.12,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 21.12,
+          "endSec": 21.52,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        },
+        {
+          "startSec": 21.52,
+          "endSec": 21.67,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 21.67,
+          "endSec": 21.75,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 21.75,
+          "endSec": 21.89,
+          "rhubarb": "D",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 21.89,
+          "endSec": 22.1,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 22.1,
+          "endSec": 22.31,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 22.31,
+          "endSec": 22.38,
+          "rhubarb": "G",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 22.38,
+          "endSec": 22.8,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 22.8,
+          "endSec": 22.87,
+          "rhubarb": "G",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 22.87,
+          "endSec": 22.94,
+          "rhubarb": "F",
+          "viseme": "U"
+        },
+        {
+          "startSec": 22.94,
+          "endSec": 23.01,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 23.01,
+          "endSec": 23.08,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 23.08,
+          "endSec": 23.22,
+          "rhubarb": "E",
+          "viseme": "O"
+        },
+        {
+          "startSec": 23.22,
+          "endSec": 23.29,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 23.29,
+          "endSec": 23.3,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        }
+      ],
+      "captionChunks": [
+        {
+          "text": "Just a Macedonian",
+          "startSec": 18.85,
+          "endSec": 20.011
+        },
+        {
+          "text": "exile, my King.",
+          "startSec": 20.011,
+          "endSec": 21.036
+        },
+        {
+          "text": "Cleopatra never",
+          "startSec": 21.036,
+          "endSec": 22.06
+        },
+        {
+          "text": "stepped foot here.",
+          "startSec": 22.06,
+          "endSec": 23.34
+        }
+      ]
+    },
+    {
+      "id": "line_06a",
+      "speaker": "cleopatra",
+      "type": "inner_monologue",
+      "startSec": 23.38,
+      "endSec": 24.637,
+      "durationSec": 1.257,
+      "text": "Let Philip drink.",
+      "mouthCues": [
+        {
+          "startSec": 23.38,
+          "endSec": 23.43,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 23.43,
+          "endSec": 23.48,
+          "rhubarb": "H",
+          "viseme": "E"
+        },
+        {
+          "startSec": 23.48,
+          "endSec": 23.62,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 23.62,
+          "endSec": 23.69,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 23.69,
+          "endSec": 23.76,
+          "rhubarb": "G",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 23.76,
+          "endSec": 23.83,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 23.83,
+          "endSec": 24.53,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 24.53,
+          "endSec": 24.63,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        }
+      ],
+      "captionChunks": [
+        {
+          "text": "Let Philip drink.",
+          "startSec": 23.38,
+          "endSec": 24.58
+        }
+      ]
+    },
+    {
+      "id": "line_06b",
+      "speaker": "cleopatra",
+      "type": "dialogue",
+      "startSec": 24.72,
+      "endSec": 27.755,
+      "durationSec": 3.035,
+      "text": "Tonight, history forgets his heir, and learns my name.",
+      "mouthCues": [
+        {
+          "startSec": 24.72,
+          "endSec": 24.86,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 24.86,
+          "endSec": 25.0,
+          "rhubarb": "D",
+          "viseme": "A_I"
+        },
+        {
+          "startSec": 25.0,
+          "endSec": 25.56,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 25.56,
+          "endSec": 25.63,
+          "rhubarb": "G",
+          "viseme": "F_V"
+        },
+        {
+          "startSec": 25.63,
+          "endSec": 25.77,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 25.77,
+          "endSec": 26.05,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 26.05,
+          "endSec": 26.12,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 26.12,
+          "endSec": 26.19,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 26.19,
+          "endSec": 26.27,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 26.27,
+          "endSec": 26.46,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 26.46,
+          "endSec": 26.65,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        },
+        {
+          "startSec": 26.65,
+          "endSec": 26.71,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 26.71,
+          "endSec": 26.83,
+          "rhubarb": "H",
+          "viseme": "E"
+        },
+        {
+          "startSec": 26.83,
+          "endSec": 27.04,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 27.04,
+          "endSec": 27.11,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 27.11,
+          "endSec": 27.19,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 27.19,
+          "endSec": 27.45,
+          "rhubarb": "C",
+          "viseme": "E"
+        },
+        {
+          "startSec": 27.45,
+          "endSec": 27.59,
+          "rhubarb": "B",
+          "viseme": "Smirk_Teeth"
+        },
+        {
+          "startSec": 27.59,
+          "endSec": 27.74,
+          "rhubarb": "A",
+          "viseme": "M_B_P"
+        },
+        {
+          "startSec": 27.74,
+          "endSec": 27.75,
+          "rhubarb": "X",
+          "viseme": "Rest"
+        }
+      ],
+      "captionChunks": [
+        {
+          "text": "Tonight, history",
+          "startSec": 24.72,
+          "endSec": 25.649
+        },
+        {
+          "text": "forgets his heir,",
+          "startSec": 25.649,
+          "endSec": 26.637
+        },
+        {
+          "text": "and learns my name.",
+          "startSec": 26.637,
+          "endSec": 27.79
+        }
+      ]
+    }
+  ]
+}

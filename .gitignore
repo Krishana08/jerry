@@ -1,0 +1,47 @@
+# Secrets & local environment
+.env
+**/.env
+!**/.env.example
+*.pem
+*.key
+
+# OS / editor noise
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Dependencies, build artifacts & caches
+node_modules/
+**/node_modules/
+**/__pycache__/
+*.pyc
+**/.remotion/
+**/.hyperframes/
+05_Projects/*/build/
+05_Projects/*/build_bundle/
+05_Projects/*/out/
+05_Projects/*/output/
+05_Projects/*/tmp_*/
+05_Projects/*/qa_*/
+
+# Heavy local binaries, ML models & research downloads
+tools/models/
+tools/rhubarb/
+research/
+
+# Heavy media & rendered audio/video assets (lightweight code/scripts repo)
+04_Assets/
+05_Projects/*/public/
+05_Projects/*/assets/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.aac
+*.ogg
+*.onnx
+*.zip
+*.tar.gz

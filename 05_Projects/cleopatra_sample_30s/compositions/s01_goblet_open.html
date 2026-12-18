@@ -1,0 +1,58 @@
+<template>
+  <style>
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  #root { position: absolute; inset: 0; overflow: hidden; background: #090707; font-family: 'Inter', sans-serif; }
+  .stage-clip { position: absolute; inset: 0; overflow: hidden; }
+  .cam-stage { position: absolute; inset: 0; transform-origin: center center; }
+  .plate-img { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; display: block; }
+  .rig-overlay { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; }
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(10,6,6,0) 54%, rgba(7,4,4,0.68) 100%); pointer-events: none; }
+  .ember { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle, rgba(255,214,130,0.92) 0%, rgba(226,130,45,0) 72%); pointer-events: none; }
+  .nameplate {
+    position: absolute; left: 64px; top: 96px;
+    border-left: 4px solid #d4a64a; padding: 10px 22px;
+    background: linear-gradient(90deg, rgba(12,9,8,0.86) 0%, rgba(12,9,8,0.16) 100%);
+    pointer-events: none;
+  }
+  .tag-main { font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; letter-spacing: 0.12em; color: #f5e2ba; line-height: 1.15; }
+  .tag-sub { font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: 0.14em; color: #d4a64a; margin-top: 4px; }
+
+
+  </style>
+  <div id="root" data-composition-id="s01_goblet_open" data-start="0.000" data-duration="1.800" data-width="1920" data-height="1080">
+    <div class="stage-clip" data-layout-allow-overflow>
+      <div id="cam-01" class="cam-stage">
+        <img class="plate-img" src="assets/images/plate_05_macro_goblet.jpg" alt="Wine goblet and map" />
+      </div>
+      <div id="emb-01" class="ember" data-layout-ignore></div>
+    </div>
+    <div class="vignette" data-layout-ignore></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    function bindRig(tl, uid, cues, blinks) {
+      const seen = {};
+      for (const [val, t0, t1] of cues) {
+        const sel = "#" + uid + "-v-" + val;
+        const fi = Math.min(0.025, (t1 - t0) * 0.35);
+        const fo = Math.min(0.028, (t1 - t0) * 0.35);
+        const first = !seen[sel];
+        seen[sel] = true;
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: fi, ease: "none", immediateRender: first }, t0);
+        tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: fo, ease: "none", immediateRender: false }, Math.max(t0 + fi, t1 - fo));
+      }
+      blinks.forEach((bt, i) => {
+        const sel = "#" + uid + "-blinks";
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "power2.in", immediateRender: i === 0 }, bt);
+        tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: 0.10, ease: "power2.out", immediateRender: false }, bt + 0.10);
+      });
+    }
+
+    tl.fromTo("#cam-01", { scale: 1.05, x: 24, y: 10 }, { scale: 1.15, x: -16, y: -6, duration: 1.80, ease: "sine.inOut" }, 0);
+    tl.fromTo("#emb-01", { x: 340, y: 880, opacity: 0.35 }, { x: 400, y: 380, opacity: 0.72, duration: 1.80, ease: "none" }, 0);
+    window.__timelines["s01_goblet_open"] = tl;
+    tl.seek(0);
+  </script>
+</template>

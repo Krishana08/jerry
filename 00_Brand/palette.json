@@ -1,0 +1,37 @@
+{
+  "brandName": "Fractured Atlas",
+  "tagline": "History, broken at the hinge.",
+  "format": {
+    "aspectRatio": "16:9",
+    "resolution": "1920x1080",
+    "targetLengthMinutes": [8, 12],
+    "targetWordCount": [1300, 1700],
+    "chaptersPerEpisode": [4, 5]
+  },
+  "colors": {
+    "obsidianBlack": "#0D0F12",
+    "charcoalSlate": "#1B2028",
+    "agedGold": "#D4AF37",
+    "mutedBronze": "#7A632A",
+    "warmParchment": "#EAE3D2",
+    "ashGray": "#9CA3AF"
+  },
+  "typography": {
+    "display": {
+      "primary": "Cinzel",
+      "fallback": "Playfair Display",
+      "usage": "Episode titles, chapter cards, historical year stamps"
+    },
+    "body": {
+      "primary": "Inter",
+      "fallback": "system-ui",
+      "usage": "Map labels, callouts, citations, captions"
+    }
+  },
+  "audio": {
+    "voiceStyle": "Deep, measured baritone documentary narrator",
+    "targetLoudnessLUFS": -14,
+    "truePeakDB": -1.5,
+    "bgmDuckingDB": -20
+  }
+}

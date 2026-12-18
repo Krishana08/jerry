@@ -1,0 +1,194 @@
+{
+  "plate_02_cleopatra_speak.jpg": {
+    "file": "assets/images/plate_02_cleopatra_speak.jpg",
+    "character": "cleopatra",
+    "width": 1920,
+    "height": 1080,
+    "confidence": 0.9163,
+    "faceBox": {
+      "x": 0.4235,
+      "y": 0.2139,
+      "w": 0.1769,
+      "h": 0.4011
+    },
+    "eyes": {
+      "right": {
+        "cx": 939.7,
+        "cy": 393.6,
+        "w": 61.9,
+        "h": 29.7
+      },
+      "left": {
+        "cx": 1080.4,
+        "cy": 392.4,
+        "w": 61.9,
+        "h": 29.7
+      },
+      "angleDeg": -0.23
+    },
+    "mouth": {
+      "cx": 1009.1,
+      "cy": 571.0,
+      "leftX": 952.2,
+      "leftY": 554.1,
+      "rightX": 1066.1,
+      "rightY": 553.7,
+      "w": 113.9,
+      "h": 38.7,
+      "angleDeg": -0.23
+    },
+    "palette": {
+      "lipMid": "#6f372c",
+      "lipUpper": "#5c2319",
+      "lipLower": "#ae6753",
+      "lipEdge": "#391c16",
+      "chinSkin": "#a55a43",
+      "cheekSkin": "#986241",
+      "eyelidSkin": "#a56945"
+    }
+  },
+  "plate_03_cleopatra_react.jpg": {
+    "file": "assets/images/plate_03_cleopatra_react.jpg",
+    "character": "cleopatra",
+    "width": 1920,
+    "height": 1080,
+    "confidence": 0.9039,
+    "faceBox": {
+      "x": 0.4325,
+      "y": 0.2074,
+      "w": 0.2038,
+      "h": 0.4515
+    },
+    "eyes": {
+      "right": {
+        "cx": 994.2,
+        "cy": 391.4,
+        "w": 71.1,
+        "h": 34.1
+      },
+      "left": {
+        "cx": 1155.7,
+        "cy": 400.0,
+        "w": 71.1,
+        "h": 34.1
+      },
+      "angleDeg": 3.39
+    },
+    "mouth": {
+      "cx": 1064.7,
+      "cy": 596.0,
+      "leftX": 999.4,
+      "leftY": 579.9,
+      "rightX": 1130.0,
+      "rightY": 587.6,
+      "w": 130.6,
+      "h": 44.4,
+      "angleDeg": 3.39
+    },
+    "palette": {
+      "lipMid": "#813c32",
+      "lipUpper": "#572017",
+      "lipLower": "#b06857",
+      "lipEdge": "#431f1a",
+      "chinSkin": "#aa5e49",
+      "cheekSkin": "#9d6342",
+      "eyelidSkin": "#a86a45"
+    }
+  },
+  "plate_04_philip_speak.jpg": {
+    "file": "assets/images/plate_04_philip_speak.jpg",
+    "character": "king_philip_ii",
+    "width": 1920,
+    "height": 1080,
+    "confidence": 0.9005,
+    "faceBox": {
+      "x": 0.4264,
+      "y": 0.1836,
+      "w": 0.1568,
+      "h": 0.3856
+    },
+    "eyes": {
+      "right": {
+        "cx": 858.0,
+        "cy": 355.0,
+        "w": 54.4,
+        "h": 26.1
+      },
+      "left": {
+        "cx": 981.6,
+        "cy": 344.8,
+        "w": 54.4,
+        "h": 26.1
+      },
+      "angleDeg": -5.25
+    },
+    "mouth": {
+      "cx": 936.3,
+      "cy": 524.0,
+      "leftX": 885.2,
+      "leftY": 517.5,
+      "rightX": 987.5,
+      "rightY": 508.1,
+      "w": 102.3,
+      "h": 34.8,
+      "angleDeg": -5.25
+    },
+    "palette": {
+      "lipMid": "#65352b",
+      "lipUpper": "#4a231c",
+      "lipLower": "#a56b59",
+      "lipEdge": "#341b16",
+      "chinSkin": "#aa6e5c",
+      "cheekSkin": "#1e110e",
+      "eyelidSkin": "#bf8668"
+    }
+  },
+  "plate_06_cleopatra_climax.jpg": {
+    "file": "assets/images/plate_06_cleopatra_climax.jpg",
+    "character": "cleopatra",
+    "width": 1920,
+    "height": 1080,
+    "confidence": 0.9201,
+    "faceBox": {
+      "x": 0.301,
+      "y": 0.2382,
+      "w": 0.1761,
+      "h": 0.3864
+    },
+    "eyes": {
+      "right": {
+        "cx": 675.1,
+        "cy": 401.9,
+        "w": 63.1,
+        "h": 30.3
+      },
+      "left": {
+        "cx": 818.4,
+        "cy": 396.8,
+        "w": 63.1,
+        "h": 30.3
+      },
+      "angleDeg": -2.01
+    },
+    "mouth": {
+      "cx": 750.7,
+      "cy": 572.0,
+      "leftX": 692.1,
+      "leftY": 563.4,
+      "rightX": 809.4,
+      "rightY": 559.3,
+      "w": 117.4,
+      "h": 39.9,
+      "angleDeg": -2.01
+    },
+    "palette": {
+      "lipMid": "#45170d",
+      "lipUpper": "#5e2313",
+      "lipLower": "#994c38",
+      "lipEdge": "#230b06",
+      "chinSkin": "#a65941",
+      "cheekSkin": "#975c3e",
+      "eyelidSkin": "#ac714c"
+    }
+  }
+}

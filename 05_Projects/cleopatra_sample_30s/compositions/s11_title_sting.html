@@ -1,0 +1,72 @@
+<template>
+  <style>
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  #root { position: absolute; inset: 0; overflow: hidden; background: #090707; font-family: 'Inter', sans-serif; }
+  .stage-clip { position: absolute; inset: 0; overflow: hidden; }
+  .cam-stage { position: absolute; inset: 0; transform-origin: center center; }
+  .plate-img { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; display: block; }
+  .rig-overlay { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; }
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(10,6,6,0) 54%, rgba(7,4,4,0.68) 100%); pointer-events: none; }
+  .ember { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle, rgba(255,214,130,0.92) 0%, rgba(226,130,45,0) 72%); pointer-events: none; }
+  .nameplate {
+    position: absolute; left: 64px; top: 96px;
+    border-left: 4px solid #d4a64a; padding: 10px 22px;
+    background: linear-gradient(90deg, rgba(12,9,8,0.86) 0%, rgba(12,9,8,0.16) 100%);
+    pointer-events: none;
+  }
+  .tag-main { font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; letter-spacing: 0.12em; color: #f5e2ba; line-height: 1.15; }
+  .tag-sub { font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: 0.14em; color: #d4a64a; margin-top: 4px; }
+
+
+  #s11-sting {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 45%, #1d1410 0%, #090707 72%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  }
+  #s11-kicker { font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: 0.34em; color: #d4a64a; margin-bottom: 18px; }
+  #s11-title { font-family: 'Playfair Display', serif; font-size: 76px; font-weight: 700; letter-spacing: 0.08em; color: #f7ead0; line-height: 1.12; }
+  #s11-rule { width: 380px; height: 3px; background: linear-gradient(90deg, rgba(212,166,74,0), #d4a64a, rgba(212,166,74,0)); margin: 26px auto 24px; }
+  #s11-sub { font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: 0.16em; color: #cbb99e; }
+
+  </style>
+  <div id="root" data-composition-id="s11_title_sting" data-start="27.680" data-duration="2.320" data-width="1920" data-height="1080">
+    <div id="s11-sting">
+      <div id="s11-kicker">SECRETIVE HISTORY</div>
+      <div id="s11-title">CLEOPATRA IN MACEDONIA</div>
+      <div id="s11-rule"></div>
+      <div id="s11-sub">337 BC · SAMPLE</div>
+    </div>
+    <div class="vignette" data-layout-ignore></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    function bindRig(tl, uid, cues, blinks) {
+      const seen = {};
+      for (const [val, t0, t1] of cues) {
+        const sel = "#" + uid + "-v-" + val;
+        const fi = Math.min(0.025, (t1 - t0) * 0.35);
+        const fo = Math.min(0.028, (t1 - t0) * 0.35);
+        const first = !seen[sel];
+        seen[sel] = true;
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: fi, ease: "none", immediateRender: first }, t0);
+        tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: fo, ease: "none", immediateRender: false }, Math.max(t0 + fi, t1 - fo));
+      }
+      blinks.forEach((bt, i) => {
+        const sel = "#" + uid + "-blinks";
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "power2.in", immediateRender: i === 0 }, bt);
+        tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: 0.10, ease: "power2.out", immediateRender: false }, bt + 0.10);
+      });
+    }
+
+    tl.fromTo("#s11-sting", { opacity: 0 }, { opacity: 1, duration: 0.16, ease: "power3.out" }, 0);
+    tl.fromTo("#s11-kicker", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.22, ease: "power3.out" }, 0.04);
+    tl.fromTo("#s11-title", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out" }, 0.06);
+    tl.fromTo("#s11-title", { scale: 0.97 }, { scale: 1.02, duration: 2.10, ease: "power1.out" }, 0.06);
+    tl.fromTo("#s11-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.out" }, 0.08);
+    tl.fromTo("#s11-sub", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.26, ease: "power2.out" }, 0.14);
+    window.__timelines["s11_title_sting"] = tl;
+    tl.seek(0);
+  </script>
+</template>

@@ -1,0 +1,2974 @@
+{
+  "drive_root": "G:\\My Drive\\Cleopatra",
+  "public_dir": "drive_assets",
+  "total_assets": 90,
+  "total_images": 90,
+  "total_videos": 0,
+  "ignored_count": 5,
+  "by_extension": {
+    ".jpg": 90
+  },
+  "by_character": {
+    "young_prince_alexander": 3,
+    "pausanias": 6,
+    "cleopatra_vespera": 59,
+    "map": 3,
+    "guards": 1,
+    "young_king_alexander": 1,
+    "king_philip_ii": 11,
+    "princess_cleopatra": 2,
+    "cleopatra_eurydice": 2,
+    "queen_olympias": 1,
+    "vespera_and_olympias": 1
+  },
+  "by_scene_suitability": {
+    "scene_01": 28,
+    "scene_02": 18,
+    "scene_03": 34,
+    "scene_04": 33,
+    "scene_05": 13,
+    "scene_06": 16,
+    "scene_07": 16
+  },
+  "assets": [
+    {
+      "id": "alexander_steps_into_light_7185c27b",
+      "filename": "Alexander_steps_into_light_7185c27b.jpg",
+      "original_filename": "Alexander_steps_into_light_7185c27b.jpg",
+      "relative_path": "cleopatra/Alexander_steps_into_light_7185c27b.jpg",
+      "public_path": "drive_assets/cleopatra/Alexander_steps_into_light_7185c27b.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Alexander_steps_into_light_7185c27b.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 769989,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "young_prince_alexander",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "walking"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "alexander",
+        "steps",
+        "into",
+        "light",
+        "7185c27b"
+      ]
+    },
+    {
+      "id": "assassination_attempt_on_king_ph_8d119062",
+      "filename": "Assassination_attempt_on_King_Ph_8d119062.jpg",
+      "original_filename": "Assassination_attempt_on_King_Ph…_8d119062.jpg",
+      "relative_path": "cleopatra/Assassination_attempt_on_King_Ph_8d119062.jpg",
+      "public_path": "drive_assets/cleopatra/Assassination_attempt_on_King_Ph_8d119062.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Assassination_attempt_on_King_Ph…_8d119062.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3398400,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "pausanias",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "assassination",
+        "attempt",
+        "on",
+        "king",
+        "ph",
+        "8d119062"
+      ]
+    },
+    {
+      "id": "bodyguard_in_theater_commotion_17863d54",
+      "filename": "Bodyguard_in_theater_commotion_17863d54.jpg",
+      "original_filename": "Bodyguard_in_theater_commotion_17863d54.jpg",
+      "relative_path": "cleopatra/Bodyguard_in_theater_commotion_17863d54.jpg",
+      "public_path": "drive_assets/cleopatra/Bodyguard_in_theater_commotion_17863d54.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Bodyguard_in_theater_commotion_17863d54.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3433359,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "pausanias",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "theater"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "bodyguard",
+        "in",
+        "theater",
+        "commotion",
+        "17863d54"
+      ]
+    },
+    {
+      "id": "bodyguard_lunges_at_king_940b6da2",
+      "filename": "Bodyguard_lunges_at_king_940b6da2.jpg",
+      "original_filename": "Bodyguard_lunges_at_king_940b6da2.jpg",
+      "relative_path": "cleopatra/Bodyguard_lunges_at_king_940b6da2.jpg",
+      "public_path": "drive_assets/cleopatra/Bodyguard_lunges_at_king_940b6da2.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Bodyguard_lunges_at_king_940b6da2.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3380788,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "pausanias",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "bodyguard",
+        "lunges",
+        "at",
+        "king",
+        "940b6da2"
+      ]
+    },
+    {
+      "id": "bodyguard_lunges_toward_king_fe924177",
+      "filename": "Bodyguard_lunges_toward_king_fe924177.jpg",
+      "original_filename": "Bodyguard_lunges_toward_king_fe924177.jpg",
+      "relative_path": "cleopatra/Bodyguard_lunges_toward_king_fe924177.jpg",
+      "public_path": "drive_assets/cleopatra/Bodyguard_lunges_toward_king_fe924177.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Bodyguard_lunges_toward_king_fe924177.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 876169,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "pausanias",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "bodyguard",
+        "lunges",
+        "toward",
+        "king",
+        "fe924177"
+      ]
+    },
+    {
+      "id": "bodyguard_lunging_at_king_452de307",
+      "filename": "Bodyguard_lunging_at_king_452de307.jpg",
+      "original_filename": "Bodyguard_lunging_at_king_452de307.jpg",
+      "relative_path": "cleopatra/Bodyguard_lunging_at_king_452de307.jpg",
+      "public_path": "drive_assets/cleopatra/Bodyguard_lunging_at_king_452de307.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Bodyguard_lunging_at_king_452de307.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3253722,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "pausanias",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "bodyguard",
+        "lunging",
+        "at",
+        "king",
+        "452de307"
+      ]
+    },
+    {
+      "id": "bodyguard_stabbing_king_philip_ii_4cdad37b",
+      "filename": "Bodyguard_stabbing_King_Philip_II_4cdad37b.jpg",
+      "original_filename": "Bodyguard_stabbing_King_Philip_II_4cdad37b.jpg",
+      "relative_path": "cleopatra/Bodyguard_stabbing_King_Philip_II_4cdad37b.jpg",
+      "public_path": "drive_assets/cleopatra/Bodyguard_stabbing_King_Philip_II_4cdad37b.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Bodyguard_stabbing_King_Philip_II_4cdad37b.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3423256,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "pausanias",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "bodyguard",
+        "stabbing",
+        "king",
+        "philip",
+        "ii",
+        "4cdad37b"
+      ]
+    },
+    {
+      "id": "cleopatra_examining_glowing_gold_195ef42c",
+      "filename": "Cleopatra_examining_glowing_gold_195ef42c.jpg",
+      "original_filename": "Cleopatra_examining_glowing_gold…_195ef42c.jpg",
+      "relative_path": "cleopatra/Cleopatra_examining_glowing_gold_195ef42c.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_examining_glowing_gold_195ef42c.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_examining_glowing_gold…_195ef42c.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 847379,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "lineage"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "cleopatra",
+        "examining",
+        "glowing",
+        "gold",
+        "195ef42c"
+      ]
+    },
+    {
+      "id": "cleopatra_exploring_dark_stone_tomb_4adc4ee1",
+      "filename": "Cleopatra_exploring_dark_stone_tomb_4adc4ee1.jpg",
+      "original_filename": "Cleopatra_exploring_dark_stone_tomb_4adc4ee1.jpg",
+      "relative_path": "cleopatra/Cleopatra_exploring_dark_stone_tomb_4adc4ee1.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_exploring_dark_stone_tomb_4adc4ee1.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_exploring_dark_stone_tomb_4adc4ee1.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 748461,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "tomb"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "cleopatra",
+        "exploring",
+        "dark",
+        "stone",
+        "tomb",
+        "4adc4ee1"
+      ]
+    },
+    {
+      "id": "cleopatra_facing_olympias_in_sho_a7154b80",
+      "filename": "Cleopatra_facing_Olympias_in_sho_a7154b80.jpg",
+      "original_filename": "Cleopatra_facing_Olympias_in_sho…_a7154b80.jpg",
+      "relative_path": "cleopatra/Cleopatra_facing_Olympias_in_sho_a7154b80.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_facing_Olympias_in_sho_a7154b80.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_facing_Olympias_in_sho…_a7154b80.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2905011,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "confrontation"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "cleopatra",
+        "facing",
+        "olympias",
+        "in",
+        "sho",
+        "a7154b80"
+      ]
+    },
+    {
+      "id": "cleopatra_looking_at_lineage_thread_1662f62c",
+      "filename": "Cleopatra_looking_at_lineage_thread_1662f62c.jpg",
+      "original_filename": "Cleopatra_looking_at_lineage_thread_1662f62c.jpg",
+      "relative_path": "cleopatra/Cleopatra_looking_at_lineage_thread_1662f62c.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_looking_at_lineage_thread_1662f62c.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_looking_at_lineage_thread_1662f62c.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2997121,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "lineage"
+      ],
+      "scene_suitability": [
+        "scene_01"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "looking",
+        "at",
+        "lineage",
+        "thread",
+        "1662f62c"
+      ]
+    },
+    {
+      "id": "cleopatra_looking_grim_in_theater_b80bba04",
+      "filename": "Cleopatra_looking_grim_in_theater_b80bba04.jpg",
+      "original_filename": "Cleopatra_looking_grim_in_theater_b80bba04.jpg",
+      "relative_path": "cleopatra/Cleopatra_looking_grim_in_theater_b80bba04.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_looking_grim_in_theater_b80bba04.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_looking_grim_in_theater_b80bba04.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3154905,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "theater"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "cleopatra",
+        "looking",
+        "grim",
+        "in",
+        "theater",
+        "b80bba04"
+      ]
+    },
+    {
+      "id": "cleopatra_observing_broken_royal_64b6ccc4",
+      "filename": "Cleopatra_observing_broken_royal_64b6ccc4.jpg",
+      "original_filename": "Cleopatra_observing_broken_royal…_64b6ccc4.jpg",
+      "relative_path": "cleopatra/Cleopatra_observing_broken_royal_64b6ccc4.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_observing_broken_royal_64b6ccc4.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_observing_broken_royal…_64b6ccc4.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3063342,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "lineage"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "observing",
+        "broken",
+        "royal",
+        "64b6ccc4"
+      ]
+    },
+    {
+      "id": "cleopatra_observing_court_intrigue_a0127fa8",
+      "filename": "Cleopatra_observing_court_intrigue_a0127fa8.jpg",
+      "original_filename": "Cleopatra_observing_court_intrigue_a0127fa8.jpg",
+      "relative_path": "cleopatra/Cleopatra_observing_court_intrigue_a0127fa8.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_observing_court_intrigue_a0127fa8.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_observing_court_intrigue_a0127fa8.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2945141,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_03"
+      ],
+      "recommended_scene": "scene_03",
+      "keywords": [
+        "cleopatra",
+        "observing",
+        "court",
+        "intrigue",
+        "a0127fa8"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_amid_shadowy_3f627d5a",
+      "filename": "Cleopatra_speaking_amid_shadowy_3f627d5a.jpg",
+      "original_filename": "Cleopatra_speaking_amid_shadowy_…_3f627d5a.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_amid_shadowy_3f627d5a.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_amid_shadowy_3f627d5a.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_amid_shadowy_…_3f627d5a.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 857079,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_02",
+        "scene_03",
+        "scene_06",
+        "scene_07"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "amid",
+        "shadowy",
+        "3f627d5a"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_before_tomb_d_967b7aa6",
+      "filename": "Cleopatra_speaking_before_tomb_d_967b7aa6.jpg",
+      "original_filename": "Cleopatra_speaking_before_tomb_d…_967b7aa6.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_before_tomb_d_967b7aa6.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_before_tomb_d_967b7aa6.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_before_tomb_d…_967b7aa6.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 784879,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking",
+        "tomb"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "before",
+        "tomb",
+        "d",
+        "967b7aa6"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_beside_conque_8152c1f7",
+      "filename": "Cleopatra_speaking_beside_conque_8152c1f7.jpg",
+      "original_filename": "Cleopatra_speaking_beside_conque…_8152c1f7.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_beside_conque_8152c1f7.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_beside_conque_8152c1f7.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_beside_conque…_8152c1f7.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 676209,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_02",
+        "scene_03",
+        "scene_06",
+        "scene_07"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "beside",
+        "conque",
+        "8152c1f7"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_grimly_493abd4c",
+      "filename": "Cleopatra_speaking_grimly_493abd4c.jpg",
+      "original_filename": "Cleopatra_speaking_grimly_493abd4c.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_grimly_493abd4c.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_grimly_493abd4c.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_grimly_493abd4c.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2719232,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "grimly",
+        "493abd4c"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_in_palace_hall_33a42f3c",
+      "filename": "Cleopatra_speaking_in_palace_hall_33a42f3c.jpg",
+      "original_filename": "Cleopatra_speaking_in_palace_hall_33a42f3c.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_in_palace_hall_33a42f3c.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_in_palace_hall_33a42f3c.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_in_palace_hall_33a42f3c.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2778588,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_02",
+        "scene_03",
+        "scene_06",
+        "scene_07"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "in",
+        "palace",
+        "hall",
+        "33a42f3c"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_over_map_table_4232a601",
+      "filename": "Cleopatra_speaking_over_map_table_4232a601.jpg",
+      "original_filename": "Cleopatra_speaking_over_map_table_4232a601.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_over_map_table_4232a601.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_over_map_table_4232a601.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_over_map_table_4232a601.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2907204,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking",
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "over",
+        "map",
+        "table",
+        "4232a601"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_to_viewer_a18a6f7f",
+      "filename": "Cleopatra_speaking_to_viewer_a18a6f7f.jpg",
+      "original_filename": "Cleopatra_speaking_to_viewer_a18a6f7f.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_to_viewer_a18a6f7f.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_to_viewer_a18a6f7f.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_to_viewer_a18a6f7f.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 775705,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "to",
+        "viewer",
+        "a18a6f7f"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_with_calculat_6ff8d358",
+      "filename": "Cleopatra_speaking_with_calculat_6ff8d358.jpg",
+      "original_filename": "Cleopatra_speaking_with_calculat…_6ff8d358.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_with_calculat_6ff8d358.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_with_calculat_6ff8d358.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_with_calculat…_6ff8d358.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2609851,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_02",
+        "scene_03",
+        "scene_06",
+        "scene_07"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "with",
+        "calculat",
+        "6ff8d358"
+      ]
+    },
+    {
+      "id": "cleopatra_speaking_with_half-smirk_039f54ee",
+      "filename": "Cleopatra_speaking_with_half-smirk_039f54ee.jpg",
+      "original_filename": "Cleopatra_speaking_with_half-smirk_039f54ee.jpg",
+      "relative_path": "cleopatra/Cleopatra_speaking_with_half-smirk_039f54ee.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_speaking_with_half-smirk_039f54ee.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_speaking_with_half-smirk_039f54ee.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2493756,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_02",
+        "scene_03",
+        "scene_06",
+        "scene_07"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "speaking",
+        "with",
+        "half",
+        "smirk",
+        "039f54ee"
+      ]
+    },
+    {
+      "id": "cleopatra_standing_beside_parchm_2f0e98c9",
+      "filename": "Cleopatra_standing_beside_parchm_2f0e98c9.jpg",
+      "original_filename": "Cleopatra_standing_beside_parchm…_2f0e98c9.jpg",
+      "relative_path": "cleopatra/Cleopatra_standing_beside_parchm_2f0e98c9.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_standing_beside_parchm_2f0e98c9.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_standing_beside_parchm…_2f0e98c9.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2804431,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "standing",
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_01"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "standing",
+        "beside",
+        "parchm",
+        "2f0e98c9"
+      ]
+    },
+    {
+      "id": "cleopatra_turning_toward_palace_f287bd38",
+      "filename": "Cleopatra_turning_toward_palace_f287bd38.jpg",
+      "original_filename": "Cleopatra_turning_toward_palace_…_f287bd38.jpg",
+      "relative_path": "cleopatra/Cleopatra_turning_toward_palace_f287bd38.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_turning_toward_palace_f287bd38.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_turning_toward_palace_…_f287bd38.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2591184,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "walking",
+        "combat",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "turning",
+        "toward",
+        "palace",
+        "f287bd38"
+      ]
+    },
+    {
+      "id": "cleopatra_waking_in_stone_hall_7ed5e201",
+      "filename": "Cleopatra_waking_in_stone_hall_7ed5e201.jpg",
+      "original_filename": "Cleopatra_waking_in_stone_hall_7ed5e201.jpg",
+      "relative_path": "cleopatra/Cleopatra_waking_in_stone_hall_7ed5e201.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_waking_in_stone_hall_7ed5e201.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_waking_in_stone_hall_7ed5e201.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2934930,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "waking",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "waking",
+        "in",
+        "stone",
+        "hall",
+        "7ed5e201"
+      ]
+    },
+    {
+      "id": "cleopatra_walking_through_stone_32d8516e",
+      "filename": "Cleopatra_walking_through_stone_32d8516e.jpg",
+      "original_filename": "Cleopatra_walking_through_stone_…_32d8516e.jpg",
+      "relative_path": "cleopatra/Cleopatra_walking_through_stone_32d8516e.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_walking_through_stone_32d8516e.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_walking_through_stone_…_32d8516e.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2730686,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "walking"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "walking",
+        "through",
+        "stone",
+        "32d8516e"
+      ]
+    },
+    {
+      "id": "cleopatra_watches_banquet_chaos_3f48c395",
+      "filename": "Cleopatra_watches_banquet_chaos_3f48c395.jpg",
+      "original_filename": "Cleopatra_watches_banquet_chaos_3f48c395.jpg",
+      "relative_path": "cleopatra/Cleopatra_watches_banquet_chaos_3f48c395.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_watches_banquet_chaos_3f48c395.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_watches_banquet_chaos_3f48c395.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3298010,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "banquet"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "cleopatra",
+        "watches",
+        "banquet",
+        "chaos",
+        "3f48c395"
+      ]
+    },
+    {
+      "id": "cleopatra_watches_royal_wedding_1de68810",
+      "filename": "Cleopatra_watches_royal_wedding_1de68810.jpg",
+      "original_filename": "Cleopatra_watches_royal_wedding_…_1de68810.jpg",
+      "relative_path": "cleopatra/Cleopatra_watches_royal_wedding_1de68810.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_watches_royal_wedding_1de68810.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_watches_royal_wedding_…_1de68810.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3146365,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "wedding"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "watches",
+        "royal",
+        "wedding",
+        "1de68810"
+      ]
+    },
+    {
+      "id": "cleopatra_watching_palace_power_ae72fef7",
+      "filename": "Cleopatra_watching_palace_power_ae72fef7.jpg",
+      "original_filename": "Cleopatra_watching_palace_power_…_ae72fef7.jpg",
+      "relative_path": "cleopatra/Cleopatra_watching_palace_power_ae72fef7.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_watching_palace_power_ae72fef7.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_watching_palace_power_…_ae72fef7.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2986568,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_03"
+      ],
+      "recommended_scene": "scene_03",
+      "keywords": [
+        "cleopatra",
+        "watching",
+        "palace",
+        "power",
+        "ae72fef7"
+      ]
+    },
+    {
+      "id": "cleopatra_watching_wedding_at_th_e2d5bdf5",
+      "filename": "Cleopatra_watching_wedding_at_th_e2d5bdf5.jpg",
+      "original_filename": "Cleopatra_watching_wedding_at_th…_e2d5bdf5.jpg",
+      "relative_path": "cleopatra/Cleopatra_watching_wedding_at_th_e2d5bdf5.jpg",
+      "public_path": "drive_assets/cleopatra/Cleopatra_watching_wedding_at_th_e2d5bdf5.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Cleopatra_watching_wedding_at_th…_e2d5bdf5.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 894843,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "wedding"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "cleopatra",
+        "watching",
+        "wedding",
+        "at",
+        "th",
+        "e2d5bdf5"
+      ]
+    },
+    {
+      "id": "conquest_map_stretching_to_egypt_05464781",
+      "filename": "Conquest_map_stretching_to_Egypt_05464781.jpg",
+      "original_filename": "Conquest_map_stretching_to_Egypt_05464781.jpg",
+      "relative_path": "cleopatra/Conquest_map_stretching_to_Egypt_05464781.jpg",
+      "public_path": "drive_assets/cleopatra/Conquest_map_stretching_to_Egypt_05464781.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Conquest_map_stretching_to_Egypt_05464781.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 907585,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "map",
+      "has_aura": false,
+      "is_map": true,
+      "action_tags": [
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "conquest",
+        "map",
+        "stretching",
+        "to",
+        "egypt",
+        "05464781"
+      ]
+    },
+    {
+      "id": "guards_rushing_in_stone_theater_f049c2b9",
+      "filename": "Guards_rushing_in_stone_theater_f049c2b9.jpg",
+      "original_filename": "Guards_rushing_in_stone_theater_f049c2b9.jpg",
+      "relative_path": "cleopatra/Guards_rushing_in_stone_theater_f049c2b9.jpg",
+      "public_path": "drive_assets/cleopatra/Guards_rushing_in_stone_theater_f049c2b9.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Guards_rushing_in_stone_theater_f049c2b9.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 932964,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "guards",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "theater"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "guards",
+        "rushing",
+        "in",
+        "stone",
+        "theater",
+        "f049c2b9"
+      ]
+    },
+    {
+      "id": "image.png_de1ff68e",
+      "filename": "image.png_de1ff68e.jpg",
+      "original_filename": "image.png_de1ff68e.jpg",
+      "relative_path": "cleopatra/image.png_de1ff68e.jpg",
+      "public_path": "drive_assets/cleopatra/image.png_de1ff68e.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\image.png_de1ff68e.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 525416,
+      "width": 790,
+      "height": 1408,
+      "orientation": "portrait",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "portrait"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "image",
+        "png",
+        "de1ff68e"
+      ]
+    },
+    {
+      "id": "image_20261210150903",
+      "filename": "image_20261210150903.jpg",
+      "original_filename": "image_20261210150903.jpg",
+      "relative_path": "cleopatra/image_20261210150903.jpg",
+      "public_path": "drive_assets/cleopatra/image_20261210150903.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\image_20261210150903.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 607339,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "portrait"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "image",
+        "20261210150903"
+      ]
+    },
+    {
+      "id": "king_alexander_tracing_map_paths_08d81568",
+      "filename": "King_Alexander_tracing_map_paths_08d81568.jpg",
+      "original_filename": "King_Alexander_tracing_map_paths_08d81568.jpg",
+      "relative_path": "cleopatra/King_Alexander_tracing_map_paths_08d81568.jpg",
+      "public_path": "drive_assets/cleopatra/King_Alexander_tracing_map_paths_08d81568.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Alexander_tracing_map_paths_08d81568.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2846102,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "young_king_alexander",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "king",
+        "alexander",
+        "tracing",
+        "map",
+        "paths",
+        "08d81568"
+      ]
+    },
+    {
+      "id": "king_philip_drawing_sword_768797bb",
+      "filename": "King_Philip_drawing_sword_768797bb.jpg",
+      "original_filename": "King_Philip_drawing_sword_768797bb.jpg",
+      "relative_path": "cleopatra/King_Philip_drawing_sword_768797bb.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_drawing_sword_768797bb.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_drawing_sword_768797bb.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3392346,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "king",
+        "philip",
+        "drawing",
+        "sword",
+        "768797bb"
+      ]
+    },
+    {
+      "id": "king_philip_drawing_sword_in_585e83fc",
+      "filename": "King_Philip_drawing_sword_in_585e83fc.jpg",
+      "original_filename": "King_Philip_drawing_sword_in_585e83fc.jpg",
+      "relative_path": "cleopatra/King_Philip_drawing_sword_in_585e83fc.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_drawing_sword_in_585e83fc.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_drawing_sword_in_585e83fc.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3367334,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "king",
+        "philip",
+        "drawing",
+        "sword",
+        "in",
+        "585e83fc"
+      ]
+    },
+    {
+      "id": "king_philip_drawing_sword_lunging_c5600a8e",
+      "filename": "King_Philip_drawing_sword_lunging_c5600a8e.jpg",
+      "original_filename": "King_Philip_drawing_sword_lunging_c5600a8e.jpg",
+      "relative_path": "cleopatra/King_Philip_drawing_sword_lunging_c5600a8e.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_drawing_sword_lunging_c5600a8e.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_drawing_sword_lunging_c5600a8e.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3222011,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "king",
+        "philip",
+        "drawing",
+        "sword",
+        "lunging",
+        "c5600a8e"
+      ]
+    },
+    {
+      "id": "king_philip_holding_wine_goblet_41440616",
+      "filename": "King_Philip_holding_wine_goblet_41440616.jpg",
+      "original_filename": "King_Philip_holding_wine_goblet_41440616.jpg",
+      "relative_path": "cleopatra/King_Philip_holding_wine_goblet_41440616.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_holding_wine_goblet_41440616.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_holding_wine_goblet_41440616.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3097849,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "banquet"
+      ],
+      "scene_suitability": [
+        "scene_02",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "king",
+        "philip",
+        "holding",
+        "wine",
+        "goblet",
+        "41440616"
+      ]
+    },
+    {
+      "id": "king_philip_ii_drawing_sword_7c479250",
+      "filename": "King_Philip_II_drawing_sword_7c479250.jpg",
+      "original_filename": "King_Philip_II_drawing_sword_7c479250.jpg",
+      "relative_path": "cleopatra/King_Philip_II_drawing_sword_7c479250.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_II_drawing_sword_7c479250.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_II_drawing_sword_7c479250.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3431904,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "king",
+        "philip",
+        "ii",
+        "drawing",
+        "sword",
+        "7c479250"
+      ]
+    },
+    {
+      "id": "king_philip_ii_in_court_223998f8",
+      "filename": "King_Philip_II_in_court_223998f8.jpg",
+      "original_filename": "King_Philip_II_in_court_223998f8.jpg",
+      "relative_path": "cleopatra/King_Philip_II_in_court_223998f8.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_II_in_court_223998f8.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_II_in_court_223998f8.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3140094,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_02",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "king",
+        "philip",
+        "ii",
+        "in",
+        "court",
+        "223998f8"
+      ]
+    },
+    {
+      "id": "king_philip_ii_in_hall_777706a2",
+      "filename": "King_Philip_II_in_hall_777706a2.jpg",
+      "original_filename": "King_Philip_II_in_hall_777706a2.jpg",
+      "relative_path": "cleopatra/King_Philip_II_in_hall_777706a2.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_II_in_hall_777706a2.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_II_in_hall_777706a2.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3203146,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_02",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "king",
+        "philip",
+        "ii",
+        "in",
+        "hall",
+        "777706a2"
+      ]
+    },
+    {
+      "id": "king_philip_ii_walking_arena_c494150e",
+      "filename": "King_Philip_II_walking_arena_c494150e.jpg",
+      "original_filename": "King_Philip_II_walking_arena_c494150e.jpg",
+      "relative_path": "cleopatra/King_Philip_II_walking_arena_c494150e.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_II_walking_arena_c494150e.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_II_walking_arena_c494150e.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 810616,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "walking",
+        "theater"
+      ],
+      "scene_suitability": [
+        "scene_02",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "king",
+        "philip",
+        "ii",
+        "walking",
+        "arena",
+        "c494150e"
+      ]
+    },
+    {
+      "id": "king_philip_walking_in_theater_473083ae",
+      "filename": "King_Philip_walking_in_theater_473083ae.jpg",
+      "original_filename": "King_Philip_walking_in_theater_473083ae.jpg",
+      "relative_path": "cleopatra/King_Philip_walking_in_theater_473083ae.jpg",
+      "public_path": "drive_assets/cleopatra/King_Philip_walking_in_theater_473083ae.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_Philip_walking_in_theater_473083ae.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3277037,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "walking",
+        "theater"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "king",
+        "philip",
+        "walking",
+        "in",
+        "theater",
+        "473083ae"
+      ]
+    },
+    {
+      "id": "king_standing_in_court_hall_c6ff59b2",
+      "filename": "King_standing_in_court_hall_c6ff59b2.jpg",
+      "original_filename": "King_standing_in_court_hall_c6ff59b2.jpg",
+      "relative_path": "cleopatra/King_standing_in_court_hall_c6ff59b2.jpg",
+      "public_path": "drive_assets/cleopatra/King_standing_in_court_hall_c6ff59b2.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_standing_in_court_hall_c6ff59b2.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3250089,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "standing",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_02",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "king",
+        "standing",
+        "in",
+        "court",
+        "hall",
+        "c6ff59b2"
+      ]
+    },
+    {
+      "id": "king_walking_into_stone_theater_178d85c6",
+      "filename": "King_walking_into_stone_theater_178d85c6.jpg",
+      "original_filename": "King_walking_into_stone_theater_178d85c6.jpg",
+      "relative_path": "cleopatra/King_walking_into_stone_theater_178d85c6.jpg",
+      "public_path": "drive_assets/cleopatra/King_walking_into_stone_theater_178d85c6.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\King_walking_into_stone_theater_178d85c6.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3359943,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "king_philip_ii",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "walking",
+        "theater"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "king",
+        "walking",
+        "into",
+        "stone",
+        "theater",
+        "178d85c6"
+      ]
+    },
+    {
+      "id": "macedonian_princess_watching_cel_e860e2f6",
+      "filename": "Macedonian_princess_watching_cel_e860e2f6.jpg",
+      "original_filename": "Macedonian_princess_watching_cel…_e860e2f6.jpg",
+      "relative_path": "cleopatra/Macedonian_princess_watching_cel_e860e2f6.jpg",
+      "public_path": "drive_assets/cleopatra/Macedonian_princess_watching_cel_e860e2f6.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Macedonian_princess_watching_cel…_e860e2f6.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3298681,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "princess_cleopatra",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "watching"
+      ],
+      "scene_suitability": [
+        "scene_03"
+      ],
+      "recommended_scene": "scene_03",
+      "keywords": [
+        "macedonian",
+        "princess",
+        "watching",
+        "cel",
+        "e860e2f6"
+      ]
+    },
+    {
+      "id": "map_showing_macedonia_and_egypt_bc680428",
+      "filename": "Map_showing_Macedonia_and_Egypt_bc680428.jpg",
+      "original_filename": "Map_showing_Macedonia_and_Egypt_bc680428.jpg",
+      "relative_path": "cleopatra/Map_showing_Macedonia_and_Egypt_bc680428.jpg",
+      "public_path": "drive_assets/cleopatra/Map_showing_Macedonia_and_Egypt_bc680428.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Map_showing_Macedonia_and_Egypt_bc680428.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 850903,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "map",
+      "has_aura": false,
+      "is_map": true,
+      "action_tags": [
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_01"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "map",
+        "showing",
+        "macedonia",
+        "and",
+        "egypt",
+        "bc680428"
+      ]
+    },
+    {
+      "id": "noblewoman_in_pella_court_cadeec02",
+      "filename": "Noblewoman_in_Pella_court_cadeec02.jpg",
+      "original_filename": "Noblewoman_in_Pella_court_cadeec02.jpg",
+      "relative_path": "cleopatra/Noblewoman_in_Pella_court_cadeec02.jpg",
+      "public_path": "drive_assets/cleopatra/Noblewoman_in_Pella_court_cadeec02.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Noblewoman_in_Pella_court_cadeec02.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2746456,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_eurydice",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_03"
+      ],
+      "recommended_scene": "scene_03",
+      "keywords": [
+        "noblewoman",
+        "in",
+        "pella",
+        "court",
+        "cadeec02"
+      ]
+    },
+    {
+      "id": "noblewoman_reacts_to_banquet_con_a74a8db2",
+      "filename": "Noblewoman_reacts_to_banquet_con_a74a8db2.jpg",
+      "original_filename": "Noblewoman_reacts_to_banquet_con…_a74a8db2.jpg",
+      "relative_path": "cleopatra/Noblewoman_reacts_to_banquet_con_a74a8db2.jpg",
+      "public_path": "drive_assets/cleopatra/Noblewoman_reacts_to_banquet_con_a74a8db2.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Noblewoman_reacts_to_banquet_con…_a74a8db2.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3517959,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_eurydice",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "banquet"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "noblewoman",
+        "reacts",
+        "to",
+        "banquet",
+        "con",
+        "a74a8db2"
+      ]
+    },
+    {
+      "id": "prince_alexander_at_chaotic_banquet_31f1cf36",
+      "filename": "Prince_Alexander_at_chaotic_banquet_31f1cf36.jpg",
+      "original_filename": "Prince_Alexander_at_chaotic_banquet_31f1cf36.jpg",
+      "relative_path": "cleopatra/Prince_Alexander_at_chaotic_banquet_31f1cf36.jpg",
+      "public_path": "drive_assets/cleopatra/Prince_Alexander_at_chaotic_banquet_31f1cf36.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Prince_Alexander_at_chaotic_banquet_31f1cf36.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3278325,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "young_prince_alexander",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "banquet"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "prince",
+        "alexander",
+        "at",
+        "chaotic",
+        "banquet",
+        "31f1cf36"
+      ]
+    },
+    {
+      "id": "prince_alexander_stepping_forward_5be88c6e",
+      "filename": "Prince_Alexander_stepping_forward_5be88c6e.jpg",
+      "original_filename": "Prince_Alexander_stepping_forward_5be88c6e.jpg",
+      "relative_path": "cleopatra/Prince_Alexander_stepping_forward_5be88c6e.jpg",
+      "public_path": "drive_assets/cleopatra/Prince_Alexander_stepping_forward_5be88c6e.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Prince_Alexander_stepping_forward_5be88c6e.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2658520,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "young_prince_alexander",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "walking",
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "prince",
+        "alexander",
+        "stepping",
+        "forward",
+        "5be88c6e"
+      ]
+    },
+    {
+      "id": "princess_observing_royal_court_t_8d587b36",
+      "filename": "Princess_observing_royal_court_t_8d587b36.jpg",
+      "original_filename": "Princess_observing_royal_court_t…_8d587b36.jpg",
+      "relative_path": "cleopatra/Princess_observing_royal_court_t_8d587b36.jpg",
+      "public_path": "drive_assets/cleopatra/Princess_observing_royal_court_t_8d587b36.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Princess_observing_royal_court_t…_8d587b36.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2727517,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "princess_cleopatra",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_03"
+      ],
+      "recommended_scene": "scene_03",
+      "keywords": [
+        "princess",
+        "observing",
+        "royal",
+        "court",
+        "t",
+        "8d587b36"
+      ]
+    },
+    {
+      "id": "queen_at_tense_banquet_table_9140412e",
+      "filename": "Queen_at_tense_banquet_table_9140412e.jpg",
+      "original_filename": "Queen_at_tense_banquet_table_9140412e.jpg",
+      "relative_path": "cleopatra/Queen_at_tense_banquet_table_9140412e.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_at_tense_banquet_table_9140412e.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_at_tense_banquet_table_9140412e.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3042722,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "banquet"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "queen",
+        "at",
+        "tense",
+        "banquet",
+        "table",
+        "9140412e"
+      ]
+    },
+    {
+      "id": "queen_attending_wild_hunt_assembly_3fab3320",
+      "filename": "Queen_attending_wild_hunt_assembly_3fab3320.jpg",
+      "original_filename": "Queen_attending_wild_hunt_assembly_3fab3320.jpg",
+      "relative_path": "cleopatra/Queen_attending_wild_hunt_assembly_3fab3320.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_attending_wild_hunt_assembly_3fab3320.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_attending_wild_hunt_assembly_3fab3320.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3168087,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "portrait"
+      ],
+      "scene_suitability": [
+        "scene_02"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "queen",
+        "attending",
+        "wild",
+        "hunt",
+        "assembly",
+        "3fab3320"
+      ]
+    },
+    {
+      "id": "queen_cleopatra_watching_olympias_8cabe22d",
+      "filename": "Queen_Cleopatra_watching_Olympias_8cabe22d.jpg",
+      "original_filename": "Queen_Cleopatra_watching_Olympias_8cabe22d.jpg",
+      "relative_path": "cleopatra/Queen_Cleopatra_watching_Olympias_8cabe22d.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_Cleopatra_watching_Olympias_8cabe22d.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_Cleopatra_watching_Olympias_8cabe22d.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2650374,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "queen",
+        "cleopatra",
+        "watching",
+        "olympias",
+        "8cabe22d"
+      ]
+    },
+    {
+      "id": "queen_examining_map_table_90480567",
+      "filename": "Queen_examining_map_table_90480567.jpg",
+      "original_filename": "Queen_examining_map_table_90480567.jpg",
+      "relative_path": "cleopatra/Queen_examining_map_table_90480567.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_examining_map_table_90480567.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_examining_map_table_90480567.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 852654,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "queen",
+        "examining",
+        "map",
+        "table",
+        "90480567"
+      ]
+    },
+    {
+      "id": "queen_facing_peril_amid_purges_a720a1be",
+      "filename": "Queen_facing_peril_amid_purges_a720a1be.jpg",
+      "original_filename": "Queen_facing_peril_amid_purges_a720a1be.jpg",
+      "relative_path": "cleopatra/Queen_facing_peril_amid_purges_a720a1be.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_facing_peril_amid_purges_a720a1be.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_facing_peril_amid_purges_a720a1be.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 702630,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "confrontation"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "queen",
+        "facing",
+        "peril",
+        "amid",
+        "purges",
+        "a720a1be"
+      ]
+    },
+    {
+      "id": "queen_holding_goblet_at_banquet_1bb8a61e",
+      "filename": "Queen_holding_goblet_at_banquet_1bb8a61e.jpg",
+      "original_filename": "Queen_holding_goblet_at_banquet_1bb8a61e.jpg",
+      "relative_path": "cleopatra/Queen_holding_goblet_at_banquet_1bb8a61e.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_holding_goblet_at_banquet_1bb8a61e.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_holding_goblet_at_banquet_1bb8a61e.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3289445,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "banquet"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "queen",
+        "holding",
+        "goblet",
+        "at",
+        "banquet",
+        "1bb8a61e"
+      ]
+    },
+    {
+      "id": "queen_holding_strategic_stance_e1ac3112",
+      "filename": "Queen_holding_strategic_stance_e1ac3112.jpg",
+      "original_filename": "Queen_holding_strategic_stance_e1ac3112.jpg",
+      "relative_path": "cleopatra/Queen_holding_strategic_stance_e1ac3112.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_holding_strategic_stance_e1ac3112.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_holding_strategic_stance_e1ac3112.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2562099,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "standing"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "queen",
+        "holding",
+        "strategic",
+        "stance",
+        "e1ac3112"
+      ]
+    },
+    {
+      "id": "queen_holding_wine_goblet_9dab1484",
+      "filename": "Queen_holding_wine_goblet_9dab1484.jpg",
+      "original_filename": "Queen_holding_wine_goblet_9dab1484.jpg",
+      "relative_path": "cleopatra/Queen_holding_wine_goblet_9dab1484.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_holding_wine_goblet_9dab1484.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_holding_wine_goblet_9dab1484.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3276967,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "banquet"
+      ],
+      "scene_suitability": [
+        "scene_02",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "queen",
+        "holding",
+        "wine",
+        "goblet",
+        "9dab1484"
+      ]
+    },
+    {
+      "id": "queen_in_stone_hall_641feea7",
+      "filename": "Queen_in_stone_hall_641feea7.jpg",
+      "original_filename": "Queen_in_stone_hall_641feea7.jpg",
+      "relative_path": "cleopatra/Queen_in_stone_hall_641feea7.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_in_stone_hall_641feea7.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_in_stone_hall_641feea7.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3031374,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "queen",
+        "in",
+        "stone",
+        "hall",
+        "641feea7"
+      ]
+    },
+    {
+      "id": "queen_looking_over_terrain_fortress_0f3f9827",
+      "filename": "Queen_looking_over_terrain_fortress_0f3f9827.jpg",
+      "original_filename": "Queen_looking_over_terrain_fortress_0f3f9827.jpg",
+      "relative_path": "cleopatra/Queen_looking_over_terrain_fortress_0f3f9827.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_looking_over_terrain_fortress_0f3f9827.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_looking_over_terrain_fortress_0f3f9827.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2595465,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_02"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "queen",
+        "looking",
+        "over",
+        "terrain",
+        "fortress",
+        "0f3f9827"
+      ]
+    },
+    {
+      "id": "queen_observing_war_camp_hall_952586bb",
+      "filename": "Queen_observing_war_camp_hall_952586bb.jpg",
+      "original_filename": "Queen_observing_war_camp_hall_952586bb.jpg",
+      "relative_path": "cleopatra/Queen_observing_war_camp_hall_952586bb.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_observing_war_camp_hall_952586bb.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_observing_war_camp_hall_952586bb.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3256388,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "combat",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_02"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "queen",
+        "observing",
+        "war",
+        "camp",
+        "hall",
+        "952586bb"
+      ]
+    },
+    {
+      "id": "queen_olympias_emerges_from_shadow_01f64501",
+      "filename": "Queen_Olympias_emerges_from_shadow_01f64501.jpg",
+      "original_filename": "Queen_Olympias_emerges_from_shadow_01f64501.jpg",
+      "relative_path": "cleopatra/Queen_Olympias_emerges_from_shadow_01f64501.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_Olympias_emerges_from_shadow_01f64501.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_Olympias_emerges_from_shadow_01f64501.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2741329,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "queen_olympias",
+      "has_aura": false,
+      "is_map": false,
+      "action_tags": [
+        "portrait"
+      ],
+      "scene_suitability": [
+        "scene_04"
+      ],
+      "recommended_scene": "scene_04",
+      "keywords": [
+        "queen",
+        "olympias",
+        "emerges",
+        "from",
+        "shadow",
+        "01f64501"
+      ]
+    },
+    {
+      "id": "queen_reacting_in_palace_corridor_70a6af19",
+      "filename": "Queen_reacting_in_palace_corridor_70a6af19.jpg",
+      "original_filename": "Queen_reacting_in_palace_corridor_70a6af19.jpg",
+      "relative_path": "cleopatra/Queen_reacting_in_palace_corridor_70a6af19.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_reacting_in_palace_corridor_70a6af19.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_reacting_in_palace_corridor_70a6af19.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2954297,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_03"
+      ],
+      "recommended_scene": "scene_03",
+      "keywords": [
+        "queen",
+        "reacting",
+        "in",
+        "palace",
+        "corridor",
+        "70a6af19"
+      ]
+    },
+    {
+      "id": "queen_smiling_in_shadowy_hall_71045215",
+      "filename": "Queen_smiling_in_shadowy_hall_71045215.jpg",
+      "original_filename": "Queen_smiling_in_shadowy_hall_71045215.jpg",
+      "relative_path": "cleopatra/Queen_smiling_in_shadowy_hall_71045215.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_smiling_in_shadowy_hall_71045215.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_smiling_in_shadowy_hall_71045215.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2842295,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "queen",
+        "smiling",
+        "in",
+        "shadowy",
+        "hall",
+        "71045215"
+      ]
+    },
+    {
+      "id": "queen_speaking_in_royal_hall_c77d60f7",
+      "filename": "Queen_speaking_in_royal_hall_c77d60f7.jpg",
+      "original_filename": "Queen_speaking_in_royal_hall_c77d60f7.jpg",
+      "relative_path": "cleopatra/Queen_speaking_in_royal_hall_c77d60f7.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_speaking_in_royal_hall_c77d60f7.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_speaking_in_royal_hall_c77d60f7.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2630932,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_02",
+        "scene_03",
+        "scene_06",
+        "scene_07"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "queen",
+        "speaking",
+        "in",
+        "royal",
+        "hall",
+        "c77d60f7"
+      ]
+    },
+    {
+      "id": "queen_speaking_near_patrolling_g_16adb0d7",
+      "filename": "Queen_speaking_near_patrolling_g_16adb0d7.jpg",
+      "original_filename": "Queen_speaking_near_patrolling_g…_16adb0d7.jpg",
+      "relative_path": "cleopatra/Queen_speaking_near_patrolling_g_16adb0d7.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_speaking_near_patrolling_g_16adb0d7.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_speaking_near_patrolling_g…_16adb0d7.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2836867,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_02",
+        "scene_03",
+        "scene_06",
+        "scene_07"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "queen",
+        "speaking",
+        "near",
+        "patrolling",
+        "g",
+        "16adb0d7"
+      ]
+    },
+    {
+      "id": "queen_speaking_urgently_from_tiers_4018ddc7",
+      "filename": "Queen_speaking_urgently_from_tiers_4018ddc7.jpg",
+      "original_filename": "Queen_speaking_urgently_from_tiers_4018ddc7.jpg",
+      "relative_path": "cleopatra/Queen_speaking_urgently_from_tiers_4018ddc7.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_speaking_urgently_from_tiers_4018ddc7.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_speaking_urgently_from_tiers_4018ddc7.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 786770,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking",
+        "theater"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "queen",
+        "speaking",
+        "urgently",
+        "from",
+        "tiers",
+        "4018ddc7"
+      ]
+    },
+    {
+      "id": "queen_speaking_with_conflicted_e_efc58d7f",
+      "filename": "Queen_speaking_with_conflicted_e_efc58d7f.jpg",
+      "original_filename": "Queen_speaking_with_conflicted_e…_efc58d7f.jpg",
+      "relative_path": "cleopatra/Queen_speaking_with_conflicted_e_efc58d7f.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_speaking_with_conflicted_e_efc58d7f.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_speaking_with_conflicted_e…_efc58d7f.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 680029,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "speaking",
+        "confrontation"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "queen",
+        "speaking",
+        "with",
+        "conflicted",
+        "e",
+        "efc58d7f"
+      ]
+    },
+    {
+      "id": "queen_standing_before_tomb_doors_d70e7819",
+      "filename": "Queen_standing_before_tomb_doors_d70e7819.jpg",
+      "original_filename": "Queen_standing_before_tomb_doors_d70e7819.jpg",
+      "relative_path": "cleopatra/Queen_standing_before_tomb_doors_d70e7819.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_standing_before_tomb_doors_d70e7819.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_standing_before_tomb_doors_d70e7819.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2631385,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "standing",
+        "tomb"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "queen",
+        "standing",
+        "before",
+        "tomb",
+        "doors",
+        "d70e7819"
+      ]
+    },
+    {
+      "id": "queen_standing_in_hall_5a36f5fa",
+      "filename": "Queen_standing_in_hall_5a36f5fa.jpg",
+      "original_filename": "Queen_standing_in_hall_5a36f5fa.jpg",
+      "relative_path": "cleopatra/Queen_standing_in_hall_5a36f5fa.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_standing_in_hall_5a36f5fa.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_standing_in_hall_5a36f5fa.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3147070,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "standing",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "queen",
+        "standing",
+        "in",
+        "hall",
+        "5a36f5fa"
+      ]
+    },
+    {
+      "id": "queen_waking_in_stone_hall_1e52fc31",
+      "filename": "Queen_waking_in_stone_hall_1e52fc31.jpg",
+      "original_filename": "Queen_waking_in_stone_hall_1e52fc31.jpg",
+      "relative_path": "cleopatra/Queen_waking_in_stone_hall_1e52fc31.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_waking_in_stone_hall_1e52fc31.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_waking_in_stone_hall_1e52fc31.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2814964,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "waking",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "queen",
+        "waking",
+        "in",
+        "stone",
+        "hall",
+        "1e52fc31"
+      ]
+    },
+    {
+      "id": "queen_watching_in_throne_hall_9007f88d",
+      "filename": "Queen_watching_in_throne_hall_9007f88d.jpg",
+      "original_filename": "Queen_watching_in_throne_hall_9007f88d.jpg",
+      "relative_path": "cleopatra/Queen_watching_in_throne_hall_9007f88d.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_watching_in_throne_hall_9007f88d.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_watching_in_throne_hall_9007f88d.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3193064,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_03"
+      ],
+      "recommended_scene": "scene_03",
+      "keywords": [
+        "queen",
+        "watching",
+        "in",
+        "throne",
+        "hall",
+        "9007f88d"
+      ]
+    },
+    {
+      "id": "queen_watching_soldiers_drill_bdcadd29",
+      "filename": "Queen_watching_soldiers_drill_bdcadd29.jpg",
+      "original_filename": "Queen_watching_soldiers_drill_bdcadd29.jpg",
+      "relative_path": "cleopatra/Queen_watching_soldiers_drill_bdcadd29.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_watching_soldiers_drill_bdcadd29.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_watching_soldiers_drill_bdcadd29.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3384909,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_02"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "queen",
+        "watching",
+        "soldiers",
+        "drill",
+        "bdcadd29"
+      ]
+    },
+    {
+      "id": "queen_watching_young_king_step_336af975",
+      "filename": "Queen_watching_young_king_step_336af975.jpg",
+      "original_filename": "Queen_watching_young_king_step_336af975.jpg",
+      "relative_path": "cleopatra/Queen_watching_young_king_step_336af975.jpg",
+      "public_path": "drive_assets/cleopatra/Queen_watching_young_king_step_336af975.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Queen_watching_young_king_step_336af975.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2880820,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "queen",
+        "watching",
+        "young",
+        "king",
+        "step",
+        "336af975"
+      ]
+    },
+    {
+      "id": "tactical_historical_map_of_maced_92d8b1f6",
+      "filename": "Tactical_historical_map_of_Maced_92d8b1f6.jpg",
+      "original_filename": "Tactical_historical_map_of_Maced…_92d8b1f6.jpg",
+      "relative_path": "cleopatra/Tactical_historical_map_of_Maced_92d8b1f6.jpg",
+      "public_path": "drive_assets/cleopatra/Tactical_historical_map_of_Maced_92d8b1f6.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Tactical_historical_map_of_Maced…_92d8b1f6.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 980466,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "map",
+      "has_aura": false,
+      "is_map": true,
+      "action_tags": [
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_02"
+      ],
+      "recommended_scene": "scene_02",
+      "keywords": [
+        "tactical",
+        "historical",
+        "map",
+        "of",
+        "maced",
+        "92d8b1f6"
+      ]
+    },
+    {
+      "id": "two_queens_facing_in_showdown_65cb146b",
+      "filename": "Two_queens_facing_in_showdown_65cb146b.jpg",
+      "original_filename": "Two_queens_facing_in_showdown_65cb146b.jpg",
+      "relative_path": "cleopatra/Two_queens_facing_in_showdown_65cb146b.jpg",
+      "public_path": "drive_assets/cleopatra/Two_queens_facing_in_showdown_65cb146b.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Two_queens_facing_in_showdown_65cb146b.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 822097,
+      "width": 1376,
+      "height": 768,
+      "orientation": "landscape",
+      "character": "vespera_and_olympias",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "confrontation"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "two",
+        "queens",
+        "facing",
+        "in",
+        "showdown",
+        "65cb146b"
+      ]
+    },
+    {
+      "id": "woman_entering_subterranean_ston_ce2abab2",
+      "filename": "Woman_entering_subterranean_ston_ce2abab2.jpg",
+      "original_filename": "Woman_entering_subterranean_ston…_ce2abab2.jpg",
+      "relative_path": "cleopatra/Woman_entering_subterranean_ston_ce2abab2.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_entering_subterranean_ston_ce2abab2.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_entering_subterranean_ston…_ce2abab2.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2680936,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "walking",
+        "tomb"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "woman",
+        "entering",
+        "subterranean",
+        "ston",
+        "ce2abab2"
+      ]
+    },
+    {
+      "id": "woman_leaning_forward_challengin_c4524325",
+      "filename": "Woman_leaning_forward_challengin_c4524325.jpg",
+      "original_filename": "Woman_leaning_forward_challengin…_c4524325.jpg",
+      "relative_path": "cleopatra/Woman_leaning_forward_challengin_c4524325.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_leaning_forward_challengin_c4524325.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_leaning_forward_challengin…_c4524325.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3112166,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "combat",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "woman",
+        "leaning",
+        "forward",
+        "challengin",
+        "c4524325"
+      ]
+    },
+    {
+      "id": "woman_looking_toward_shadows_8735a090",
+      "filename": "Woman_looking_toward_shadows_8735a090.jpg",
+      "original_filename": "Woman_looking_toward_shadows_8735a090.jpg",
+      "relative_path": "cleopatra/Woman_looking_toward_shadows_8735a090.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_looking_toward_shadows_8735a090.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_looking_toward_shadows_8735a090.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2505440,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching",
+        "combat"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "woman",
+        "looking",
+        "toward",
+        "shadows",
+        "8735a090"
+      ]
+    },
+    {
+      "id": "woman_posing_in_calculated_thought_170fae61",
+      "filename": "Woman_posing_in_calculated_thought_170fae61.jpg",
+      "original_filename": "Woman_posing_in_calculated_thought_170fae61.jpg",
+      "relative_path": "cleopatra/Woman_posing_in_calculated_thought_170fae61.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_posing_in_calculated_thought_170fae61.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_posing_in_calculated_thought_170fae61.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2800314,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "standing"
+      ],
+      "scene_suitability": [
+        "scene_03"
+      ],
+      "recommended_scene": "scene_03",
+      "keywords": [
+        "woman",
+        "posing",
+        "in",
+        "calculated",
+        "thought",
+        "170fae61"
+      ]
+    },
+    {
+      "id": "woman_reviewing_map_9e10b850",
+      "filename": "Woman_reviewing_map_9e10b850.jpg",
+      "original_filename": "Woman_reviewing_map_9e10b850.jpg",
+      "relative_path": "cleopatra/Woman_reviewing_map_9e10b850.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_reviewing_map_9e10b850.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_reviewing_map_9e10b850.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2733372,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "map"
+      ],
+      "scene_suitability": [
+        "scene_06"
+      ],
+      "recommended_scene": "scene_06",
+      "keywords": [
+        "woman",
+        "reviewing",
+        "map",
+        "9e10b850"
+      ]
+    },
+    {
+      "id": "woman_spotting_danger_from_above_351885be",
+      "filename": "Woman_spotting_danger_from_above_351885be.jpg",
+      "original_filename": "Woman_spotting_danger_from_above_351885be.jpg",
+      "relative_path": "cleopatra/Woman_spotting_danger_from_above_351885be.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_spotting_danger_from_above_351885be.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_spotting_danger_from_above_351885be.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 3148100,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "watching"
+      ],
+      "scene_suitability": [
+        "scene_05"
+      ],
+      "recommended_scene": "scene_05",
+      "keywords": [
+        "woman",
+        "spotting",
+        "danger",
+        "from",
+        "above",
+        "351885be"
+      ]
+    },
+    {
+      "id": "woman_standing_between_split_loc_b747208e",
+      "filename": "Woman_standing_between_split_loc_b747208e.jpg",
+      "original_filename": "Woman_standing_between_split_loc…_b747208e.jpg",
+      "relative_path": "cleopatra/Woman_standing_between_split_loc_b747208e.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_standing_between_split_loc_b747208e.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_standing_between_split_loc…_b747208e.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2962079,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "standing"
+      ],
+      "scene_suitability": [
+        "scene_01"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "woman",
+        "standing",
+        "between",
+        "split",
+        "loc",
+        "b747208e"
+      ]
+    },
+    {
+      "id": "woman_standing_in_dim_hall_9ac92f70",
+      "filename": "Woman_standing_in_dim_hall_9ac92f70.jpg",
+      "original_filename": "Woman_standing_in_dim_hall_9ac92f70.jpg",
+      "relative_path": "cleopatra/Woman_standing_in_dim_hall_9ac92f70.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_standing_in_dim_hall_9ac92f70.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_standing_in_dim_hall_9ac92f70.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2729933,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "standing",
+        "court"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "woman",
+        "standing",
+        "in",
+        "dim",
+        "hall",
+        "9ac92f70"
+      ]
+    },
+    {
+      "id": "woman_walking_past_guards_6f00264b",
+      "filename": "Woman_walking_past_guards_6f00264b.jpg",
+      "original_filename": "Woman_walking_past_guards_6f00264b.jpg",
+      "relative_path": "cleopatra/Woman_walking_past_guards_6f00264b.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_walking_past_guards_6f00264b.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_walking_past_guards_6f00264b.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2881061,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "walking"
+      ],
+      "scene_suitability": [
+        "scene_01",
+        "scene_03",
+        "scene_04"
+      ],
+      "recommended_scene": "scene_01",
+      "keywords": [
+        "woman",
+        "walking",
+        "past",
+        "guards",
+        "6f00264b"
+      ]
+    },
+    {
+      "id": "woman_with_resolute_expression_445ebe47",
+      "filename": "Woman_with_resolute_expression_445ebe47.jpg",
+      "original_filename": "Woman_with_resolute_expression_445ebe47.jpg",
+      "relative_path": "cleopatra/Woman_with_resolute_expression_445ebe47.jpg",
+      "public_path": "drive_assets/cleopatra/Woman_with_resolute_expression_445ebe47.jpg",
+      "source_path": "G:\\My Drive\\Cleopatra\\cleopatra\\Woman_with_resolute_expression_445ebe47.jpg",
+      "media_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 2421991,
+      "width": 2720,
+      "height": 1530,
+      "orientation": "landscape",
+      "character": "cleopatra_vespera",
+      "has_aura": true,
+      "is_map": false,
+      "action_tags": [
+        "portrait"
+      ],
+      "scene_suitability": [
+        "scene_07"
+      ],
+      "recommended_scene": "scene_07",
+      "keywords": [
+        "woman",
+        "with",
+        "resolute",
+        "expression",
+        "445ebe47"
+      ]
+    }
+  ]
+}

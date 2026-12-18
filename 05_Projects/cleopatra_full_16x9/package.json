@@ -1,0 +1,10 @@
+{
+  "name": "cleopatra-full-16x9",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-cost 16:9 full episode build for Secretive History: Cleopatra in 337-336 BC Macedonia",
+  "scripts": {
+    "build": "..\\cleopatra_vespera\\node_modules\\.bin\\remotion.cmd bundle src/index.ts",
+    "typecheck": "..\\cleopatra_vespera\\node_modules\\.bin\\tsc.cmd --noEmit -p tsconfig.json"
+  }
+}

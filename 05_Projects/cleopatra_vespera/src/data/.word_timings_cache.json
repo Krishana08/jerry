@@ -1,0 +1,4505 @@
+{
+  "s01_00_narrator": {
+    "text": "Alexandria, 30 BC. Three centuries earlier, Macedonia\u2019s capital was stone, spears, and paranoia. Now, Cleopatra wakes inside 337 BC.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Alexandria,",
+        "startSec": 0.0985,
+        "endSec": 0.8752
+      },
+      {
+        "text": "30",
+        "startSec": 0.9723,
+        "endSec": 1.3243
+      },
+      {
+        "text": "BC.",
+        "startSec": 1.3364,
+        "endSec": 1.9432
+      },
+      {
+        "text": "Three",
+        "startSec": 2.7912,
+        "endSec": 3.0582
+      },
+      {
+        "text": "centuries",
+        "startSec": 3.0704,
+        "endSec": 3.5801
+      },
+      {
+        "text": "earlier,",
+        "startSec": 3.5922,
+        "endSec": 3.9442
+      },
+      {
+        "text": "Macedonia\u2019s",
+        "startSec": 4.1262,
+        "endSec": 4.7815
+      },
+      {
+        "text": "capital",
+        "startSec": 4.7937,
+        "endSec": 5.267
+      },
+      {
+        "text": "was",
+        "startSec": 5.2791,
+        "endSec": 5.4369
+      },
+      {
+        "text": "stone,",
+        "startSec": 5.449,
+        "endSec": 5.8252
+      },
+      {
+        "text": "spears,",
+        "startSec": 6.0437,
+        "endSec": 6.5049
+      },
+      {
+        "text": "and",
+        "startSec": 6.6626,
+        "endSec": 6.784
+      },
+      {
+        "text": "paranoia.",
+        "startSec": 6.7961,
+        "endSec": 7.4272
+      },
+      {
+        "text": "Now,",
+        "startSec": 8.2767,
+        "endSec": 8.5922
+      },
+      {
+        "text": "Cleopatra",
+        "startSec": 8.75,
+        "endSec": 9.3932
+      },
+      {
+        "text": "wakes",
+        "startSec": 9.4053,
+        "endSec": 9.7087
+      },
+      {
+        "text": "inside",
+        "startSec": 9.7209,
+        "endSec": 10.1942
+      },
+      {
+        "text": "337",
+        "startSec": 10.2063,
+        "endSec": 11.2864
+      },
+      {
+        "text": "BC.",
+        "startSec": 11.2985,
+        "endSec": 11.8811
+      }
+    ]
+  },
+  "s01_01_cleopatra": {
+    "text": "Three hundred years before I was born\u2026 and they dropped me here? Wait\u2014I understand every word they\u2019re saying. Of course I do. My bloodline came from Macedonia\u2014Greek is my own tongue. No Alexandria. No marble libraries. Just cold stone and King Philip the Second. If I\u2019m going to survive this court, Cleopatra stays dead. Here\u2026 call me Vespera.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "Three",
+        "startSec": 0.1228,
+        "endSec": 0.402
+      },
+      {
+        "text": "hundred",
+        "startSec": 0.4141,
+        "endSec": 0.7782
+      },
+      {
+        "text": "years",
+        "startSec": 0.7903,
+        "endSec": 1.1301
+      },
+      {
+        "text": "before",
+        "startSec": 1.1422,
+        "endSec": 1.4699
+      },
+      {
+        "text": "I",
+        "startSec": 1.482,
+        "endSec": 1.567
+      },
+      {
+        "text": "was",
+        "startSec": 1.5791,
+        "endSec": 1.749
+      },
+      {
+        "text": "born",
+        "startSec": 1.7612,
+        "endSec": 2.1495
+      },
+      {
+        "text": "and",
+        "startSec": 2.4893,
+        "endSec": 2.5864
+      },
+      {
+        "text": "they",
+        "startSec": 2.5985,
+        "endSec": 2.732
+      },
+      {
+        "text": "dropped",
+        "startSec": 2.7442,
+        "endSec": 3.1082
+      },
+      {
+        "text": "me",
+        "startSec": 3.1204,
+        "endSec": 3.2296
+      },
+      {
+        "text": "here",
+        "startSec": 3.2418,
+        "endSec": 3.6301
+      },
+      {
+        "text": "Wait",
+        "startSec": 4.017,
+        "endSec": 4.4053
+      },
+      {
+        "text": "I",
+        "startSec": 4.5146,
+        "endSec": 4.636
+      },
+      {
+        "text": "understand",
+        "startSec": 4.648,
+        "endSec": 5.364
+      },
+      {
+        "text": "every",
+        "startSec": 5.3762,
+        "endSec": 5.6189
+      },
+      {
+        "text": "word",
+        "startSec": 5.6311,
+        "endSec": 5.9466
+      },
+      {
+        "text": "they\u2019re",
+        "startSec": 5.9588,
+        "endSec": 6.1044
+      },
+      {
+        "text": "saying",
+        "startSec": 6.1165,
+        "endSec": 6.6262
+      },
+      {
+        "text": "Of",
+        "startSec": 6.9793,
+        "endSec": 7.1977
+      },
+      {
+        "text": "course",
+        "startSec": 7.2098,
+        "endSec": 7.5254
+      },
+      {
+        "text": "I",
+        "startSec": 7.5375,
+        "endSec": 7.6467
+      },
+      {
+        "text": "do",
+        "startSec": 7.6589,
+        "endSec": 8.0836
+      },
+      {
+        "text": "My",
+        "startSec": 8.4588,
+        "endSec": 8.6287
+      },
+      {
+        "text": "bloodline",
+        "startSec": 8.6408,
+        "endSec": 9.2233
+      },
+      {
+        "text": "came",
+        "startSec": 9.2354,
+        "endSec": 9.5145
+      },
+      {
+        "text": "from",
+        "startSec": 9.5267,
+        "endSec": 9.6845
+      },
+      {
+        "text": "Macedonia",
+        "startSec": 9.6966,
+        "endSec": 10.4854
+      },
+      {
+        "text": "Greek",
+        "startSec": 10.5947,
+        "endSec": 10.8859
+      },
+      {
+        "text": "is",
+        "startSec": 10.898,
+        "endSec": 11.0072
+      },
+      {
+        "text": "my",
+        "startSec": 11.0194,
+        "endSec": 11.2136
+      },
+      {
+        "text": "own",
+        "startSec": 11.2257,
+        "endSec": 11.4199
+      },
+      {
+        "text": "tongue",
+        "startSec": 11.432,
+        "endSec": 11.8447
+      },
+      {
+        "text": "No",
+        "startSec": 12.2209,
+        "endSec": 12.5
+      },
+      {
+        "text": "Alexandria",
+        "startSec": 12.5121,
+        "endSec": 13.5072
+      },
+      {
+        "text": "No",
+        "startSec": 13.8835,
+        "endSec": 14.1141
+      },
+      {
+        "text": "marble",
+        "startSec": 14.1262,
+        "endSec": 14.5145
+      },
+      {
+        "text": "libraries",
+        "startSec": 14.5267,
+        "endSec": 15.3398
+      },
+      {
+        "text": "Just",
+        "startSec": 15.6928,
+        "endSec": 16.0326
+      },
+      {
+        "text": "cold",
+        "startSec": 16.0448,
+        "endSec": 16.3603
+      },
+      {
+        "text": "stone",
+        "startSec": 16.3725,
+        "endSec": 16.8457
+      },
+      {
+        "text": "and",
+        "startSec": 16.8579,
+        "endSec": 17.0399
+      },
+      {
+        "text": "King",
+        "startSec": 17.0521,
+        "endSec": 17.3312
+      },
+      {
+        "text": "Philip",
+        "startSec": 17.3433,
+        "endSec": 17.6831
+      },
+      {
+        "text": "the",
+        "startSec": 17.6953,
+        "endSec": 17.7802
+      },
+      {
+        "text": "Second",
+        "startSec": 17.7924,
+        "endSec": 18.3627
+      },
+      {
+        "text": "If",
+        "startSec": 18.75,
+        "endSec": 18.8956
+      },
+      {
+        "text": "I\u2019m",
+        "startSec": 18.9078,
+        "endSec": 19.0655
+      },
+      {
+        "text": "going",
+        "startSec": 19.0777,
+        "endSec": 19.3204
+      },
+      {
+        "text": "to",
+        "startSec": 19.3325,
+        "endSec": 19.4296
+      },
+      {
+        "text": "survive",
+        "startSec": 19.4417,
+        "endSec": 19.915
+      },
+      {
+        "text": "this",
+        "startSec": 19.9272,
+        "endSec": 20.1092
+      },
+      {
+        "text": "court",
+        "startSec": 20.1214,
+        "endSec": 20.5461
+      },
+      {
+        "text": "Cleopatra",
+        "startSec": 20.8253,
+        "endSec": 21.517
+      },
+      {
+        "text": "stays",
+        "startSec": 21.5291,
+        "endSec": 21.8811
+      },
+      {
+        "text": "dead",
+        "startSec": 21.8932,
+        "endSec": 22.2815
+      },
+      {
+        "text": "Here",
+        "startSec": 22.6699,
+        "endSec": 23.0582
+      },
+      {
+        "text": "call",
+        "startSec": 23.3374,
+        "endSec": 23.5801
+      },
+      {
+        "text": "me",
+        "startSec": 23.5922,
+        "endSec": 23.7258
+      },
+      {
+        "text": "Vespera",
+        "startSec": 23.7379,
+        "endSec": 24.3447
+      }
+    ]
+  },
+  "s01_02_narrator": {
+    "text": "Disguised under the alias Vespera, she steps into King Philip the Second\u2019s ruthless court\u2014where one slip means death.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Disguised",
+        "startSec": 0.0985,
+        "endSec": 0.6689
+      },
+      {
+        "text": "under",
+        "startSec": 0.6811,
+        "endSec": 0.8752
+      },
+      {
+        "text": "the",
+        "startSec": 0.8874,
+        "endSec": 1.0209
+      },
+      {
+        "text": "alias",
+        "startSec": 1.033,
+        "endSec": 1.385
+      },
+      {
+        "text": "Vespera",
+        "startSec": 1.3971,
+        "endSec": 1.8704
+      },
+      {
+        "text": "she",
+        "startSec": 2.0767,
+        "endSec": 2.2345
+      },
+      {
+        "text": "steps",
+        "startSec": 2.2466,
+        "endSec": 2.5864
+      },
+      {
+        "text": "into",
+        "startSec": 2.5985,
+        "endSec": 2.8412
+      },
+      {
+        "text": "King",
+        "startSec": 2.8534,
+        "endSec": 3.1083
+      },
+      {
+        "text": "Philip",
+        "startSec": 3.1204,
+        "endSec": 3.4116
+      },
+      {
+        "text": "the",
+        "startSec": 3.4238,
+        "endSec": 3.5209
+      },
+      {
+        "text": "Second\u2019s",
+        "startSec": 3.533,
+        "endSec": 3.9456
+      },
+      {
+        "text": "ruthless",
+        "startSec": 3.9577,
+        "endSec": 4.3946
+      },
+      {
+        "text": "court",
+        "startSec": 4.4068,
+        "endSec": 4.7223
+      },
+      {
+        "text": "where",
+        "startSec": 4.9044,
+        "endSec": 5.0621
+      },
+      {
+        "text": "one",
+        "startSec": 5.0743,
+        "endSec": 5.3292
+      },
+      {
+        "text": "slip",
+        "startSec": 5.3412,
+        "endSec": 5.6082
+      },
+      {
+        "text": "means",
+        "startSec": 5.6204,
+        "endSec": 5.9359
+      },
+      {
+        "text": "death",
+        "startSec": 5.948,
+        "endSec": 6.3728
+      }
+    ]
+  },
+  "s02_00_narrator": {
+    "text": "Inside Pella\u2019s timbered war camp, King Philip the Second rules through raw wine, winter hunts, and iron discipline.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Inside",
+        "startSec": 0.0985,
+        "endSec": 0.5476
+      },
+      {
+        "text": "Pella\u2019s",
+        "startSec": 0.5597,
+        "endSec": 0.8752
+      },
+      {
+        "text": "timbered",
+        "startSec": 0.8874,
+        "endSec": 1.215
+      },
+      {
+        "text": "war",
+        "startSec": 1.2272,
+        "endSec": 1.4213
+      },
+      {
+        "text": "camp,",
+        "startSec": 1.4335,
+        "endSec": 1.7733
+      },
+      {
+        "text": "King",
+        "startSec": 1.9432,
+        "endSec": 2.1617
+      },
+      {
+        "text": "Philip",
+        "startSec": 2.1738,
+        "endSec": 2.4772
+      },
+      {
+        "text": "the",
+        "startSec": 2.4893,
+        "endSec": 2.5864
+      },
+      {
+        "text": "Second",
+        "startSec": 2.5985,
+        "endSec": 2.9505
+      },
+      {
+        "text": "rules",
+        "startSec": 2.9626,
+        "endSec": 3.2782
+      },
+      {
+        "text": "through",
+        "startSec": 3.2903,
+        "endSec": 3.5209
+      },
+      {
+        "text": "raw",
+        "startSec": 3.533,
+        "endSec": 3.7515
+      },
+      {
+        "text": "wine,",
+        "startSec": 3.7636,
+        "endSec": 4.1519
+      },
+      {
+        "text": "winter",
+        "startSec": 4.3947,
+        "endSec": 4.6495
+      },
+      {
+        "text": "hunts,",
+        "startSec": 4.6617,
+        "endSec": 5.0864
+      },
+      {
+        "text": "and",
+        "startSec": 5.2442,
+        "endSec": 5.3534
+      },
+      {
+        "text": "iron",
+        "startSec": 5.3655,
+        "endSec": 5.6082
+      },
+      {
+        "text": "discipline.",
+        "startSec": 5.6204,
+        "endSec": 6.1786
+      }
+    ]
+  },
+  "s02_01_philip": {
+    "text": "Drink it straight! Only Athenians water down their wine like weaklings! Tomorrow we drill the sarissa phalanx\u2014eighteen feet of Macedonian ash and bronze!",
+    "speakerKey": "king_philip_ii",
+    "voice": "en-US-ChristopherNeural",
+    "rawWords": [
+      {
+        "text": "Drink",
+        "startSec": 0.099,
+        "endSec": 0.3931
+      },
+      {
+        "text": "it",
+        "startSec": 0.4054,
+        "endSec": 0.5157
+      },
+      {
+        "text": "straight",
+        "startSec": 0.528,
+        "endSec": 1.0427
+      },
+      {
+        "text": "Only",
+        "startSec": 1.8873,
+        "endSec": 2.2549
+      },
+      {
+        "text": "Athenians",
+        "startSec": 2.2672,
+        "endSec": 2.8186
+      },
+      {
+        "text": "water",
+        "startSec": 2.8309,
+        "endSec": 3.1617
+      },
+      {
+        "text": "down",
+        "startSec": 3.174,
+        "endSec": 3.4559
+      },
+      {
+        "text": "their",
+        "startSec": 3.4681,
+        "endSec": 3.6397
+      },
+      {
+        "text": "wine",
+        "startSec": 3.652,
+        "endSec": 3.9828
+      },
+      {
+        "text": "like",
+        "startSec": 3.9951,
+        "endSec": 4.1789
+      },
+      {
+        "text": "weaklings",
+        "startSec": 4.1912,
+        "endSec": 4.902
+      },
+      {
+        "text": "Tomorrow",
+        "startSec": 5.7475,
+        "endSec": 6.2377
+      },
+      {
+        "text": "we",
+        "startSec": 6.25,
+        "endSec": 6.3725
+      },
+      {
+        "text": "drill",
+        "startSec": 6.3848,
+        "endSec": 6.6667
+      },
+      {
+        "text": "the",
+        "startSec": 6.6789,
+        "endSec": 6.7892
+      },
+      {
+        "text": "sarissa",
+        "startSec": 6.8015,
+        "endSec": 7.3284
+      },
+      {
+        "text": "phalanx",
+        "startSec": 7.3407,
+        "endSec": 7.9902
+      },
+      {
+        "text": "eighteen",
+        "startSec": 8.1863,
+        "endSec": 8.5907
+      },
+      {
+        "text": "feet",
+        "startSec": 8.603,
+        "endSec": 8.848
+      },
+      {
+        "text": "of",
+        "startSec": 8.8603,
+        "endSec": 8.9461
+      },
+      {
+        "text": "Macedonian",
+        "startSec": 8.9583,
+        "endSec": 9.7059
+      },
+      {
+        "text": "ash",
+        "startSec": 9.7181,
+        "endSec": 10.0245
+      },
+      {
+        "text": "and",
+        "startSec": 10.0367,
+        "endSec": 10.147
+      },
+      {
+        "text": "bronze",
+        "startSec": 10.1593,
+        "endSec": 10.7843
+      }
+    ]
+  },
+  "s02_02_vespera": {
+    "text": "In Alexandria, power wears silk and builds libraries. In Pella, it smells like woodsmoke, horse sweat, and undiluted wine. Athens sneers at them as frontier barbarians\u2014yet Philip has forged the deadliest war machine on Earth. This isn\u2019t a palace. It\u2019s a loaded weapon.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "In",
+        "startSec": 0.135,
+        "endSec": 0.2563
+      },
+      {
+        "text": "Alexandria",
+        "startSec": 0.2685,
+        "endSec": 1.0937
+      },
+      {
+        "text": "power",
+        "startSec": 1.3607,
+        "endSec": 1.6762
+      },
+      {
+        "text": "wears",
+        "startSec": 1.6883,
+        "endSec": 1.9675
+      },
+      {
+        "text": "silk",
+        "startSec": 1.9796,
+        "endSec": 2.368
+      },
+      {
+        "text": "and",
+        "startSec": 2.3801,
+        "endSec": 2.4893
+      },
+      {
+        "text": "builds",
+        "startSec": 2.5015,
+        "endSec": 2.817
+      },
+      {
+        "text": "libraries",
+        "startSec": 2.8291,
+        "endSec": 3.5573
+      },
+      {
+        "text": "In",
+        "startSec": 3.9442,
+        "endSec": 4.0898
+      },
+      {
+        "text": "Pella",
+        "startSec": 4.102,
+        "endSec": 4.5388
+      },
+      {
+        "text": "it",
+        "startSec": 4.7573,
+        "endSec": 4.9029
+      },
+      {
+        "text": "smells",
+        "startSec": 4.915,
+        "endSec": 5.3277
+      },
+      {
+        "text": "like",
+        "startSec": 5.3398,
+        "endSec": 5.534
+      },
+      {
+        "text": "woodsmoke",
+        "startSec": 5.5461,
+        "endSec": 6.1529
+      },
+      {
+        "text": "horse",
+        "startSec": 6.3956,
+        "endSec": 6.6383
+      },
+      {
+        "text": "sweat",
+        "startSec": 6.6505,
+        "endSec": 7.051
+      },
+      {
+        "text": "and",
+        "startSec": 7.2573,
+        "endSec": 7.3665
+      },
+      {
+        "text": "undiluted",
+        "startSec": 7.3786,
+        "endSec": 8.034
+      },
+      {
+        "text": "wine",
+        "startSec": 8.0461,
+        "endSec": 8.483
+      },
+      {
+        "text": "Athens",
+        "startSec": 8.8714,
+        "endSec": 9.3325
+      },
+      {
+        "text": "sneers",
+        "startSec": 9.3447,
+        "endSec": 9.6723
+      },
+      {
+        "text": "at",
+        "startSec": 9.6845,
+        "endSec": 9.8058
+      },
+      {
+        "text": "them",
+        "startSec": 9.818,
+        "endSec": 10.0121
+      },
+      {
+        "text": "as",
+        "startSec": 10.0243,
+        "endSec": 10.1942
+      },
+      {
+        "text": "frontier",
+        "startSec": 10.2063,
+        "endSec": 10.631
+      },
+      {
+        "text": "barbarians",
+        "startSec": 10.6432,
+        "endSec": 11.432
+      },
+      {
+        "text": "yet",
+        "startSec": 11.5534,
+        "endSec": 11.7355
+      },
+      {
+        "text": "Philip",
+        "startSec": 11.7476,
+        "endSec": 12.0752
+      },
+      {
+        "text": "has",
+        "startSec": 12.0874,
+        "endSec": 12.2573
+      },
+      {
+        "text": "forged",
+        "startSec": 12.2694,
+        "endSec": 12.6942
+      },
+      {
+        "text": "the",
+        "startSec": 12.7063,
+        "endSec": 12.8155
+      },
+      {
+        "text": "deadliest",
+        "startSec": 12.8277,
+        "endSec": 13.3252
+      },
+      {
+        "text": "war",
+        "startSec": 13.3374,
+        "endSec": 13.4951
+      },
+      {
+        "text": "machine",
+        "startSec": 13.5073,
+        "endSec": 13.9078
+      },
+      {
+        "text": "on",
+        "startSec": 13.9199,
+        "endSec": 14.0534
+      },
+      {
+        "text": "Earth",
+        "startSec": 14.0655,
+        "endSec": 14.466
+      },
+      {
+        "text": "This",
+        "startSec": 14.8544,
+        "endSec": 15.0728
+      },
+      {
+        "text": "isn\u2019t",
+        "startSec": 15.085,
+        "endSec": 15.3762
+      },
+      {
+        "text": "a",
+        "startSec": 15.3883,
+        "endSec": 15.4612
+      },
+      {
+        "text": "palace",
+        "startSec": 15.4733,
+        "endSec": 16.1165
+      },
+      {
+        "text": "It\u2019s",
+        "startSec": 16.4806,
+        "endSec": 16.6747
+      },
+      {
+        "text": "a",
+        "startSec": 16.6869,
+        "endSec": 16.7354
+      },
+      {
+        "text": "loaded",
+        "startSec": 16.7476,
+        "endSec": 17.1723
+      },
+      {
+        "text": "weapon",
+        "startSec": 17.1845,
+        "endSec": 17.7063
+      }
+    ]
+  },
+  "s02_03_narrator": {
+    "text": "Here, Macedonian nobles earn their belts only after slaying a wild boar without a net. Every banquet doubles as a loyalty test\u2014and Philip watches everyone.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Here",
+        "startSec": 0.0985,
+        "endSec": 0.402
+      },
+      {
+        "text": "Macedonian",
+        "startSec": 0.584,
+        "endSec": 1.2393
+      },
+      {
+        "text": "nobles",
+        "startSec": 1.2515,
+        "endSec": 1.7005
+      },
+      {
+        "text": "earn",
+        "startSec": 1.7126,
+        "endSec": 1.9068
+      },
+      {
+        "text": "their",
+        "startSec": 1.9189,
+        "endSec": 2.0524
+      },
+      {
+        "text": "belts",
+        "startSec": 2.0646,
+        "endSec": 2.4044
+      },
+      {
+        "text": "only",
+        "startSec": 2.4165,
+        "endSec": 2.6471
+      },
+      {
+        "text": "after",
+        "startSec": 2.6592,
+        "endSec": 2.9383
+      },
+      {
+        "text": "slaying",
+        "startSec": 2.9505,
+        "endSec": 3.3146
+      },
+      {
+        "text": "a",
+        "startSec": 3.3267,
+        "endSec": 3.3667
+      },
+      {
+        "text": "wild",
+        "startSec": 3.3752,
+        "endSec": 3.7515
+      },
+      {
+        "text": "boar",
+        "startSec": 3.7636,
+        "endSec": 3.9577
+      },
+      {
+        "text": "without",
+        "startSec": 3.9699,
+        "endSec": 4.3461
+      },
+      {
+        "text": "a",
+        "startSec": 4.3582,
+        "endSec": 4.4068
+      },
+      {
+        "text": "net",
+        "startSec": 4.4189,
+        "endSec": 4.7709
+      },
+      {
+        "text": "Every",
+        "startSec": 5.6068,
+        "endSec": 5.898
+      },
+      {
+        "text": "banquet",
+        "startSec": 5.9102,
+        "endSec": 6.3714
+      },
+      {
+        "text": "doubles",
+        "startSec": 6.3835,
+        "endSec": 6.7597
+      },
+      {
+        "text": "as",
+        "startSec": 6.7718,
+        "endSec": 6.8689
+      },
+      {
+        "text": "a",
+        "startSec": 6.8811,
+        "endSec": 6.9417
+      },
+      {
+        "text": "loyalty",
+        "startSec": 6.9539,
+        "endSec": 7.3907
+      },
+      {
+        "text": "test",
+        "startSec": 7.4029,
+        "endSec": 7.8034
+      },
+      {
+        "text": "and",
+        "startSec": 8.0825,
+        "endSec": 8.1917
+      },
+      {
+        "text": "Philip",
+        "startSec": 8.2039,
+        "endSec": 8.5073
+      },
+      {
+        "text": "watches",
+        "startSec": 8.5194,
+        "endSec": 8.8956
+      },
+      {
+        "text": "everyone",
+        "startSec": 8.9078,
+        "endSec": 9.4175
+      }
+    ]
+  },
+  "s03_00_narrator": {
+    "text": "At Pella\u2019s royal court, marriage is warfare. Before Vespera even speaks, a dangerous coincidence awaits her inside the hall.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "At",
+        "startSec": 0.0985,
+        "endSec": 0.2442
+      },
+      {
+        "text": "Pella\u2019s",
+        "startSec": 0.2563,
+        "endSec": 0.5718
+      },
+      {
+        "text": "royal",
+        "startSec": 0.584,
+        "endSec": 0.8874
+      },
+      {
+        "text": "court,",
+        "startSec": 0.8995,
+        "endSec": 1.2515
+      },
+      {
+        "text": "marriage",
+        "startSec": 1.4214,
+        "endSec": 1.7733
+      },
+      {
+        "text": "is",
+        "startSec": 1.7854,
+        "endSec": 1.9189
+      },
+      {
+        "text": "warfare.",
+        "startSec": 1.9311,
+        "endSec": 2.5136
+      },
+      {
+        "text": "Before",
+        "startSec": 3.3617,
+        "endSec": 3.7015
+      },
+      {
+        "text": "Vespera",
+        "startSec": 3.7136,
+        "endSec": 4.199
+      },
+      {
+        "text": "even",
+        "startSec": 4.2112,
+        "endSec": 4.5024
+      },
+      {
+        "text": "speaks,",
+        "startSec": 4.5146,
+        "endSec": 4.9757
+      },
+      {
+        "text": "a",
+        "startSec": 5.1456,
+        "endSec": 5.2063
+      },
+      {
+        "text": "dangerous",
+        "startSec": 5.2185,
+        "endSec": 5.7039
+      },
+      {
+        "text": "coincidence",
+        "startSec": 5.716,
+        "endSec": 6.3349
+      },
+      {
+        "text": "awaits",
+        "startSec": 6.3471,
+        "endSec": 6.699
+      },
+      {
+        "text": "her",
+        "startSec": 6.7112,
+        "endSec": 6.8447
+      },
+      {
+        "text": "inside",
+        "startSec": 6.8568,
+        "endSec": 7.318
+      },
+      {
+        "text": "the",
+        "startSec": 7.3301,
+        "endSec": 7.4029
+      },
+      {
+        "text": "hall.",
+        "startSec": 7.415,
+        "endSec": 7.8277
+      }
+    ]
+  },
+  "s03_01_vespera": {
+    "text": "A stroke of luck I chose a new name. 'Cleopatra' is already taken\u2014twice. First, Philip\u2019s teenage daughter, Cleopatra of Macedon. Second\u2026 his brand-new seventh wife, Cleopatra Eurydice.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "A",
+        "startSec": 0.135,
+        "endSec": 0.2078
+      },
+      {
+        "text": "stroke",
+        "startSec": 0.2199,
+        "endSec": 0.5597
+      },
+      {
+        "text": "of",
+        "startSec": 0.5718,
+        "endSec": 0.681
+      },
+      {
+        "text": "luck",
+        "startSec": 0.6932,
+        "endSec": 1.0452
+      },
+      {
+        "text": "I",
+        "startSec": 1.0573,
+        "endSec": 1.1665
+      },
+      {
+        "text": "chose",
+        "startSec": 1.1786,
+        "endSec": 1.5063
+      },
+      {
+        "text": "a",
+        "startSec": 1.5185,
+        "endSec": 1.567
+      },
+      {
+        "text": "new",
+        "startSec": 1.5791,
+        "endSec": 1.7854
+      },
+      {
+        "text": "name",
+        "startSec": 1.7976,
+        "endSec": 2.2223
+      },
+      {
+        "text": "Cleopatra",
+        "startSec": 2.5739,
+        "endSec": 3.4962
+      },
+      {
+        "text": "is",
+        "startSec": 3.5084,
+        "endSec": 3.6904
+      },
+      {
+        "text": "already",
+        "startSec": 3.7025,
+        "endSec": 4.0666
+      },
+      {
+        "text": "taken",
+        "startSec": 4.0788,
+        "endSec": 4.5763
+      },
+      {
+        "text": "twice",
+        "startSec": 4.6734,
+        "endSec": 5.2681
+      },
+      {
+        "text": "First",
+        "startSec": 5.6432,
+        "endSec": 6.2136
+      },
+      {
+        "text": "Philip\u2019s",
+        "startSec": 6.4442,
+        "endSec": 6.7961
+      },
+      {
+        "text": "teenage",
+        "startSec": 6.8083,
+        "endSec": 7.2573
+      },
+      {
+        "text": "daughter",
+        "startSec": 7.2694,
+        "endSec": 7.7427
+      },
+      {
+        "text": "Cleopatra",
+        "startSec": 7.9976,
+        "endSec": 8.7985
+      },
+      {
+        "text": "of",
+        "startSec": 8.8107,
+        "endSec": 8.9442
+      },
+      {
+        "text": "Macedon",
+        "startSec": 8.9563,
+        "endSec": 9.5752
+      },
+      {
+        "text": "Second",
+        "startSec": 9.9515,
+        "endSec": 10.5218
+      },
+      {
+        "text": "his",
+        "startSec": 10.7524,
+        "endSec": 10.9223
+      },
+      {
+        "text": "brand-new",
+        "startSec": 10.9345,
+        "endSec": 11.3956
+      },
+      {
+        "text": "seventh",
+        "startSec": 11.4078,
+        "endSec": 11.8325
+      },
+      {
+        "text": "wife",
+        "startSec": 11.8447,
+        "endSec": 12.2694
+      },
+      {
+        "text": "Cleopatra",
+        "startSec": 12.5485,
+        "endSec": 13.2524
+      },
+      {
+        "text": "Eurydice",
+        "startSec": 13.2646,
+        "endSec": 13.9199
+      }
+    ]
+  },
+  "s03_02_eurydice": {
+    "text": "I am the king\u2019s Macedonian bride now. The succession belongs to true Macedonian blood.",
+    "speakerKey": "cleopatra_eurydice",
+    "voice": "en-GB-LibbyNeural",
+    "rawWords": [
+      {
+        "text": "I",
+        "startSec": 0.0995,
+        "endSec": 0.1395
+      },
+      {
+        "text": "am",
+        "startSec": 0.2728,
+        "endSec": 0.3128
+      },
+      {
+        "text": "the",
+        "startSec": 0.347,
+        "endSec": 0.446
+      },
+      {
+        "text": "king\u2019s",
+        "startSec": 0.4584,
+        "endSec": 0.8173
+      },
+      {
+        "text": "Macedonian",
+        "startSec": 0.8545,
+        "endSec": 1.5847
+      },
+      {
+        "text": "bride",
+        "startSec": 1.6342,
+        "endSec": 1.956
+      },
+      {
+        "text": "now.",
+        "startSec": 1.9931,
+        "endSec": 2.2282
+      },
+      {
+        "text": "The",
+        "startSec": 3.3045,
+        "endSec": 3.3911
+      },
+      {
+        "text": "succession",
+        "startSec": 3.4035,
+        "endSec": 3.948
+      },
+      {
+        "text": "belongs",
+        "startSec": 4.0718,
+        "endSec": 4.5421
+      },
+      {
+        "text": "to",
+        "startSec": 4.5668,
+        "endSec": 4.7153
+      },
+      {
+        "text": "true",
+        "startSec": 4.7153,
+        "endSec": 4.9752
+      },
+      {
+        "text": "Macedonian",
+        "startSec": 4.9876,
+        "endSec": 5.656
+      },
+      {
+        "text": "blood.",
+        "startSec": 5.7178,
+        "endSec": 6.0644
+      }
+    ]
+  },
+  "s03_03_vespera_monologue": {
+    "text": "Princess Cleopatra watches from the shadows while young Eurydice boasts beside the king. Two Cleopatras already\u2014and neither expects a third.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "Princess",
+        "startSec": 0.0995,
+        "endSec": 0.6387
+      },
+      {
+        "text": "Cleopatra",
+        "startSec": 0.651,
+        "endSec": 1.4598
+      },
+      {
+        "text": "watches",
+        "startSec": 1.472,
+        "endSec": 1.9377
+      },
+      {
+        "text": "from",
+        "startSec": 1.95,
+        "endSec": 2.097
+      },
+      {
+        "text": "the",
+        "startSec": 2.1093,
+        "endSec": 2.1829
+      },
+      {
+        "text": "shadows",
+        "startSec": 2.1951,
+        "endSec": 2.7956
+      },
+      {
+        "text": "while",
+        "startSec": 2.8078,
+        "endSec": 3.0529
+      },
+      {
+        "text": "young",
+        "startSec": 3.0652,
+        "endSec": 3.3103
+      },
+      {
+        "text": "Eurydice",
+        "startSec": 3.3225,
+        "endSec": 3.8495
+      },
+      {
+        "text": "boasts",
+        "startSec": 3.8617,
+        "endSec": 4.3274
+      },
+      {
+        "text": "beside",
+        "startSec": 4.3397,
+        "endSec": 4.7319
+      },
+      {
+        "text": "the",
+        "startSec": 4.7441,
+        "endSec": 4.8299
+      },
+      {
+        "text": "king",
+        "startSec": 4.8422,
+        "endSec": 5.2343
+      },
+      {
+        "text": "Two",
+        "startSec": 5.589,
+        "endSec": 5.8708
+      },
+      {
+        "text": "Cleopatras",
+        "startSec": 5.8831,
+        "endSec": 6.7287
+      },
+      {
+        "text": "already",
+        "startSec": 6.7409,
+        "endSec": 7.2924
+      },
+      {
+        "text": "and",
+        "startSec": 7.3905,
+        "endSec": 7.5498
+      },
+      {
+        "text": "neither",
+        "startSec": 7.562,
+        "endSec": 7.8929
+      },
+      {
+        "text": "expects",
+        "startSec": 7.9052,
+        "endSec": 8.3831
+      },
+      {
+        "text": "a",
+        "startSec": 8.3953,
+        "endSec": 8.4443
+      },
+      {
+        "text": "third",
+        "startSec": 8.4566,
+        "endSec": 8.9713
+      }
+    ]
+  },
+  "s03_03_vespera": {
+    "text": "In a polygamous court, every new bride is a declaration of war on earlier wives. One spark\u2014and this entire dynasty ignites.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "In",
+        "startSec": 0.1358,
+        "endSec": 0.2461
+      },
+      {
+        "text": "a",
+        "startSec": 0.2583,
+        "endSec": 0.3196
+      },
+      {
+        "text": "polygamous",
+        "startSec": 0.3319,
+        "endSec": 0.8711
+      },
+      {
+        "text": "court",
+        "startSec": 0.8833,
+        "endSec": 1.3245
+      },
+      {
+        "text": "every",
+        "startSec": 1.6064,
+        "endSec": 1.8147
+      },
+      {
+        "text": "new",
+        "startSec": 1.827,
+        "endSec": 2.0353
+      },
+      {
+        "text": "bride",
+        "startSec": 2.0475,
+        "endSec": 2.4642
+      },
+      {
+        "text": "is",
+        "startSec": 2.4765,
+        "endSec": 2.6235
+      },
+      {
+        "text": "a",
+        "startSec": 2.6358,
+        "endSec": 2.7093
+      },
+      {
+        "text": "declaration",
+        "startSec": 2.7216,
+        "endSec": 3.3833
+      },
+      {
+        "text": "of",
+        "startSec": 3.3956,
+        "endSec": 3.4936
+      },
+      {
+        "text": "war",
+        "startSec": 3.5059,
+        "endSec": 3.8735
+      },
+      {
+        "text": "on",
+        "startSec": 3.8858,
+        "endSec": 4.1186
+      },
+      {
+        "text": "earlier",
+        "startSec": 4.1309,
+        "endSec": 4.4617
+      },
+      {
+        "text": "wives",
+        "startSec": 4.474,
+        "endSec": 5.099
+      },
+      {
+        "text": "One",
+        "startSec": 5.4902,
+        "endSec": 5.7598
+      },
+      {
+        "text": "spark",
+        "startSec": 5.772,
+        "endSec": 6.3112
+      },
+      {
+        "text": "and",
+        "startSec": 6.4216,
+        "endSec": 6.5196
+      },
+      {
+        "text": "this",
+        "startSec": 6.5319,
+        "endSec": 6.7035
+      },
+      {
+        "text": "entire",
+        "startSec": 6.7157,
+        "endSec": 7.2181
+      },
+      {
+        "text": "dynasty",
+        "startSec": 7.2304,
+        "endSec": 7.647
+      },
+      {
+        "text": "ignites",
+        "startSec": 7.6593,
+        "endSec": 8.3333
+      }
+    ]
+  },
+  "s03_04_narrator": {
+    "text": "By choosing a bride of pure Macedonian blood, Philip has just insulted his fiercest queen\u2014Olympias of Epirus.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "By",
+        "startSec": 0.0985,
+        "endSec": 0.2442
+      },
+      {
+        "text": "choosing",
+        "startSec": 0.2563,
+        "endSec": 0.6446
+      },
+      {
+        "text": "a",
+        "startSec": 0.6568,
+        "endSec": 0.7175
+      },
+      {
+        "text": "bride",
+        "startSec": 0.7296,
+        "endSec": 1.0209
+      },
+      {
+        "text": "of",
+        "startSec": 1.033,
+        "endSec": 1.118
+      },
+      {
+        "text": "pure",
+        "startSec": 1.1301,
+        "endSec": 1.3607
+      },
+      {
+        "text": "Macedonian",
+        "startSec": 1.3728,
+        "endSec": 2.0767
+      },
+      {
+        "text": "blood",
+        "startSec": 2.0888,
+        "endSec": 2.4044
+      },
+      {
+        "text": "Philip",
+        "startSec": 2.5621,
+        "endSec": 2.8655
+      },
+      {
+        "text": "has",
+        "startSec": 2.8777,
+        "endSec": 3.0354
+      },
+      {
+        "text": "just",
+        "startSec": 3.0476,
+        "endSec": 3.3025
+      },
+      {
+        "text": "insulted",
+        "startSec": 3.3146,
+        "endSec": 3.7757
+      },
+      {
+        "text": "his",
+        "startSec": 3.7879,
+        "endSec": 3.9578
+      },
+      {
+        "text": "fiercest",
+        "startSec": 3.9699,
+        "endSec": 4.4311
+      },
+      {
+        "text": "queen",
+        "startSec": 4.4432,
+        "endSec": 4.7709
+      },
+      {
+        "text": "Olympias",
+        "startSec": 4.965,
+        "endSec": 5.4262
+      },
+      {
+        "text": "of",
+        "startSec": 5.4383,
+        "endSec": 5.5233
+      },
+      {
+        "text": "Epirus",
+        "startSec": 5.5354,
+        "endSec": 6.0572
+      }
+    ]
+  },
+  "s04_00_narrator": {
+    "text": "Queen Olympias\u2014mystic, snake-charmer, and mother of Alexander\u2014steps from the torchlit shadows. At the wedding banquet, fury boils over.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Queen",
+        "startSec": 0.0985,
+        "endSec": 0.3898
+      },
+      {
+        "text": "Olympias",
+        "startSec": 0.402,
+        "endSec": 0.9602
+      },
+      {
+        "text": "mystic",
+        "startSec": 1.1422,
+        "endSec": 1.5306
+      },
+      {
+        "text": "snake-charmer",
+        "startSec": 1.7126,
+        "endSec": 2.4165
+      },
+      {
+        "text": "and",
+        "startSec": 2.5985,
+        "endSec": 2.7077
+      },
+      {
+        "text": "mother",
+        "startSec": 2.7199,
+        "endSec": 3.0233
+      },
+      {
+        "text": "of",
+        "startSec": 3.0354,
+        "endSec": 3.1204
+      },
+      {
+        "text": "Alexander",
+        "startSec": 3.1325,
+        "endSec": 3.7272
+      },
+      {
+        "text": "steps",
+        "startSec": 4.0185,
+        "endSec": 4.4068
+      },
+      {
+        "text": "from",
+        "startSec": 4.4189,
+        "endSec": 4.5645
+      },
+      {
+        "text": "the",
+        "startSec": 4.5767,
+        "endSec": 4.6617
+      },
+      {
+        "text": "torchlit",
+        "startSec": 4.6738,
+        "endSec": 5.1228
+      },
+      {
+        "text": "shadows",
+        "startSec": 5.135,
+        "endSec": 5.6932
+      },
+      {
+        "text": "At",
+        "startSec": 6.5291,
+        "endSec": 6.6747
+      },
+      {
+        "text": "the",
+        "startSec": 6.6869,
+        "endSec": 6.7597
+      },
+      {
+        "text": "wedding",
+        "startSec": 6.7718,
+        "endSec": 7.0874
+      },
+      {
+        "text": "banquet",
+        "startSec": 7.0995,
+        "endSec": 7.5849
+      },
+      {
+        "text": "fury",
+        "startSec": 7.7306,
+        "endSec": 8.0825
+      },
+      {
+        "text": "boils",
+        "startSec": 8.0947,
+        "endSec": 8.4587
+      },
+      {
+        "text": "over",
+        "startSec": 8.4709,
+        "endSec": 8.835
+      }
+    ]
+  },
+  "s04_01_olympias": {
+    "text": "Let Philip play with his seventh bride. He forgets whose blood runs in Alexander\u2019s veins\u2014and what gods answer when Olympias calls.",
+    "speakerKey": "queen_olympias",
+    "voice": "en-US-AriaNeural",
+    "rawWords": [
+      {
+        "text": "Let",
+        "startSec": 0.1026,
+        "endSec": 0.4316
+      },
+      {
+        "text": "Philip",
+        "startSec": 0.4447,
+        "endSec": 0.7869
+      },
+      {
+        "text": "play",
+        "startSec": 0.8,
+        "endSec": 1.0632
+      },
+      {
+        "text": "with",
+        "startSec": 1.0763,
+        "endSec": 1.1947
+      },
+      {
+        "text": "his",
+        "startSec": 1.2079,
+        "endSec": 1.3658
+      },
+      {
+        "text": "seventh",
+        "startSec": 1.379,
+        "endSec": 1.7342
+      },
+      {
+        "text": "bride",
+        "startSec": 1.7474,
+        "endSec": 2.2737
+      },
+      {
+        "text": "He",
+        "startSec": 3.1842,
+        "endSec": 3.3684
+      },
+      {
+        "text": "forgets",
+        "startSec": 3.3816,
+        "endSec": 3.8947
+      },
+      {
+        "text": "whose",
+        "startSec": 3.9079,
+        "endSec": 4.0921
+      },
+      {
+        "text": "blood",
+        "startSec": 4.1052,
+        "endSec": 4.3947
+      },
+      {
+        "text": "runs",
+        "startSec": 4.4079,
+        "endSec": 4.75
+      },
+      {
+        "text": "in",
+        "startSec": 4.7632,
+        "endSec": 4.9079
+      },
+      {
+        "text": "Alexander\u2019s",
+        "startSec": 4.921,
+        "endSec": 5.6447
+      },
+      {
+        "text": "veins",
+        "startSec": 5.6579,
+        "endSec": 6.171
+      },
+      {
+        "text": "and",
+        "startSec": 6.4605,
+        "endSec": 6.6316
+      },
+      {
+        "text": "what",
+        "startSec": 6.6448,
+        "endSec": 6.8421
+      },
+      {
+        "text": "gods",
+        "startSec": 6.8552,
+        "endSec": 7.2105
+      },
+      {
+        "text": "answer",
+        "startSec": 7.2237,
+        "endSec": 7.6447
+      },
+      {
+        "text": "when",
+        "startSec": 7.6579,
+        "endSec": 7.7895
+      },
+      {
+        "text": "Olympias",
+        "startSec": 7.8026,
+        "endSec": 8.3158
+      },
+      {
+        "text": "calls",
+        "startSec": 8.329,
+        "endSec": 8.8816
+      }
+    ]
+  },
+  "s04_02_vespera": {
+    "text": "My own siblings fought civil wars for Egypt\u2019s throne. Yet Olympias carries a storm even I wouldn\u2019t cross lightly.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "My",
+        "startSec": 0.1358,
+        "endSec": 0.3441
+      },
+      {
+        "text": "own",
+        "startSec": 0.3564,
+        "endSec": 0.5647
+      },
+      {
+        "text": "siblings",
+        "startSec": 0.577,
+        "endSec": 1.1407
+      },
+      {
+        "text": "fought",
+        "startSec": 1.153,
+        "endSec": 1.4593
+      },
+      {
+        "text": "civil",
+        "startSec": 1.4716,
+        "endSec": 1.778
+      },
+      {
+        "text": "wars",
+        "startSec": 1.7902,
+        "endSec": 2.1701
+      },
+      {
+        "text": "for",
+        "startSec": 2.1823,
+        "endSec": 2.3294
+      },
+      {
+        "text": "Egypt\u2019s",
+        "startSec": 2.3417,
+        "endSec": 2.8441
+      },
+      {
+        "text": "throne.",
+        "startSec": 2.8564,
+        "endSec": 3.322
+      },
+      {
+        "text": "Yet",
+        "startSec": 3.7132,
+        "endSec": 3.9338
+      },
+      {
+        "text": "Olympias",
+        "startSec": 3.9461,
+        "endSec": 4.5588
+      },
+      {
+        "text": "carries",
+        "startSec": 4.5711,
+        "endSec": 4.9265
+      },
+      {
+        "text": "a",
+        "startSec": 4.9387,
+        "endSec": 5.0
+      },
+      {
+        "text": "storm",
+        "startSec": 5.0122,
+        "endSec": 5.4902
+      },
+      {
+        "text": "even",
+        "startSec": 5.5025,
+        "endSec": 5.7843
+      },
+      {
+        "text": "I",
+        "startSec": 5.7966,
+        "endSec": 5.8824
+      },
+      {
+        "text": "wouldn\u2019t",
+        "startSec": 5.8946,
+        "endSec": 6.2132
+      },
+      {
+        "text": "cross",
+        "startSec": 6.2255,
+        "endSec": 6.5196
+      },
+      {
+        "text": "lightly.",
+        "startSec": 6.5319,
+        "endSec": 7.0221
+      }
+    ]
+  },
+  "s04_02b_narrator": {
+    "text": "Then Attalus toasts a pure Macedonian heir. Furious, Prince Alexander hurls his wine goblet straight across the banquet table.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Then",
+        "startSec": 0.0963,
+        "endSec": 0.2815
+      },
+      {
+        "text": "Attalus",
+        "startSec": 0.293,
+        "endSec": 0.6402
+      },
+      {
+        "text": "toasts",
+        "startSec": 0.6518,
+        "endSec": 0.9875
+      },
+      {
+        "text": "a",
+        "startSec": 0.9991,
+        "endSec": 1.057
+      },
+      {
+        "text": "pure",
+        "startSec": 1.0685,
+        "endSec": 1.2884
+      },
+      {
+        "text": "Macedonian",
+        "startSec": 1.3,
+        "endSec": 2.006
+      },
+      {
+        "text": "heir.",
+        "startSec": 2.0176,
+        "endSec": 2.2491
+      },
+      {
+        "text": "Furious,",
+        "startSec": 3.044,
+        "endSec": 3.6227
+      },
+      {
+        "text": "Prince",
+        "startSec": 3.7616,
+        "endSec": 4.0278
+      },
+      {
+        "text": "Alexander",
+        "startSec": 4.0393,
+        "endSec": 4.5486
+      },
+      {
+        "text": "hurls",
+        "startSec": 4.5602,
+        "endSec": 4.919
+      },
+      {
+        "text": "his",
+        "startSec": 4.9305,
+        "endSec": 5.0694
+      },
+      {
+        "text": "wine",
+        "startSec": 5.081,
+        "endSec": 5.3588
+      },
+      {
+        "text": "goblet",
+        "startSec": 5.3704,
+        "endSec": 5.7292
+      },
+      {
+        "text": "straight",
+        "startSec": 5.7408,
+        "endSec": 6.0995
+      },
+      {
+        "text": "across",
+        "startSec": 6.1111,
+        "endSec": 6.412
+      },
+      {
+        "text": "the",
+        "startSec": 6.4236,
+        "endSec": 6.5162
+      },
+      {
+        "text": "banquet",
+        "startSec": 6.5278,
+        "endSec": 6.9676
+      },
+      {
+        "text": "table.",
+        "startSec": 6.9792,
+        "endSec": 7.4074
+      }
+    ]
+  },
+  "s04_03_alexander": {
+    "text": "Am I a bastard to you?! Say that again!",
+    "speakerKey": "young_prince_alexander",
+    "voice": "en-GB-RyanNeural",
+    "rawWords": [
+      {
+        "text": "Am",
+        "startSec": 0.1,
+        "endSec": 0.2491
+      },
+      {
+        "text": "I",
+        "startSec": 0.2605,
+        "endSec": 0.3637
+      },
+      {
+        "text": "a",
+        "startSec": 0.3752,
+        "endSec": 0.4785
+      },
+      {
+        "text": "bastard",
+        "startSec": 0.4899,
+        "endSec": 0.9027
+      },
+      {
+        "text": "to",
+        "startSec": 0.9142,
+        "endSec": 1.0404
+      },
+      {
+        "text": "you?!",
+        "startSec": 1.0518,
+        "endSec": 1.3615
+      },
+      {
+        "text": "Say",
+        "startSec": 2.1486,
+        "endSec": 2.3895
+      },
+      {
+        "text": "that",
+        "startSec": 2.4009,
+        "endSec": 2.6073
+      },
+      {
+        "text": "again!",
+        "startSec": 2.6188,
+        "endSec": 2.9857
+      }
+    ]
+  },
+  "s04_04_philip": {
+    "text": "You dare raise your hand in my hall, boy?!",
+    "speakerKey": "king_philip_ii",
+    "voice": "en-US-ChristopherNeural",
+    "rawWords": [
+      {
+        "text": "You",
+        "startSec": 0.0976,
+        "endSec": 0.2762
+      },
+      {
+        "text": "dare",
+        "startSec": 0.2881,
+        "endSec": 0.5857
+      },
+      {
+        "text": "raise",
+        "startSec": 0.5976,
+        "endSec": 0.8357
+      },
+      {
+        "text": "your",
+        "startSec": 0.8476,
+        "endSec": 0.9667
+      },
+      {
+        "text": "hand",
+        "startSec": 0.9786,
+        "endSec": 1.2405
+      },
+      {
+        "text": "in",
+        "startSec": 1.2524,
+        "endSec": 1.3119
+      },
+      {
+        "text": "my",
+        "startSec": 1.3238,
+        "endSec": 1.4785
+      },
+      {
+        "text": "hall,",
+        "startSec": 1.4905,
+        "endSec": 1.8595
+      },
+      {
+        "text": "boy?!",
+        "startSec": 2.0976,
+        "endSec": 2.4786
+      }
+    ]
+  },
+  "s04_04b_narrator": {
+    "text": "Drunk with rage, Philip draws his bronze sword, lunges\u2014and trips flat onto the flagstones.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Drunk",
+        "startSec": 0.0985,
+        "endSec": 0.402
+      },
+      {
+        "text": "with",
+        "startSec": 0.4141,
+        "endSec": 0.5597
+      },
+      {
+        "text": "rage",
+        "startSec": 0.5718,
+        "endSec": 0.9966
+      },
+      {
+        "text": "Philip",
+        "startSec": 1.1422,
+        "endSec": 1.482
+      },
+      {
+        "text": "draws",
+        "startSec": 1.4942,
+        "endSec": 1.834
+      },
+      {
+        "text": "his",
+        "startSec": 1.8461,
+        "endSec": 1.9918
+      },
+      {
+        "text": "bronze",
+        "startSec": 2.0039,
+        "endSec": 2.368
+      },
+      {
+        "text": "sword",
+        "startSec": 2.3801,
+        "endSec": 2.6835
+      },
+      {
+        "text": "lunges",
+        "startSec": 2.9141,
+        "endSec": 3.3752
+      },
+      {
+        "text": "and",
+        "startSec": 3.618,
+        "endSec": 3.7515
+      },
+      {
+        "text": "trips",
+        "startSec": 3.7636,
+        "endSec": 4.0548
+      },
+      {
+        "text": "flat",
+        "startSec": 4.067,
+        "endSec": 4.3704
+      },
+      {
+        "text": "onto",
+        "startSec": 4.3825,
+        "endSec": 4.6131
+      },
+      {
+        "text": "the",
+        "startSec": 4.6253,
+        "endSec": 4.7223
+      },
+      {
+        "text": "flagstones",
+        "startSec": 4.7345,
+        "endSec": 5.6204
+      }
+    ]
+  },
+  "s04_05_alexander": {
+    "text": "Look at the man preparing to cross from Europe into Asia\u2014he can\u2019t even cross from one couch to the next!",
+    "speakerKey": "young_prince_alexander",
+    "voice": "en-GB-RyanNeural",
+    "rawWords": [
+      {
+        "text": "Look",
+        "startSec": 0.1,
+        "endSec": 0.3599
+      },
+      {
+        "text": "at",
+        "startSec": 0.3723,
+        "endSec": 0.4342
+      },
+      {
+        "text": "the",
+        "startSec": 0.4465,
+        "endSec": 0.5084
+      },
+      {
+        "text": "man",
+        "startSec": 0.5208,
+        "endSec": 0.7931
+      },
+      {
+        "text": "preparing",
+        "startSec": 0.8055,
+        "endSec": 1.251
+      },
+      {
+        "text": "to",
+        "startSec": 1.2634,
+        "endSec": 1.35
+      },
+      {
+        "text": "cross",
+        "startSec": 1.3624,
+        "endSec": 1.647
+      },
+      {
+        "text": "from",
+        "startSec": 1.6594,
+        "endSec": 1.7955
+      },
+      {
+        "text": "Europe",
+        "startSec": 1.8079,
+        "endSec": 2.1668
+      },
+      {
+        "text": "into",
+        "startSec": 2.1792,
+        "endSec": 2.4267
+      },
+      {
+        "text": "Asia",
+        "startSec": 2.4391,
+        "endSec": 2.8104
+      },
+      {
+        "text": "he",
+        "startSec": 3.0579,
+        "endSec": 3.1322
+      },
+      {
+        "text": "can\u2019t",
+        "startSec": 3.1445,
+        "endSec": 3.4911
+      },
+      {
+        "text": "even",
+        "startSec": 3.5035,
+        "endSec": 3.751
+      },
+      {
+        "text": "cross",
+        "startSec": 3.7634,
+        "endSec": 4.0852
+      },
+      {
+        "text": "from",
+        "startSec": 4.0975,
+        "endSec": 4.246
+      },
+      {
+        "text": "one",
+        "startSec": 4.2584,
+        "endSec": 4.5183
+      },
+      {
+        "text": "couch",
+        "startSec": 4.5307,
+        "endSec": 4.8772
+      },
+      {
+        "text": "to",
+        "startSec": 4.8896,
+        "endSec": 4.9762
+      },
+      {
+        "text": "the",
+        "startSec": 4.9886,
+        "endSec": 5.0752
+      },
+      {
+        "text": "next",
+        "startSec": 5.0876,
+        "endSec": 5.5579
+      }
+    ]
+  },
+  "s04_06_vespera_monologue": {
+    "text": "That humiliation shattered father and son forever\u2014and sealed the king\u2019s fate.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "That",
+        "startSec": 0.1358,
+        "endSec": 0.3564
+      },
+      {
+        "text": "humiliation",
+        "startSec": 0.3686,
+        "endSec": 1.2142
+      },
+      {
+        "text": "shattered",
+        "startSec": 1.2265,
+        "endSec": 1.6431
+      },
+      {
+        "text": "father",
+        "startSec": 1.6554,
+        "endSec": 2.0965
+      },
+      {
+        "text": "and",
+        "startSec": 2.1088,
+        "endSec": 2.2559
+      },
+      {
+        "text": "son",
+        "startSec": 2.2681,
+        "endSec": 2.55
+      },
+      {
+        "text": "forever",
+        "startSec": 2.5623,
+        "endSec": 3.0892
+      },
+      {
+        "text": "and",
+        "startSec": 3.1873,
+        "endSec": 3.3466
+      },
+      {
+        "text": "sealed",
+        "startSec": 3.3588,
+        "endSec": 3.7265
+      },
+      {
+        "text": "the",
+        "startSec": 3.7387,
+        "endSec": 3.8245
+      },
+      {
+        "text": "king\u2019s",
+        "startSec": 3.8367,
+        "endSec": 4.1676
+      },
+      {
+        "text": "fate",
+        "startSec": 4.1799,
+        "endSec": 4.6456
+      }
+    ]
+  },
+  "s05_00_narrator": {
+    "text": "Summer, 336 BC. At the packed stone Theater of Aigai, Philip celebrates his daughter\u2019s wedding\u2014determined to prove his Greek allies love him.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Summer",
+        "startSec": 0.1,
+        "endSec": 0.525
+      },
+      {
+        "text": "336",
+        "startSec": 0.7125,
+        "endSec": 1.725
+      },
+      {
+        "text": "BC",
+        "startSec": 1.7375,
+        "endSec": 2.325
+      },
+      {
+        "text": "At",
+        "startSec": 3.1875,
+        "endSec": 3.325
+      },
+      {
+        "text": "the",
+        "startSec": 3.3375,
+        "endSec": 3.425
+      },
+      {
+        "text": "packed",
+        "startSec": 3.4375,
+        "endSec": 3.75
+      },
+      {
+        "text": "stone",
+        "startSec": 3.7625,
+        "endSec": 4.1125
+      },
+      {
+        "text": "Theater",
+        "startSec": 4.125,
+        "endSec": 4.525
+      },
+      {
+        "text": "of",
+        "startSec": 4.5375,
+        "endSec": 4.625
+      },
+      {
+        "text": "Aigai",
+        "startSec": 4.6375,
+        "endSec": 5.025
+      },
+      {
+        "text": "Philip",
+        "startSec": 5.2125,
+        "endSec": 5.525
+      },
+      {
+        "text": "celebrates",
+        "startSec": 5.5375,
+        "endSec": 6.0625
+      },
+      {
+        "text": "his",
+        "startSec": 6.075,
+        "endSec": 6.2125
+      },
+      {
+        "text": "daughter\u2019s",
+        "startSec": 6.225,
+        "endSec": 6.6125
+      },
+      {
+        "text": "wedding",
+        "startSec": 6.625,
+        "endSec": 6.9875
+      },
+      {
+        "text": "determined",
+        "startSec": 7.2,
+        "endSec": 7.675
+      },
+      {
+        "text": "to",
+        "startSec": 7.6875,
+        "endSec": 7.775
+      },
+      {
+        "text": "prove",
+        "startSec": 7.7875,
+        "endSec": 8.1125
+      },
+      {
+        "text": "his",
+        "startSec": 8.125,
+        "endSec": 8.2875
+      },
+      {
+        "text": "Greek",
+        "startSec": 8.3,
+        "endSec": 8.5875
+      },
+      {
+        "text": "allies",
+        "startSec": 8.6,
+        "endSec": 8.9875
+      },
+      {
+        "text": "love",
+        "startSec": 9.0,
+        "endSec": 9.2125
+      },
+      {
+        "text": "him",
+        "startSec": 9.225,
+        "endSec": 9.5125
+      }
+    ]
+  },
+  "s05_01_philip": {
+    "text": "Fall back! Let the Greeks see that Philip of Macedon needs no spears between himself and his people!",
+    "speakerKey": "king_philip_ii",
+    "voice": "en-US-ChristopherNeural",
+    "rawWords": [
+      {
+        "text": "Fall",
+        "startSec": 0.1,
+        "endSec": 0.4625
+      },
+      {
+        "text": "back!",
+        "startSec": 0.475,
+        "endSec": 0.9625
+      },
+      {
+        "text": "Let",
+        "startSec": 1.825,
+        "endSec": 2.05
+      },
+      {
+        "text": "the",
+        "startSec": 2.0625,
+        "endSec": 2.15
+      },
+      {
+        "text": "Greeks",
+        "startSec": 2.1625,
+        "endSec": 2.525
+      },
+      {
+        "text": "see",
+        "startSec": 2.5375,
+        "endSec": 2.7
+      },
+      {
+        "text": "that",
+        "startSec": 2.7125,
+        "endSec": 2.8875
+      },
+      {
+        "text": "Philip",
+        "startSec": 2.9,
+        "endSec": 3.25
+      },
+      {
+        "text": "of",
+        "startSec": 3.2625,
+        "endSec": 3.375
+      },
+      {
+        "text": "Macedon",
+        "startSec": 3.3875,
+        "endSec": 4.0
+      },
+      {
+        "text": "needs",
+        "startSec": 4.0125,
+        "endSec": 4.275
+      },
+      {
+        "text": "no",
+        "startSec": 4.2875,
+        "endSec": 4.5
+      },
+      {
+        "text": "spears",
+        "startSec": 4.5125,
+        "endSec": 4.975
+      },
+      {
+        "text": "between",
+        "startSec": 4.9875,
+        "endSec": 5.3
+      },
+      {
+        "text": "himself",
+        "startSec": 5.3125,
+        "endSec": 5.8
+      },
+      {
+        "text": "and",
+        "startSec": 5.8125,
+        "endSec": 5.9
+      },
+      {
+        "text": "his",
+        "startSec": 5.9125,
+        "endSec": 6.05
+      },
+      {
+        "text": "people!",
+        "startSec": 6.0625,
+        "endSec": 6.55
+      }
+    ]
+  },
+  "s05_01b_vespera_monologue": {
+    "text": "From the upper stone tiers, I watch the crowded entrance. His guards hold back\u2014leaving a fatal gap behind him.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "From",
+        "startSec": 0.1235,
+        "endSec": 0.3441
+      },
+      {
+        "text": "the",
+        "startSec": 0.3564,
+        "endSec": 0.4789
+      },
+      {
+        "text": "upper",
+        "startSec": 0.4912,
+        "endSec": 0.773
+      },
+      {
+        "text": "stone",
+        "startSec": 0.7853,
+        "endSec": 1.1284
+      },
+      {
+        "text": "tiers",
+        "startSec": 1.1407,
+        "endSec": 1.6309
+      },
+      {
+        "text": "I",
+        "startSec": 1.925,
+        "endSec": 2.0108
+      },
+      {
+        "text": "watch",
+        "startSec": 2.023,
+        "endSec": 2.3417
+      },
+      {
+        "text": "the",
+        "startSec": 2.3539,
+        "endSec": 2.4397
+      },
+      {
+        "text": "crowded",
+        "startSec": 2.452,
+        "endSec": 2.8441
+      },
+      {
+        "text": "entrance",
+        "startSec": 2.8564,
+        "endSec": 3.5304
+      },
+      {
+        "text": "His",
+        "startSec": 3.9216,
+        "endSec": 4.1054
+      },
+      {
+        "text": "guards",
+        "startSec": 4.1177,
+        "endSec": 4.5221
+      },
+      {
+        "text": "hold",
+        "startSec": 4.5343,
+        "endSec": 4.8285
+      },
+      {
+        "text": "back",
+        "startSec": 4.8407,
+        "endSec": 5.2083
+      },
+      {
+        "text": "leaving",
+        "startSec": 5.3064,
+        "endSec": 5.625
+      },
+      {
+        "text": "a",
+        "startSec": 5.6372,
+        "endSec": 5.6863
+      },
+      {
+        "text": "fatal",
+        "startSec": 5.6985,
+        "endSec": 6.0785
+      },
+      {
+        "text": "gap",
+        "startSec": 6.0907,
+        "endSec": 6.3848
+      },
+      {
+        "text": "behind",
+        "startSec": 6.397,
+        "endSec": 6.7892
+      },
+      {
+        "text": "him",
+        "startSec": 6.8015,
+        "endSec": 7.0833
+      }
+    ]
+  },
+  "s05_02_vespera": {
+    "text": "No guards\u2026 Philip, you fool\u2014look behind you!",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "No",
+        "startSec": 0.1084,
+        "endSec": 0.3187
+      },
+      {
+        "text": "guards",
+        "startSec": 0.3304,
+        "endSec": 0.9145
+      },
+      {
+        "text": "Philip",
+        "startSec": 1.2617,
+        "endSec": 1.7406
+      },
+      {
+        "text": "you",
+        "startSec": 2.0444,
+        "endSec": 2.1845
+      },
+      {
+        "text": "fool",
+        "startSec": 2.1963,
+        "endSec": 2.5935
+      },
+      {
+        "text": "look",
+        "startSec": 2.6986,
+        "endSec": 2.8621
+      },
+      {
+        "text": "behind",
+        "startSec": 2.8738,
+        "endSec": 3.2827
+      },
+      {
+        "text": "you",
+        "startSec": 3.2944,
+        "endSec": 3.528
+      }
+    ]
+  },
+  "s05_02b_narrator": {
+    "text": "Out of the shadows sprints Pausanias, one of Philip\u2019s own guards\u2014a concealed Celtic blade gleaming.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Out",
+        "startSec": 0.0963,
+        "endSec": 0.293
+      },
+      {
+        "text": "of",
+        "startSec": 0.3046,
+        "endSec": 0.3856
+      },
+      {
+        "text": "the",
+        "startSec": 0.3972,
+        "endSec": 0.4782
+      },
+      {
+        "text": "shadows",
+        "startSec": 0.4898,
+        "endSec": 0.8949
+      },
+      {
+        "text": "sprints",
+        "startSec": 0.9065,
+        "endSec": 1.2306
+      },
+      {
+        "text": "Pausanias",
+        "startSec": 1.2421,
+        "endSec": 1.9134
+      },
+      {
+        "text": "one",
+        "startSec": 2.0755,
+        "endSec": 2.2143
+      },
+      {
+        "text": "of",
+        "startSec": 2.2259,
+        "endSec": 2.2954
+      },
+      {
+        "text": "Philip\u2019s",
+        "startSec": 2.307,
+        "endSec": 2.6657
+      },
+      {
+        "text": "own",
+        "startSec": 2.6773,
+        "endSec": 2.851
+      },
+      {
+        "text": "guards",
+        "startSec": 2.8625,
+        "endSec": 3.2676
+      },
+      {
+        "text": "a",
+        "startSec": 3.4991,
+        "endSec": 3.5391
+      },
+      {
+        "text": "concealed",
+        "startSec": 3.5454,
+        "endSec": 4.0083
+      },
+      {
+        "text": "Celtic",
+        "startSec": 4.0199,
+        "endSec": 4.425
+      },
+      {
+        "text": "blade",
+        "startSec": 4.4366,
+        "endSec": 4.7259
+      },
+      {
+        "text": "gleaming",
+        "startSec": 4.7375,
+        "endSec": 5.2005
+      }
+    ]
+  },
+  "s05_03_pausanias": {
+    "text": "For my honor\u2014and your betrayal!",
+    "speakerKey": "pausanias",
+    "voice": "en-US-EricNeural",
+    "rawWords": [
+      {
+        "text": "For",
+        "startSec": 0.0967,
+        "endSec": 0.2836
+      },
+      {
+        "text": "my",
+        "startSec": 0.2953,
+        "endSec": 0.4822
+      },
+      {
+        "text": "honor",
+        "startSec": 0.4939,
+        "endSec": 0.8444
+      },
+      {
+        "text": "and",
+        "startSec": 1.0897,
+        "endSec": 1.1948
+      },
+      {
+        "text": "your",
+        "startSec": 1.2065,
+        "endSec": 1.3701
+      },
+      {
+        "text": "betrayal",
+        "startSec": 1.3818,
+        "endSec": 2.0243
+      }
+    ]
+  },
+  "s05_03b_narrator": {
+    "text": "The bronze theater erupts in panic. Guards cut Pausanias down beside the escape horses before anyone can question him alive.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "The",
+        "startSec": 0.0985,
+        "endSec": 0.232
+      },
+      {
+        "text": "bronze",
+        "startSec": 0.2442,
+        "endSec": 0.5597
+      },
+      {
+        "text": "theater",
+        "startSec": 0.5718,
+        "endSec": 0.9238
+      },
+      {
+        "text": "erupts",
+        "startSec": 0.9359,
+        "endSec": 1.3242
+      },
+      {
+        "text": "in",
+        "startSec": 1.3364,
+        "endSec": 1.4699
+      },
+      {
+        "text": "panic.",
+        "startSec": 1.482,
+        "endSec": 1.9675
+      },
+      {
+        "text": "Guards",
+        "startSec": 2.8155,
+        "endSec": 3.1432
+      },
+      {
+        "text": "cut",
+        "startSec": 3.1553,
+        "endSec": 3.3859
+      },
+      {
+        "text": "Pausanias",
+        "startSec": 3.398,
+        "endSec": 3.9806
+      },
+      {
+        "text": "down",
+        "startSec": 3.9927,
+        "endSec": 4.2597
+      },
+      {
+        "text": "beside",
+        "startSec": 4.2718,
+        "endSec": 4.6359
+      },
+      {
+        "text": "the",
+        "startSec": 4.648,
+        "endSec": 4.7451
+      },
+      {
+        "text": "escape",
+        "startSec": 4.7573,
+        "endSec": 5.1335
+      },
+      {
+        "text": "horses",
+        "startSec": 5.1456,
+        "endSec": 5.5583
+      },
+      {
+        "text": "before",
+        "startSec": 5.5704,
+        "endSec": 5.8859
+      },
+      {
+        "text": "anyone",
+        "startSec": 5.898,
+        "endSec": 6.25
+      },
+      {
+        "text": "can",
+        "startSec": 6.2621,
+        "endSec": 6.432
+      },
+      {
+        "text": "question",
+        "startSec": 6.4442,
+        "endSec": 6.8082
+      },
+      {
+        "text": "him",
+        "startSec": 6.8204,
+        "endSec": 6.966
+      },
+      {
+        "text": "alive.",
+        "startSec": 6.9782,
+        "endSec": 7.4879
+      }
+    ]
+  },
+  "s05_04_vespera": {
+    "text": "Dead in seconds. And the killer dies before he can speak a single name. Was it Pausanias\u2019s private grudge\u2026 Olympias\u2019s hand\u2026 Alexander\u2019s ambition\u2026 or Persian gold?",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "Dead",
+        "startSec": 0.0995,
+        "endSec": 0.3446
+      },
+      {
+        "text": "in",
+        "startSec": 0.3569,
+        "endSec": 0.5285
+      },
+      {
+        "text": "seconds.",
+        "startSec": 0.5407,
+        "endSec": 1.276
+      },
+      {
+        "text": "And",
+        "startSec": 1.6667,
+        "endSec": 1.777
+      },
+      {
+        "text": "the",
+        "startSec": 1.7892,
+        "endSec": 1.8872
+      },
+      {
+        "text": "killer",
+        "startSec": 1.8995,
+        "endSec": 2.2059
+      },
+      {
+        "text": "dies",
+        "startSec": 2.2181,
+        "endSec": 2.6593
+      },
+      {
+        "text": "before",
+        "startSec": 2.6716,
+        "endSec": 2.9902
+      },
+      {
+        "text": "he",
+        "startSec": 3.0025,
+        "endSec": 3.1495
+      },
+      {
+        "text": "can",
+        "startSec": 3.1618,
+        "endSec": 3.3211
+      },
+      {
+        "text": "speak",
+        "startSec": 3.3333,
+        "endSec": 3.652
+      },
+      {
+        "text": "a",
+        "startSec": 3.6642,
+        "endSec": 3.7255
+      },
+      {
+        "text": "single",
+        "startSec": 3.7378,
+        "endSec": 4.1177
+      },
+      {
+        "text": "name.",
+        "startSec": 4.1299,
+        "endSec": 4.5466
+      },
+      {
+        "text": "Was",
+        "startSec": 4.9387,
+        "endSec": 5.1348
+      },
+      {
+        "text": "it",
+        "startSec": 5.147,
+        "endSec": 5.3064
+      },
+      {
+        "text": "Pausanias\u2019s",
+        "startSec": 5.3186,
+        "endSec": 6.1887
+      },
+      {
+        "text": "private",
+        "startSec": 6.201,
+        "endSec": 6.679
+      },
+      {
+        "text": "grudge\u2026",
+        "startSec": 6.6912,
+        "endSec": 7.1936
+      },
+      {
+        "text": "Olympias\u2019s",
+        "startSec": 7.5858,
+        "endSec": 8.3456
+      },
+      {
+        "text": "hand\u2026",
+        "startSec": 8.3578,
+        "endSec": 8.897
+      },
+      {
+        "text": "Alexander\u2019s",
+        "startSec": 9.2892,
+        "endSec": 9.951
+      },
+      {
+        "text": "ambition\u2026",
+        "startSec": 9.9633,
+        "endSec": 10.576
+      },
+      {
+        "text": "or",
+        "startSec": 10.8578,
+        "endSec": 10.9681
+      },
+      {
+        "text": "Persian",
+        "startSec": 10.9804,
+        "endSec": 11.4583
+      },
+      {
+        "text": "gold?",
+        "startSec": 11.4706,
+        "endSec": 11.9853
+      }
+    ]
+  },
+  "s05_05_narrator": {
+    "text": "Four suspects, zero confessions\u2014and the throne of Macedon suddenly stands empty.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Four",
+        "startSec": 0.1,
+        "endSec": 0.2125
+      },
+      {
+        "text": "suspects",
+        "startSec": 0.225,
+        "endSec": 0.8375
+      },
+      {
+        "text": "zero",
+        "startSec": 1.0,
+        "endSec": 1.3625
+      },
+      {
+        "text": "confessions",
+        "startSec": 1.375,
+        "endSec": 2.05
+      },
+      {
+        "text": "and",
+        "startSec": 2.2875,
+        "endSec": 2.3875
+      },
+      {
+        "text": "the",
+        "startSec": 2.4,
+        "endSec": 2.475
+      },
+      {
+        "text": "throne",
+        "startSec": 2.4875,
+        "endSec": 2.8125
+      },
+      {
+        "text": "of",
+        "startSec": 2.825,
+        "endSec": 2.9125
+      },
+      {
+        "text": "Macedon",
+        "startSec": 2.925,
+        "endSec": 3.425
+      },
+      {
+        "text": "suddenly",
+        "startSec": 3.4375,
+        "endSec": 3.875
+      },
+      {
+        "text": "stands",
+        "startSec": 3.8875,
+        "endSec": 4.2875
+      },
+      {
+        "text": "empty",
+        "startSec": 4.3,
+        "endSec": 4.725
+      }
+    ]
+  },
+  "s06_00_narrator": {
+    "text": "Within hours, the Macedonian army hails twenty-year-old Alexander as king. Rival claimants vanish in swift, silent palace purges.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Within",
+        "startSec": 0.0985,
+        "endSec": 0.4141
+      },
+      {
+        "text": "hours,",
+        "startSec": 0.4262,
+        "endSec": 0.7903
+      },
+      {
+        "text": "the",
+        "startSec": 0.9117,
+        "endSec": 0.9966
+      },
+      {
+        "text": "Macedonian",
+        "startSec": 1.0088,
+        "endSec": 1.6884
+      },
+      {
+        "text": "army",
+        "startSec": 1.7005,
+        "endSec": 1.9554
+      },
+      {
+        "text": "hails",
+        "startSec": 1.9675,
+        "endSec": 2.3315
+      },
+      {
+        "text": "twenty-year-old",
+        "startSec": 2.3437,
+        "endSec": 3.0233
+      },
+      {
+        "text": "Alexander",
+        "startSec": 3.0354,
+        "endSec": 3.618
+      },
+      {
+        "text": "as",
+        "startSec": 3.6301,
+        "endSec": 3.7393
+      },
+      {
+        "text": "king.",
+        "startSec": 3.7515,
+        "endSec": 4.1155
+      },
+      {
+        "text": "Rival",
+        "startSec": 4.9636,
+        "endSec": 5.4005
+      },
+      {
+        "text": "claimants",
+        "startSec": 5.4126,
+        "endSec": 5.8617
+      },
+      {
+        "text": "vanish",
+        "startSec": 5.8738,
+        "endSec": 6.2015
+      },
+      {
+        "text": "in",
+        "startSec": 6.2136,
+        "endSec": 6.335
+      },
+      {
+        "text": "swift,",
+        "startSec": 6.3471,
+        "endSec": 6.7476
+      },
+      {
+        "text": "silent",
+        "startSec": 6.9296,
+        "endSec": 7.3422
+      },
+      {
+        "text": "palace",
+        "startSec": 7.3544,
+        "endSec": 7.6699
+      },
+      {
+        "text": "purges.",
+        "startSec": 7.682,
+        "endSec": 8.2646
+      }
+    ]
+  },
+  "s06_01_alexander": {
+    "text": "My father\u2019s empire does not die with him. We march east\u2014to Persia, and to the ends of the earth!",
+    "speakerKey": "young_king_alexander",
+    "voice": "en-GB-RyanNeural",
+    "rawWords": [
+      {
+        "text": "My",
+        "startSec": 0.1,
+        "endSec": 0.3404
+      },
+      {
+        "text": "father\u2019s",
+        "startSec": 0.3524,
+        "endSec": 0.7731
+      },
+      {
+        "text": "empire",
+        "startSec": 0.7851,
+        "endSec": 1.1697
+      },
+      {
+        "text": "does",
+        "startSec": 1.1818,
+        "endSec": 1.35
+      },
+      {
+        "text": "not",
+        "startSec": 1.362,
+        "endSec": 1.6024
+      },
+      {
+        "text": "die",
+        "startSec": 1.6144,
+        "endSec": 1.7827
+      },
+      {
+        "text": "with",
+        "startSec": 1.7947,
+        "endSec": 1.963
+      },
+      {
+        "text": "him",
+        "startSec": 1.975,
+        "endSec": 2.2274
+      },
+      {
+        "text": "We",
+        "startSec": 3.0548,
+        "endSec": 3.2711
+      },
+      {
+        "text": "march",
+        "startSec": 3.2832,
+        "endSec": 3.6317
+      },
+      {
+        "text": "east",
+        "startSec": 3.6437,
+        "endSec": 3.9803
+      },
+      {
+        "text": "to",
+        "startSec": 4.1606,
+        "endSec": 4.2567
+      },
+      {
+        "text": "Persia",
+        "startSec": 4.2687,
+        "endSec": 4.7976
+      },
+      {
+        "text": "and",
+        "startSec": 4.9659,
+        "endSec": 5.074
+      },
+      {
+        "text": "to",
+        "startSec": 5.086,
+        "endSec": 5.1702
+      },
+      {
+        "text": "the",
+        "startSec": 5.1822,
+        "endSec": 5.3265
+      },
+      {
+        "text": "ends",
+        "startSec": 5.3385,
+        "endSec": 5.6029
+      },
+      {
+        "text": "of",
+        "startSec": 5.6149,
+        "endSec": 5.699
+      },
+      {
+        "text": "the",
+        "startSec": 5.711,
+        "endSec": 5.8432
+      },
+      {
+        "text": "earth",
+        "startSec": 5.8553,
+        "endSec": 6.3
+      }
+    ]
+  },
+  "s06_01b_narrator": {
+    "text": "Over war maps stretching from Macedon to Persia and Egypt, Vespera sees the terrifying truth: history\u2019s greatest conquest is about to begin.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Over",
+        "startSec": 0.0985,
+        "endSec": 0.317
+      },
+      {
+        "text": "war",
+        "startSec": 0.3291,
+        "endSec": 0.5354
+      },
+      {
+        "text": "maps",
+        "startSec": 0.5476,
+        "endSec": 0.8388
+      },
+      {
+        "text": "stretching",
+        "startSec": 0.851,
+        "endSec": 1.2636
+      },
+      {
+        "text": "from",
+        "startSec": 1.2757,
+        "endSec": 1.4213
+      },
+      {
+        "text": "Macedon",
+        "startSec": 1.4335,
+        "endSec": 1.8825
+      },
+      {
+        "text": "to",
+        "startSec": 1.8947,
+        "endSec": 1.9917
+      },
+      {
+        "text": "Persia",
+        "startSec": 2.0039,
+        "endSec": 2.3922
+      },
+      {
+        "text": "and",
+        "startSec": 2.4044,
+        "endSec": 2.5379
+      },
+      {
+        "text": "Egypt,",
+        "startSec": 2.55,
+        "endSec": 2.9747
+      },
+      {
+        "text": "Vespera",
+        "startSec": 3.1082,
+        "endSec": 3.5088
+      },
+      {
+        "text": "sees",
+        "startSec": 3.5209,
+        "endSec": 3.7636
+      },
+      {
+        "text": "the",
+        "startSec": 3.7757,
+        "endSec": 3.8728
+      },
+      {
+        "text": "terrifying",
+        "startSec": 3.885,
+        "endSec": 4.4675
+      },
+      {
+        "text": "truth:",
+        "startSec": 4.4796,
+        "endSec": 4.8316
+      },
+      {
+        "text": "history\u2019s",
+        "startSec": 5.0136,
+        "endSec": 5.5354
+      },
+      {
+        "text": "greatest",
+        "startSec": 5.5476,
+        "endSec": 5.9966
+      },
+      {
+        "text": "conquest",
+        "startSec": 6.0088,
+        "endSec": 6.5427
+      },
+      {
+        "text": "is",
+        "startSec": 6.5549,
+        "endSec": 6.6762
+      },
+      {
+        "text": "about",
+        "startSec": 6.6883,
+        "endSec": 6.9553
+      },
+      {
+        "text": "to",
+        "startSec": 6.9675,
+        "endSec": 7.0403
+      },
+      {
+        "text": "begin.",
+        "startSec": 7.0524,
+        "endSec": 7.4893
+      }
+    ]
+  },
+  "s06_02_vespera": {
+    "text": "Twenty years old, and already king. Within two years he\u2019ll shatter Persia and march into Egypt\u2014where his general Ptolemy will found the very dynasty that puts me on the throne three centuries from now. If I had warned Philip\u2026 I could have erased my own bloodline.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "Twenty",
+        "startSec": 0.0998,
+        "endSec": 0.5287
+      },
+      {
+        "text": "years",
+        "startSec": 0.5409,
+        "endSec": 0.8228
+      },
+      {
+        "text": "old",
+        "startSec": 0.835,
+        "endSec": 1.1782
+      },
+      {
+        "text": "and",
+        "startSec": 1.3988,
+        "endSec": 1.5458
+      },
+      {
+        "text": "already",
+        "startSec": 1.5581,
+        "endSec": 1.9502
+      },
+      {
+        "text": "king",
+        "startSec": 1.9625,
+        "endSec": 2.3914
+      },
+      {
+        "text": "Within",
+        "startSec": 2.7573,
+        "endSec": 3.1127
+      },
+      {
+        "text": "two",
+        "startSec": 3.125,
+        "endSec": 3.3333
+      },
+      {
+        "text": "years",
+        "startSec": 3.3456,
+        "endSec": 3.75
+      },
+      {
+        "text": "he\u2019ll",
+        "startSec": 3.7622,
+        "endSec": 3.9583
+      },
+      {
+        "text": "shatter",
+        "startSec": 3.9706,
+        "endSec": 4.3137
+      },
+      {
+        "text": "Persia",
+        "startSec": 4.326,
+        "endSec": 4.804
+      },
+      {
+        "text": "and",
+        "startSec": 4.8162,
+        "endSec": 4.9755
+      },
+      {
+        "text": "march",
+        "startSec": 4.9878,
+        "endSec": 5.2941
+      },
+      {
+        "text": "into",
+        "startSec": 5.3064,
+        "endSec": 5.5515
+      },
+      {
+        "text": "Egypt",
+        "startSec": 5.5637,
+        "endSec": 6.0907
+      },
+      {
+        "text": "where",
+        "startSec": 6.201,
+        "endSec": 6.348
+      },
+      {
+        "text": "his",
+        "startSec": 6.3603,
+        "endSec": 6.5319
+      },
+      {
+        "text": "general",
+        "startSec": 6.5441,
+        "endSec": 6.8995
+      },
+      {
+        "text": "Ptolemy",
+        "startSec": 6.9117,
+        "endSec": 7.3774
+      },
+      {
+        "text": "will",
+        "startSec": 7.3897,
+        "endSec": 7.549
+      },
+      {
+        "text": "found",
+        "startSec": 7.5613,
+        "endSec": 7.8922
+      },
+      {
+        "text": "the",
+        "startSec": 7.9044,
+        "endSec": 7.9902
+      },
+      {
+        "text": "very",
+        "startSec": 8.0025,
+        "endSec": 8.2721
+      },
+      {
+        "text": "dynasty",
+        "startSec": 8.2843,
+        "endSec": 8.7745
+      },
+      {
+        "text": "that",
+        "startSec": 8.7867,
+        "endSec": 8.9583
+      },
+      {
+        "text": "puts",
+        "startSec": 8.9706,
+        "endSec": 9.2034
+      },
+      {
+        "text": "me",
+        "startSec": 9.2157,
+        "endSec": 9.3137
+      },
+      {
+        "text": "on",
+        "startSec": 9.326,
+        "endSec": 9.4363
+      },
+      {
+        "text": "the",
+        "startSec": 9.4485,
+        "endSec": 9.5343
+      },
+      {
+        "text": "throne",
+        "startSec": 9.5466,
+        "endSec": 9.8775
+      },
+      {
+        "text": "three",
+        "startSec": 9.8897,
+        "endSec": 10.1348
+      },
+      {
+        "text": "centuries",
+        "startSec": 10.147,
+        "endSec": 10.6495
+      },
+      {
+        "text": "from",
+        "startSec": 10.6617,
+        "endSec": 10.8456
+      },
+      {
+        "text": "now",
+        "startSec": 10.8578,
+        "endSec": 11.1887
+      },
+      {
+        "text": "If",
+        "startSec": 11.5809,
+        "endSec": 11.7402
+      },
+      {
+        "text": "I",
+        "startSec": 11.7525,
+        "endSec": 11.875
+      },
+      {
+        "text": "had",
+        "startSec": 11.8872,
+        "endSec": 12.0956
+      },
+      {
+        "text": "warned",
+        "startSec": 12.1078,
+        "endSec": 12.4877
+      },
+      {
+        "text": "Philip",
+        "startSec": 12.5,
+        "endSec": 13.0515
+      },
+      {
+        "text": "I",
+        "startSec": 13.4436,
+        "endSec": 13.5539
+      },
+      {
+        "text": "could",
+        "startSec": 13.5662,
+        "endSec": 13.7622
+      },
+      {
+        "text": "have",
+        "startSec": 13.7745,
+        "endSec": 13.9093
+      },
+      {
+        "text": "erased",
+        "startSec": 13.9216,
+        "endSec": 14.4485
+      },
+      {
+        "text": "my",
+        "startSec": 14.4608,
+        "endSec": 14.6569
+      },
+      {
+        "text": "own",
+        "startSec": 14.6691,
+        "endSec": 14.8652
+      },
+      {
+        "text": "bloodline",
+        "startSec": 14.8775,
+        "endSec": 15.527
+      }
+    ]
+  },
+  "s06_03_vespera_monologue": {
+    "text": "Without Alexander\u2019s conquest, there is no Ptolemaic Egypt, no great library of Alexandria, and no Cleopatra the Seventh. To save my future, I had to stand silent while a king fell.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "Without",
+        "startSec": 0.1358,
+        "endSec": 0.5157
+      },
+      {
+        "text": "Alexander\u2019s",
+        "startSec": 0.528,
+        "endSec": 1.104
+      },
+      {
+        "text": "conquest,",
+        "startSec": 1.1162,
+        "endSec": 1.7657
+      },
+      {
+        "text": "there",
+        "startSec": 1.9985,
+        "endSec": 2.1211
+      },
+      {
+        "text": "is",
+        "startSec": 2.1333,
+        "endSec": 2.2804
+      },
+      {
+        "text": "no",
+        "startSec": 2.2927,
+        "endSec": 2.501
+      },
+      {
+        "text": "Ptolemaic",
+        "startSec": 2.5133,
+        "endSec": 3.077
+      },
+      {
+        "text": "Egypt,",
+        "startSec": 3.0892,
+        "endSec": 3.5672
+      },
+      {
+        "text": "no",
+        "startSec": 3.8245,
+        "endSec": 4.0328
+      },
+      {
+        "text": "great",
+        "startSec": 4.0451,
+        "endSec": 4.3392
+      },
+      {
+        "text": "library",
+        "startSec": 4.3515,
+        "endSec": 4.7926
+      },
+      {
+        "text": "of",
+        "startSec": 4.8049,
+        "endSec": 4.8907
+      },
+      {
+        "text": "Alexandria,",
+        "startSec": 4.903,
+        "endSec": 5.6627
+      },
+      {
+        "text": "and",
+        "startSec": 5.9078,
+        "endSec": 6.0672
+      },
+      {
+        "text": "no",
+        "startSec": 6.0794,
+        "endSec": 6.251
+      },
+      {
+        "text": "Cleopatra",
+        "startSec": 6.2633,
+        "endSec": 6.9127
+      },
+      {
+        "text": "the",
+        "startSec": 6.925,
+        "endSec": 7.0108
+      },
+      {
+        "text": "Seventh.",
+        "startSec": 7.023,
+        "endSec": 7.6113
+      },
+      {
+        "text": "To",
+        "startSec": 7.9664,
+        "endSec": 8.1135
+      },
+      {
+        "text": "save",
+        "startSec": 8.1258,
+        "endSec": 8.4199
+      },
+      {
+        "text": "my",
+        "startSec": 8.4321,
+        "endSec": 8.5915
+      },
+      {
+        "text": "future,",
+        "startSec": 8.6037,
+        "endSec": 9.1551
+      },
+      {
+        "text": "I",
+        "startSec": 9.4125,
+        "endSec": 9.4983
+      },
+      {
+        "text": "had",
+        "startSec": 9.5105,
+        "endSec": 9.7066
+      },
+      {
+        "text": "to",
+        "startSec": 9.7189,
+        "endSec": 9.8047
+      },
+      {
+        "text": "stand",
+        "startSec": 9.8169,
+        "endSec": 10.16
+      },
+      {
+        "text": "silent",
+        "startSec": 10.1723,
+        "endSec": 10.6992
+      },
+      {
+        "text": "while",
+        "startSec": 10.7115,
+        "endSec": 10.9076
+      },
+      {
+        "text": "a",
+        "startSec": 10.9198,
+        "endSec": 10.9688
+      },
+      {
+        "text": "king",
+        "startSec": 10.9811,
+        "endSec": 11.2385
+      },
+      {
+        "text": "fell.",
+        "startSec": 11.2508,
+        "endSec": 11.6797
+      }
+    ]
+  },
+  "s07_00_narrator": {
+    "text": "Before Vespera can vanish into the stone corridors, Queen Olympias blocks her path.",
+    "speakerKey": "narrator",
+    "voice": "en-GB-ThomasNeural",
+    "rawWords": [
+      {
+        "text": "Before",
+        "startSec": 0.0985,
+        "endSec": 0.4141
+      },
+      {
+        "text": "Vespera",
+        "startSec": 0.4262,
+        "endSec": 0.8752
+      },
+      {
+        "text": "can",
+        "startSec": 0.8874,
+        "endSec": 1.1058
+      },
+      {
+        "text": "vanish",
+        "startSec": 1.118,
+        "endSec": 1.4335
+      },
+      {
+        "text": "into",
+        "startSec": 1.4456,
+        "endSec": 1.6641
+      },
+      {
+        "text": "the",
+        "startSec": 1.6762,
+        "endSec": 1.7854
+      },
+      {
+        "text": "stone",
+        "startSec": 1.7976,
+        "endSec": 2.1252
+      },
+      {
+        "text": "corridors,",
+        "startSec": 2.1374,
+        "endSec": 2.6107
+      },
+      {
+        "text": "Queen",
+        "startSec": 2.7927,
+        "endSec": 3.0961
+      },
+      {
+        "text": "Olympias",
+        "startSec": 3.1082,
+        "endSec": 3.5694
+      },
+      {
+        "text": "blocks",
+        "startSec": 3.5815,
+        "endSec": 3.9092
+      },
+      {
+        "text": "her",
+        "startSec": 3.9214,
+        "endSec": 4.067
+      },
+      {
+        "text": "path.",
+        "startSec": 4.0791,
+        "endSec": 4.5645
+      }
+    ]
+  },
+  "s07_01_olympias": {
+    "text": "You see far too much, Vespera. Tell me\u2014whose side are you on?",
+    "speakerKey": "queen_olympias",
+    "voice": "en-US-AriaNeural",
+    "rawWords": [
+      {
+        "text": "You",
+        "startSec": 0.1026,
+        "endSec": 0.3132
+      },
+      {
+        "text": "see",
+        "startSec": 0.3263,
+        "endSec": 0.5237
+      },
+      {
+        "text": "far",
+        "startSec": 0.5368,
+        "endSec": 0.8263
+      },
+      {
+        "text": "too",
+        "startSec": 0.8395,
+        "endSec": 1.0368
+      },
+      {
+        "text": "much",
+        "startSec": 1.05,
+        "endSec": 1.4579
+      },
+      {
+        "text": "Vespera",
+        "startSec": 1.629,
+        "endSec": 2.2605
+      },
+      {
+        "text": "Tell",
+        "startSec": 3.171,
+        "endSec": 3.4605
+      },
+      {
+        "text": "me",
+        "startSec": 3.4737,
+        "endSec": 3.6842
+      },
+      {
+        "text": "whose",
+        "startSec": 3.8948,
+        "endSec": 4.079
+      },
+      {
+        "text": "side",
+        "startSec": 4.0921,
+        "endSec": 4.3421
+      },
+      {
+        "text": "are",
+        "startSec": 4.3552,
+        "endSec": 4.4342
+      },
+      {
+        "text": "you",
+        "startSec": 4.4474,
+        "endSec": 4.579
+      },
+      {
+        "text": "on",
+        "startSec": 4.5921,
+        "endSec": 4.9343
+      }
+    ]
+  },
+  "s07_02_vespera": {
+    "text": "In Ancient Macedonia, every crown rests on a knife\u2019s edge\u2014and every royal tomb hides an unanswered secret. If you were in my sandals right now\u2026 would you stay silent to save your future, or strike first against Queen Olympias? Tell me below\u2014and next, we step inside the sealed tombs of Vergina and Amphipolis.",
+    "speakerKey": "cleopatra_vespera",
+    "voice": "en-GB-SoniaNeural",
+    "rawWords": [
+      {
+        "text": "In",
+        "startSec": 0.1107,
+        "endSec": 0.2563
+      },
+      {
+        "text": "Ancient",
+        "startSec": 0.2685,
+        "endSec": 0.6568
+      },
+      {
+        "text": "Macedonia",
+        "startSec": 0.6689,
+        "endSec": 1.4213
+      },
+      {
+        "text": "every",
+        "startSec": 1.652,
+        "endSec": 1.9068
+      },
+      {
+        "text": "crown",
+        "startSec": 1.9189,
+        "endSec": 2.283
+      },
+      {
+        "text": "rests",
+        "startSec": 2.2951,
+        "endSec": 2.6592
+      },
+      {
+        "text": "on",
+        "startSec": 2.6714,
+        "endSec": 2.7806
+      },
+      {
+        "text": "a",
+        "startSec": 2.7927,
+        "endSec": 2.8327
+      },
+      {
+        "text": "knife\u2019s",
+        "startSec": 2.8413,
+        "endSec": 3.2053
+      },
+      {
+        "text": "edge",
+        "startSec": 3.2175,
+        "endSec": 3.5451
+      },
+      {
+        "text": "and",
+        "startSec": 3.6665,
+        "endSec": 3.7879
+      },
+      {
+        "text": "every",
+        "startSec": 3.8,
+        "endSec": 4.0427
+      },
+      {
+        "text": "royal",
+        "startSec": 4.0549,
+        "endSec": 4.4311
+      },
+      {
+        "text": "tomb",
+        "startSec": 4.4432,
+        "endSec": 4.7709
+      },
+      {
+        "text": "hides",
+        "startSec": 4.783,
+        "endSec": 5.1107
+      },
+      {
+        "text": "an",
+        "startSec": 5.1228,
+        "endSec": 5.2199
+      },
+      {
+        "text": "unanswered",
+        "startSec": 5.232,
+        "endSec": 5.7296
+      },
+      {
+        "text": "secret",
+        "startSec": 5.7417,
+        "endSec": 6.3485
+      },
+      {
+        "text": "If",
+        "startSec": 6.7354,
+        "endSec": 6.881
+      },
+      {
+        "text": "you",
+        "startSec": 6.8932,
+        "endSec": 7.0024
+      },
+      {
+        "text": "were",
+        "startSec": 7.0146,
+        "endSec": 7.1723
+      },
+      {
+        "text": "in",
+        "startSec": 7.1845,
+        "endSec": 7.2573
+      },
+      {
+        "text": "my",
+        "startSec": 7.2694,
+        "endSec": 7.415
+      },
+      {
+        "text": "sandals",
+        "startSec": 7.4272,
+        "endSec": 7.9369
+      },
+      {
+        "text": "right",
+        "startSec": 7.949,
+        "endSec": 8.1796
+      },
+      {
+        "text": "now",
+        "startSec": 8.1918,
+        "endSec": 8.483
+      },
+      {
+        "text": "would",
+        "startSec": 8.835,
+        "endSec": 8.9563
+      },
+      {
+        "text": "you",
+        "startSec": 8.9685,
+        "endSec": 9.0655
+      },
+      {
+        "text": "stay",
+        "startSec": 9.0777,
+        "endSec": 9.3447
+      },
+      {
+        "text": "silent",
+        "startSec": 9.3568,
+        "endSec": 9.8422
+      },
+      {
+        "text": "to",
+        "startSec": 9.8544,
+        "endSec": 9.9272
+      },
+      {
+        "text": "save",
+        "startSec": 9.9393,
+        "endSec": 10.182
+      },
+      {
+        "text": "your",
+        "startSec": 10.1942,
+        "endSec": 10.2912
+      },
+      {
+        "text": "future",
+        "startSec": 10.3034,
+        "endSec": 10.8374
+      },
+      {
+        "text": "or",
+        "startSec": 11.068,
+        "endSec": 11.1772
+      },
+      {
+        "text": "strike",
+        "startSec": 11.1893,
+        "endSec": 11.5413
+      },
+      {
+        "text": "first",
+        "startSec": 11.5534,
+        "endSec": 11.8932
+      },
+      {
+        "text": "against",
+        "startSec": 11.9053,
+        "endSec": 12.2209
+      },
+      {
+        "text": "Queen",
+        "startSec": 12.233,
+        "endSec": 12.4515
+      },
+      {
+        "text": "Olympias",
+        "startSec": 12.4636,
+        "endSec": 13.1553
+      },
+      {
+        "text": "Tell",
+        "startSec": 13.5084,
+        "endSec": 13.7754
+      },
+      {
+        "text": "me",
+        "startSec": 13.7875,
+        "endSec": 13.921
+      },
+      {
+        "text": "below",
+        "startSec": 13.9331,
+        "endSec": 14.3943
+      },
+      {
+        "text": "and",
+        "startSec": 14.4671,
+        "endSec": 14.6249
+      },
+      {
+        "text": "next",
+        "startSec": 14.637,
+        "endSec": 15.086
+      },
+      {
+        "text": "we",
+        "startSec": 15.3409,
+        "endSec": 15.4623
+      },
+      {
+        "text": "step",
+        "startSec": 15.4744,
+        "endSec": 15.7293
+      },
+      {
+        "text": "inside",
+        "startSec": 15.7414,
+        "endSec": 16.2025
+      },
+      {
+        "text": "the",
+        "startSec": 16.2147,
+        "endSec": 16.3117
+      },
+      {
+        "text": "sealed",
+        "startSec": 16.3239,
+        "endSec": 16.7001
+      },
+      {
+        "text": "tombs",
+        "startSec": 16.7123,
+        "endSec": 17.0885
+      },
+      {
+        "text": "of",
+        "startSec": 17.1006,
+        "endSec": 17.1977
+      },
+      {
+        "text": "Vergina",
+        "startSec": 17.2098,
+        "endSec": 17.7681
+      },
+      {
+        "text": "and",
+        "startSec": 17.7802,
+        "endSec": 17.938
+      },
+      {
+        "text": "Amphipolis",
+        "startSec": 17.9501,
+        "endSec": 18.739
+      }
+    ]
+  }
+}

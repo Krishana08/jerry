@@ -1,0 +1,58 @@
+<template>
+  <style>
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  #root { position: absolute; inset: 0; overflow: hidden; background: #090707; font-family: 'Inter', sans-serif; }
+  .stage-clip { position: absolute; inset: 0; overflow: hidden; }
+  .cam-stage { position: absolute; inset: 0; transform-origin: center center; }
+  .plate-img { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; display: block; }
+  .rig-overlay { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; }
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(10,6,6,0) 54%, rgba(7,4,4,0.68) 100%); pointer-events: none; }
+  .ember { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle, rgba(255,214,130,0.92) 0%, rgba(226,130,45,0) 72%); pointer-events: none; }
+  .nameplate {
+    position: absolute; left: 64px; top: 96px;
+    border-left: 4px solid #d4a64a; padding: 10px 22px;
+    background: linear-gradient(90deg, rgba(12,9,8,0.86) 0%, rgba(12,9,8,0.16) 100%);
+    pointer-events: none;
+  }
+  .tag-main { font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; letter-spacing: 0.12em; color: #f5e2ba; line-height: 1.15; }
+  .tag-sub { font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: 0.14em; color: #d4a64a; margin-top: 4px; }
+
+
+  </style>
+  <div id="root" data-composition-id="s09_cleo_reply" data-start="18.550" data-duration="2.600" data-width="1920" data-height="1080">
+    <div class="stage-clip" data-layout-allow-overflow>
+      <div id="cam-09" class="cam-stage">
+        <img class="plate-img" src="assets/images/plate_02_cleopatra_speak.jpg" alt="Cleopatra dialogue" />
+        <svg class="rig-overlay" data-layout-ignore viewBox="0 0 1920 1080" width="1920" height="1080" aria-hidden="true"><defs><radialGradient id="r09-skin-blend" cx="50%" cy="42%" r="52%"><stop offset="0%" stop-color="#a55a43" stop-opacity="0.88" /><stop offset="55%" stop-color="#a55a43" stop-opacity="0.55" /><stop offset="100%" stop-color="#a55a43" stop-opacity="0" /></radialGradient><radialGradient id="r09-eye-lid" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#a56945" stop-opacity="0.98" /><stop offset="85%" stop-color="#391c16" stop-opacity="0.92" /><stop offset="100%" stop-color="#a56945" stop-opacity="0" /></radialGradient><radialGradient id="r09-royal-aura" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#c9953b" stop-opacity="0.28" /><stop offset="48%" stop-color="#7c4dff" stop-opacity="0.16" /><stop offset="100%" stop-color="#7c4dff" stop-opacity="0" /></radialGradient></defs><g id="r09-aura" opacity="0.48"><ellipse cx="982.9" cy="542.9" rx="492.5" ry="584.8" fill="url(#r09-royal-aura)" /></g><g id="r09-blinks" opacity="0"><ellipse cx="939.7" cy="393.6" rx="37.1" ry="16.6" fill="url(#r09-eye-lid)" /><path d="M 905.7 395.6 Q 939.7 407.0 973.7 395.6" stroke="#120908" stroke-width="3.2" fill="none" stroke-linecap="round" /><ellipse cx="1080.4" cy="392.4" rx="37.1" ry="16.6" fill="url(#r09-eye-lid)" /><path d="M 1046.4 394.4 Q 1080.4 405.8 1114.4 394.4" stroke="#120908" stroke-width="3.2" fill="none" stroke-linecap="round" /></g><g transform="translate(1009.1, 571.0) rotate(-0.23)"><g id="r09-v-A" opacity="0"><path d="M -42.1 0 Q 0 3.4 42.1 0 Q 0 -1.5 -42.1 0 Z" fill="#190807" /><path d="M -45.1 0 Q -15.7 -8.8 0 -4.9 Q 15.7 -8.8 45.1 0 Q 0 1.5 -45.1 0 Z" fill="#5c2319" opacity="0.90" /><path d="M -38.2 1.0 Q 0 11.8 38.2 1.0 Q 0 2.5 -38.2 1.0 Z" fill="#ae6753" opacity="0.94" /></g><g id="r09-v-B" opacity="0"><path d="M -39.2 -1.5 Q 0 -3.9 39.2 -1.5 Q 0 9.8 -39.2 -1.5 Z" fill="#190807" /><path d="M -27.4 -2.0 Q 0 -3.4 27.4 -2.0 L 23.5 2.9 Q 0 3.9 -23.5 2.9 Z" fill="#cab7a5" opacity="0.78" /><path d="M -45.1 0 Q -15.7 -10.3 0 -5.9 Q 15.7 -10.3 45.1 0 Q 0 -2.9 -45.1 0 Z" fill="#5c2319" opacity="0.90" /><path d="M -37.2 3.4 Q 0 14.7 37.2 3.4 Q 0 8.8 -37.2 3.4 Z" fill="#ae6753" opacity="0.94" /></g><g id="r09-v-C" opacity="0"><ellipse cx="0" cy="5.9" rx="44.1" ry="17.6" fill="url(#r09-skin-blend)" /><path d="M -40.2 -1.5 Q 0 -4.9 40.2 -1.5 Q 26.5 15.7 0 16.7 Q -26.5 15.7 -40.2 -1.5 Z" fill="#190807" /><path d="M -20.6 12.2 Q 0 6.9 20.6 12.2 Q 0 16.2 -20.6 12.2 Z" fill="#6e2e28" opacity="0.86" /><path d="M -27.4 -2.9 Q 0 -4.4 27.4 -2.9 L 23.5 2.9 Q 0 3.9 -23.5 2.9 Z" fill="#cab7a5" opacity="0.78" /><path d="M -46.1 -0.5 Q -15.7 -11.3 0 -6.4 Q 15.7 -11.3 46.1 -0.5 Q 0 -3.9 -46.1 -0.5 Z" fill="#5c2319" opacity="0.90" /><path d="M -38.2 5.9 Q 0 22.5 38.2 5.9 Q 0 15.7 -38.2 5.9 Z" fill="#ae6753" opacity="0.94" /></g><g id="r09-v-D" opacity="0"><ellipse cx="0" cy="5.9" rx="44.1" ry="21.6" fill="url(#r09-skin-blend)" /><path d="M -39.2 -2.0 Q 0 -5.9 39.2 -2.0 Q 27.4 22.5 0 24.0 Q -27.4 22.5 -39.2 -2.0 Z" fill="#190807" /><path d="M -22.5 16.7 Q 0 9.8 22.5 16.7 Q 0 23.0 -22.5 16.7 Z" fill="#6e2e28" opacity="0.86" /><path d="M -27.4 -3.4 Q 0 -5.4 27.4 -3.4 L 23.5 2.9 Q 0 4.4 -23.5 2.9 Z" fill="#cab7a5" opacity="0.78" /><path d="M -45.1 -1.0 Q -15.7 -11.8 0 -6.9 Q 15.7 -11.8 45.1 -1.0 Q 0 -4.9 -45.1 -1.0 Z" fill="#5c2319" opacity="0.90" /><path d="M -36.3 8.8 Q 0 29.4 36.3 8.8 Q 0 22.5 -36.3 8.8 Z" fill="#ae6753" opacity="0.94" /></g><g id="r09-v-E" opacity="0"><ellipse cx="0" cy="5.9" rx="41.2" ry="16.7" fill="url(#r09-skin-blend)" /><path d="M -29.4 0.5 Q 0 -4.9 29.4 0.5 Q 23.5 12.7 0 13.7 Q -23.5 12.7 -29.4 0.5 Z" fill="#190807" /><path d="M -16.7 9.8 Q 0 5.9 16.7 9.8 Q 0 12.7 -16.7 9.8 Z" fill="#6e2e28" opacity="0.86" /><path d="M -37.2 0.5 Q -11.8 -8.8 0 -5.4 Q 11.8 -8.8 37.2 0.5 Q 0 -3.4 -37.2 0.5 Z" fill="#5c2319" opacity="0.90" /><path d="M -32.3 4.9 Q 0 17.6 32.3 4.9 Q 0 11.8 -32.3 4.9 Z" fill="#ae6753" opacity="0.94" /></g><g id="r09-v-F" opacity="0"><path d="M -21.6 1.0 Q 0 -3.9 21.6 1.0 Q 17.6 9.8 0 10.8 Q -17.6 9.8 -21.6 1.0 Z" fill="#190807" /><path d="M -31.4 1.0 Q 0 -7.8 31.4 1.0 Q 0 -2.5 -31.4 1.0 Z" fill="#5c2319" opacity="0.90" /><path d="M -27.4 3.9 Q 0 15.7 27.4 3.9 Q 0 9.8 -27.4 3.9 Z" fill="#ae6753" opacity="0.94" /></g><g id="r09-v-G" opacity="0"><path d="M -36.3 -0.5 Q 0 -3.4 36.3 -0.5 Q 0 6.9 -36.3 -0.5 Z" fill="#190807" /><path d="M -25.5 -1.5 L 25.5 -1.5 L 22.5 3.9 Q 0 4.9 -22.5 3.9 Z" fill="#cab7a5" opacity="0.78" /><path d="M -43.1 -0.5 Q -13.7 -9.8 0 -5.9 Q 13.7 -9.8 43.1 -0.5 Q 0 -2.9 -43.1 -0.5 Z" fill="#5c2319" opacity="0.90" /><path d="M -36.3 2.5 Q 0 13.7 36.3 2.5 Q 0 6.4 -36.3 2.5 Z" fill="#ae6753" opacity="0.94" /></g><g id="r09-v-H" opacity="0"><ellipse cx="0" cy="5.9" rx="43.1" ry="16.7" fill="url(#r09-skin-blend)" /><path d="M -37.2 -1.0 Q 0 -4.9 37.2 -1.0 Q 24.5 14.7 0 15.7 Q -24.5 14.7 -37.2 -1.0 Z" fill="#190807" /><path d="M -19.6 10.8 Q 0 1.5 19.6 10.8 Q 0 14.7 -19.6 10.8 Z" fill="#6e2e28" opacity="0.86" /><path d="M -25.5 -2.5 Q 0 -3.4 25.5 -2.5 L 21.6 2.5 Q 0 3.4 -21.6 2.5 Z" fill="#cab7a5" opacity="0.78" /><path d="M -44.1 0 Q -14.7 -10.3 0 -5.9 Q 14.7 -10.3 44.1 0 Q 0 -3.4 -44.1 0 Z" fill="#5c2319" opacity="0.90" /><path d="M -36.3 4.9 Q 0 20.6 36.3 4.9 Q 0 14.7 -36.3 4.9 Z" fill="#ae6753" opacity="0.94" /></g></g></svg>
+      </div>
+    </div>
+    <div class="vignette" data-layout-ignore></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    function bindRig(tl, uid, cues, blinks) {
+      const seen = {};
+      for (const [val, t0, t1] of cues) {
+        const sel = "#" + uid + "-v-" + val;
+        const fi = Math.min(0.025, (t1 - t0) * 0.35);
+        const fo = Math.min(0.028, (t1 - t0) * 0.35);
+        const first = !seen[sel];
+        seen[sel] = true;
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: fi, ease: "none", immediateRender: first }, t0);
+        tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: fo, ease: "none", immediateRender: false }, Math.max(t0 + fi, t1 - fo));
+      }
+      blinks.forEach((bt, i) => {
+        const sel = "#" + uid + "-blinks";
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "power2.in", immediateRender: i === 0 }, bt);
+        tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: 0.10, ease: "power2.out", immediateRender: false }, bt + 0.10);
+      });
+    }
+
+    tl.fromTo("#cam-09", { scale: 1.03, x: 8, y: 2 }, { scale: 1.09, x: -6, y: -4, duration: 2.60, ease: "sine.inOut" }, 0);
+    bindRig(tl, "r09", [["B", 0.1, 0.2], ["C", 0.2, 0.27], ["B", 0.27, 0.41], ["A", 0.41, 0.49], ["C", 0.49, 0.64], ["B", 0.64, 0.78], ["C", 0.78, 0.85], ["E", 0.85, 0.92], ["F", 0.92, 0.99], ["B", 0.99, 1.2], ["C", 1.2, 1.34], ["B", 1.34, 1.48], ["D", 1.48, 1.55], ["C", 1.55, 1.62], ["B", 1.62, 1.76], ["A", 1.76, 1.85], ["B", 1.85, 1.95], ["C", 1.95, 2.09], ["B", 2.09, 2.37]], [1.10]);
+    window.__timelines["s09_cleo_reply"] = tl;
+    tl.seek(0);
+  </script>
+</template>

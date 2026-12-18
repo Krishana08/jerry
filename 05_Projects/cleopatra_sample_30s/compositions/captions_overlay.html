@@ -1,0 +1,58 @@
+<template>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: 'Inter', sans-serif; }
+    #brand-bug {
+      position: absolute; top: 44px; right: 56px;
+      font-size: 28px; font-weight: 600; letter-spacing: 0.20em;
+      color: rgba(242, 222, 180, 0.78);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.88);
+    }
+    .sub-slot {
+      position: absolute; left: 100px; right: 100px; bottom: 56px; height: 84px;
+      display: flex; align-items: center; justify-content: center;
+      pointer-events: none;
+    }
+    .sub-pill {
+      padding: 12px 30px; border-radius: 6px;
+      background: rgba(9, 7, 7, 0.84);
+      font-family: 'Inter', sans-serif; font-size: 33px; font-weight: 600;
+      letter-spacing: 0.01em; color: #f7f1e6; white-space: nowrap;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.92);
+    }
+    .sub-cleo { border-bottom: 3px solid rgba(212, 166, 74, 0.88); }
+    .sub-philip { border-bottom: 3px solid rgba(196, 69, 54, 0.92); color: #ffe8db; }
+  </style>
+  <div id="root" data-composition-id="captions_overlay" data-start="0" data-duration="30" data-width="1920" data-height="1080">
+    <div id="brand-bug" class="clip" data-start="0.15" data-duration="27.45" data-track-index="0">SECRETIVE HISTORY · 337 BC</div>
+        <div id="sub-1" class="clip sub-slot" data-start="0.830" data-duration="2.747" data-track-index="1" data-layout-allow-caption-zone><span id="sub-1-inner" class="sub-pill sub-cleo">Three hundred years before Alexandria fell,</span></div>
+    <div id="sub-2" class="clip sub-slot" data-start="3.577" data-duration="2.423" data-track-index="1" data-layout-allow-caption-zone><span id="sub-2-inner" class="sub-pill sub-cleo">I woke inside Pella's poisoned feast.</span></div>
+    <div id="sub-3" class="clip sub-slot" data-start="6.300" data-duration="2.395" data-track-index="1" data-layout-allow-caption-zone><span id="sub-3-inner" class="sub-pill sub-cleo">Here, Philip's courtiers watch every breath.</span></div>
+    <div id="sub-4" class="clip sub-slot" data-start="8.695" data-duration="2.195" data-track-index="1" data-layout-allow-caption-zone><span id="sub-4-inner" class="sub-pill sub-cleo">One slip, and my bloodline ends.</span></div>
+    <div id="sub-5" class="clip sub-slot" data-start="11.350" data-duration="2.160" data-track-index="1" data-layout-allow-caption-zone><span id="sub-5-inner" class="sub-pill sub-philip">You have an Egyptian tongue, Vespera.</span></div>
+    <div id="sub-6" class="clip sub-slot" data-start="13.510" data-duration="1.440" data-track-index="1" data-layout-allow-caption-zone><span id="sub-6-inner" class="sub-pill sub-philip">Who sent you to my table?</span></div>
+    <div id="sub-7" class="clip sub-slot" data-start="15.250" data-duration="1.938" data-track-index="1" data-layout-allow-caption-zone><span id="sub-7-inner" class="sub-pill sub-cleo">He doesn't know he raised the dynasty</span></div>
+    <div id="sub-8" class="clip sub-slot" data-start="17.188" data-duration="1.212" data-track-index="1" data-layout-allow-caption-zone><span id="sub-8-inner" class="sub-pill sub-cleo">that claims his crown.</span></div>
+    <div id="sub-9" class="clip sub-slot" data-start="18.650" data-duration="2.480" data-track-index="1" data-layout-allow-caption-zone><span id="sub-9-inner" class="sub-pill sub-cleo">Just a Macedonian exile, my King.</span></div>
+    <div id="sub-10" class="clip sub-slot" data-start="21.130" data-duration="2.020" data-track-index="1" data-layout-allow-caption-zone><span id="sub-10-inner" class="sub-pill sub-cleo">Cleopatra never stepped foot here.</span></div>
+    <div id="sub-11" class="clip sub-slot" data-start="23.410" data-duration="1.180" data-track-index="1" data-layout-allow-caption-zone><span id="sub-11-inner" class="sub-pill sub-cleo">Let Philip drink.</span></div>
+    <div id="sub-12" class="clip sub-slot" data-start="24.590" data-duration="3.110" data-track-index="1" data-layout-allow-caption-zone><span id="sub-12-inner" class="sub-pill sub-cleo">Tonight, history forgets his heir and learns my name.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#sub-1-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 0.830);
+    tl.fromTo("#sub-2-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 3.577);
+    tl.fromTo("#sub-3-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 6.300);
+    tl.fromTo("#sub-4-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 8.695);
+    tl.fromTo("#sub-5-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 11.350);
+    tl.fromTo("#sub-6-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 13.510);
+    tl.fromTo("#sub-7-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 15.250);
+    tl.fromTo("#sub-8-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 17.188);
+    tl.fromTo("#sub-9-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 18.650);
+    tl.fromTo("#sub-10-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 21.130);
+    tl.fromTo("#sub-11-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 23.410);
+    tl.fromTo("#sub-12-inner", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }, 24.590);
+    window.__timelines["captions_overlay"] = tl;
+    tl.seek(0);
+  </script>
+</template>

@@ -1,0 +1,193 @@
+{
+  "projectTitle": "SECRETIVE HISTORY — CLEOPATRA IN MACEDONIA 337 BC",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "targetFrames": 900,
+  "audio": {
+    "scoreFile": "score.mp3",
+    "ambienceBedFile": "banquet_fire_bed.mp3",
+    "nativeTargetLufs": -14.0,
+    "nativeFadeFrames": 4,
+    "scoreDuckDb": -13.0
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "shotNumber": 1,
+      "kind": "video",
+      "title": "Waking at the Feast",
+      "sourceClip": "Woman_gripping_dagger_at_banquet_e1388c47.mp4",
+      "trimWindow": "0.00s -> 1.85s",
+      "videoFile": "master_shot01_waking.mp4",
+      "nominalFrames": 141,
+      "speaker": "cleopatra",
+      "dialogueType": "inner_monologue",
+      "voFile": "shot01_vo.wav",
+      "voLeadSec": 0.10,
+      "motion": {
+        "fadeInFrames": 8,
+        "pushScaleTo": 1.06,
+        "pushOrigin": "50% 45%"
+      },
+      "text": "Three hundred years before Alexandria fell, I woke inside Pella's poisoned feast.",
+      "chunks": [
+        "Three hundred years",
+        "before Alexandria fell,",
+        "I woke inside",
+        "Pella's poisoned feast."
+      ]
+    },
+    {
+      "id": "shot_02",
+      "shotNumber": 2,
+      "kind": "video",
+      "title": "Courtiers Turn to Stare",
+      "sourceClip": "Woman_gripping_dagger_at_banquet_e1388c47.mp4",
+      "trimWindow": "2.35s -> 3.90s",
+      "videoFile": "master_shot02_courtiers.mp4",
+      "nominalFrames": 126,
+      "speaker": "cleopatra",
+      "dialogueType": "inner_monologue",
+      "voFile": "shot02_vo.wav",
+      "voLeadSec": 0.08,
+      "motion": {
+        "pushScaleTo": 1.12,
+        "pushOrigin": "60% 42%"
+      },
+      "text": "Here, Philip's courtiers watch every breath. One slip, and my bloodline ends.",
+      "chunks": [
+        "Here, Philip's courtiers",
+        "watch every breath.",
+        "One slip, and",
+        "my bloodline ends."
+      ]
+    },
+    {
+      "id": "shot_03",
+      "shotNumber": 3,
+      "kind": "video",
+      "title": "Philip II Interrogates",
+      "sourceClip": "King_questioning_woman_at_banquet_c6b591ae.mp4",
+      "trimWindow": "0.00s -> 4.03s (untouched 1.0x)",
+      "videoFile": "King_questioning_woman_at_banquet_c6b591ae.mp4",
+      "nominalFrames": 121,
+      "speaker": "philip",
+      "dialogueType": "dialogue",
+      "voFile": null,
+      "text": "You have an Egyptian tongue, Vespera. Who sent you?",
+      "explicitChunks": [
+        { "text": "You have an", "startOffsetSec": 0.0, "endOffsetSec": 1.0 },
+        { "text": "Egyptian tongue, Vespera.", "startOffsetSec": 1.0, "endOffsetSec": 2.58 },
+        { "text": "Who sent you?", "startOffsetSec": 3.44, "endOffsetSec": 4.03 }
+      ]
+    },
+    {
+      "id": "shot_04",
+      "shotNumber": 4,
+      "kind": "video",
+      "title": "Hidden Dagger Close-Up",
+      "sourceClip": "Woman_gripping_dagger_at_banquet_e1388c47.mp4",
+      "trimWindow": "4.00s -> 5.90s (cropped)",
+      "videoFile": "master_shot04_dagger.mp4",
+      "nominalFrames": 112,
+      "speaker": "cleopatra",
+      "dialogueType": "inner_monologue",
+      "voFile": "shot04_vo.wav",
+      "voLeadSec": 0.20,
+      "motion": {
+        "pushScaleTo": 1.09,
+        "pushOrigin": "48% 58%"
+      },
+      "text": "He doesn't know he raised the dynasty that claims his crown.",
+      "chunks": [
+        "He doesn't know",
+        "he raised the dynasty",
+        "that claims his crown."
+      ]
+    },
+    {
+      "id": "shot_05",
+      "shotNumber": 5,
+      "kind": "video",
+      "title": "Cleopatra Replies",
+      "sourceClip": "Woman_walking_in_banquet_hall_11d1726a.mp4",
+      "trimWindow": "0.00s -> 4.03s (untouched 1.0x)",
+      "videoFile": "Woman_walking_in_banquet_hall_11d1726a.mp4",
+      "nominalFrames": 121,
+      "speaker": "cleopatra",
+      "dialogueType": "dialogue",
+      "voFile": null,
+      "text": "Just a Macedonian exile, my King.",
+      "explicitChunks": [
+        { "text": "Just a Macedonian", "startOffsetSec": 1.40, "endOffsetSec": 3.04 },
+        { "text": "exile, my King.", "startOffsetSec": 3.04, "endOffsetSec": 4.03 }
+      ]
+    },
+    {
+      "id": "shot_06",
+      "shotNumber": 6,
+      "kind": "video",
+      "title": "Philip Drinks",
+      "sourceClip": "Woman_gripping_dagger_at_banquet_e1388c47.mp4",
+      "trimWindow": "6.00s -> 7.82s (cropped)",
+      "videoFile": "master_shot06_drinks.mp4",
+      "nominalFrames": 112,
+      "speaker": "cleopatra",
+      "dialogueType": "inner_monologue",
+      "voFile": "shot06_vo.wav",
+      "voLeadSec": 0.20,
+      "motion": {
+        "pushScaleTo": 1.09,
+        "pushOrigin": "52% 39%",
+        "shadowContrastBoost": true
+      },
+      "text": "Cleopatra never stepped foot here. Let Philip drink.",
+      "chunks": [
+        "Cleopatra never",
+        "stepped foot here.",
+        "Let Philip drink."
+      ]
+    },
+    {
+      "id": "shot_07",
+      "shotNumber": 7,
+      "kind": "video",
+      "title": "Moonlit Courtyard Exit",
+      "sourceClip": "Woman_gripping_dagger_at_banquet_e1388c47.mp4",
+      "trimWindow": "8.50s -> 10.00s",
+      "videoFile": "master_shot07_courtyard.mp4",
+      "nominalFrames": 135,
+      "speaker": "cleopatra",
+      "dialogueType": "inner_monologue",
+      "voFile": "shot07_vo.wav",
+      "voLeadSec": 0.10,
+      "motion": {
+        "pushScaleTo": 1.07,
+        "pushOrigin": "50% 34%",
+        "coolMoonlight": true,
+        "fadeOutFrames": 21
+      },
+      "text": "Tonight, history forgets his heir and learns my name.",
+      "chunks": [
+        "Tonight, history",
+        "forgets his heir",
+        "and learns my name."
+      ]
+    },
+    {
+      "id": "shot_08",
+      "shotNumber": 8,
+      "kind": "blackout",
+      "title": "Pure Black Tail",
+      "sourceClip": null,
+      "trimWindow": null,
+      "videoFile": null,
+      "nominalFrames": 32,
+      "speaker": "none",
+      "dialogueType": "none",
+      "voFile": null,
+      "text": ""
+    }
+  ]
+}

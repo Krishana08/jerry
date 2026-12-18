@@ -1,0 +1,375 @@
+{ 
+  "project": { 
+    "channel": "Secretive History", 
+    "title": "What If Cleopatra Woke Up in King Philip II's Macedonia?", 
+    "duration_seconds": 390, 
+    "fps": 30, 
+    "total_frames": 11700, 
+    "resolution": "1920x1080", 
+    "lead_character": { 
+      "public_name": "Cleopatra", 
+      "secret_alias": "Vespera", 
+      "has_aura": true, 
+      "aura_notes": "Subtle royal energy aura exclusive to Cleopatra / Vespera" 
+    } 
+  }, 
+  "scenes": [ 
+    { 
+      "scene_id": "scene_01", 
+      "title": "The Hook: Cleopatra's 300-Year Drop", 
+      "start_sec": 0, 
+      "end_sec": 45, 
+      "location_stamp": "PELLA, MACEDONIA — 337 BC", 
+      "map_beat": "300-year rewind from Alexandria to Pella", 
+      "dialogue": [ 
+        { 
+          "line_id": "s01_01_cleopatra", 
+          "speaker": "CLEOPATRA", 
+          "alias_or_role": "Lead (337 BC Arrival)", 
+          "start_sec": 0, 
+          "end_sec": 45, 
+          "emotion": "intrigued, sharp, magnetic", 
+          "has_aura": true, 
+          "audio_file": "s01_01_cleopatra.wav", 
+          "text": "Three hundred years before I was born… and they dropped me here? Wait—I 
+understand every word they’re saying. Of course I do. My bloodline came from Macedonia—
+Greek is my own tongue. No Alexandria. No marble libraries. Just cold stone and King Philip 
+the Second. If I’m going to survive this court, Cleopatra stays dead. Here… call me 
+Vespera." 
+        } 
+      ] 
+    }, 
+    { 
+      "scene_id": "scene_02", 
+      "title": "Marble Alexandria vs. Muddy Pella", 
+      "start_sec": 45, 
+      "end_sec": 100, 
+      "location_stamp": "PELLA WAR CAMP — 337 BC", 
+      "map_beat": "Northern Macedonia vs. Athens & Thebes", 
+      "dialogue": [ 
+        { 
+          "line_id": "s02_01_philip", 
+          "speaker": "KING PHILIP II", 
+          "alias_or_role": "King of Macedon (Bronze Armor)", 
+          "start_sec": 45, 
+          "end_sec": 63, 
+          "emotion": "booming, commanding, rough", 
+          "has_aura": false, 
+          "audio_file": "s02_01_philip.wav", 
+          "text": "Drink it straight! Only Athenians water down their wine like weaklings! 
+Tomorrow we drill the sarissa phalanx—eighteen feet of Macedonian ash and bronze!" 
+        }, 
+        { 
+          "line_id": "s02_02_vespera", 
+          "speaker": "CLEOPATRA / VESPERA", 
+          "alias_or_role": "Secret Alias in Pella", 
+          "start_sec": 63, 
+          "end_sec": 100, 
+          "emotion": "seductive half-smirk, analytical, sharp", 
+          "has_aura": true, 
+          "audio_file": "s02_02_vespera.wav", 
+          "text": "In Alexandria, power wears silk and builds libraries. In Pella, it smells like 
+woodsmoke, horse sweat, and undiluted wine. Athens sneers at them as frontier barbarians
+—yet Philip has forged the deadliest war machine on Earth. This isn’t a palace. It’s a loaded 
+weapon." 
+        } 
+      ] 
+    }, 
+    { 
+      "scene_id": "scene_03", 
+      "title": "The Name Trap: Two Other Cleopatras", 
+      "start_sec": 100, 
+      "end_sec": 160, 
+      "location_stamp": "ROYAL COURT OF PELLA — 337 BC", 
+      "map_beat": null, 
+      "dialogue": [ 
+        { 
+          "line_id": "s03_01_vespera", 
+          "speaker": "CLEOPATRA / VESPERA", 
+          "alias_or_role": "Secret Alias in Pella", 
+          "start_sec": 100, 
+          "end_sec": 122, 
+          "emotion": "wry surprise, calculating", 
+          "has_aura": true, 
+          "audio_file": "s03_01_vespera.wav", 
+          "text": "A stroke of luck I chose a new name. 'Cleopatra' is already taken—twice. First, 
+Philip’s teenage daughter, Cleopatra of Macedon. Second… his brand-new seventh wife, 
+Cleopatra Eurydice." 
+        }, 
+        { 
+          "line_id": "s03_02_eurydice", 
+          "speaker": "CLEOPATRA EURYDICE", 
+          "alias_or_role": "Philip II's Seventh Wife", 
+          "start_sec": 122, 
+          "end_sec": 138, 
+          "emotion": "poised, guarded, regal", 
+          "has_aura": false, 
+          "audio_file": "s03_02_eurydice.wav", 
+          "text": "I am the king’s Macedonian bride now. The succession belongs to true 
+Macedonian blood." 
+        }, 
+        { 
+          "line_id": "s03_03_vespera", 
+          "speaker": "CLEOPATRA / VESPERA", 
+          "alias_or_role": "Secret Alias in Pella", 
+          "start_sec": 138, 
+          "end_sec": 160, 
+          "emotion": "quiet, sharp, strategic", 
+          "has_aura": true, 
+          "audio_file": "s03_03_vespera.wav", 
+          "text": "In a polygamous court, every new bride is a declaration of war on earlier wives. 
+One spark—and this entire dynasty ignites." 
+        } 
+      ] 
+    }, 
+    { 
+      "scene_id": "scene_04", 
+      "title": "Queen Olympias & The Banquet Sword Clash", 
+      "start_sec": 160, 
+      "end_sec": 225, 
+      "location_stamp": "ROYAL BANQUET HALL — PELLA", 
+      "map_beat": null, 
+      "dialogue": [ 
+        { 
+          "line_id": "s04_01_olympias", 
+          "speaker": "QUEEN OLYMPIAS", 
+          "alias_or_role": "Epirote Queen & Mother of Alexander", 
+          "start_sec": 160, 
+          "end_sec": 176, 
+          "emotion": "low, lethal, menacing", 
+          "has_aura": false, 
+          "audio_file": "s04_01_olympias.wav", 
+          "text": "Let Philip play with his seventh bride. He forgets whose blood runs in 
+Alexander’s veins—and what gods answer when Olympias calls." 
+        }, 
+        { 
+          "line_id": "s04_02_vespera", 
+          "speaker": "CLEOPATRA / VESPERA", 
+          "alias_or_role": "Secret Alias in Pella", 
+          "start_sec": 176, 
+          "end_sec": 191, 
+          "emotion": "wary, intense, sharp", 
+          "has_aura": true, 
+          "audio_file": "s04_02_vespera.wav", 
+          "text": "My own siblings fought civil wars for Egypt’s throne. Yet Olympias carries a 
+storm even I wouldn’t cross lightly." 
+        }, 
+        { 
+          "line_id": "s04_03_alexander", 
+          "speaker": "YOUNG PRINCE ALEXANDER", 
+          "alias_or_role": "20-Year-Old Heir (Lighter Banquet Tunic)", 
+          "start_sec": 191, 
+          "end_sec": 201, 
+          "emotion": "furious, explosive", 
+          "has_aura": false, 
+          "audio_file": "s04_03_alexander.wav", 
+          "text": "Am I a bastard to you?! Say that again!" 
+        }, 
+        { 
+          "line_id": "s04_04_philip", 
+          "speaker": "KING PHILIP II", 
+          "alias_or_role": "King of Macedon (Drawing Bronze Sword)", 
+          "start_sec": 201, 
+          "end_sec": 212, 
+          "emotion": "roaring, enraged", 
+          "has_aura": false, 
+          "audio_file": "s04_04_philip.wav", 
+          "text": "You dare raise your hand in my hall, boy?!" 
+        }, 
+        { 
+          "line_id": "s04_05_alexander", 
+          "speaker": "YOUNG PRINCE ALEXANDER", 
+          "alias_or_role": "20-Year-Old Heir (Mocking After Stumble)", 
+          "start_sec": 212, 
+          "end_sec": 225, 
+          "emotion": "cold, bitter mockery", 
+          "has_aura": false, 
+          "audio_file": "s04_05_alexander.wav", 
+          "text": "Look at the man preparing to cross from Europe into Asia—he can’t even cross 
+from one couch to the next!" 
+        } 
+      ] 
+    }, 
+    { 
+      "scene_id": "scene_05", 
+      "title": "336 BC: Murder at the Theater of Aigai", 
+      "start_sec": 225, 
+      "end_sec": 295, 
+      "location_stamp": "THEATER OF AIGAI — SUMMER 336 BC", 
+      "map_beat": null, 
+      "dialogue": [ 
+        { 
+          "line_id": "s05_01_philip", 
+          "speaker": "KING PHILIP II", 
+          "alias_or_role": "King of Macedon (White Ceremonial Robes)", 
+          "start_sec": 225, 
+          "end_sec": 241, 
+          "emotion": "proud, unguarded, ceremonial", 
+          "has_aura": false, 
+          "audio_file": "s05_01_philip.wav", 
+          "text": "Fall back! Let the Greeks see that Philip of Macedon needs no spears between 
+himself and his people!" 
+        }, 
+        { 
+          "line_id": "s05_02_vespera", 
+          "speaker": "CLEOPATRA / VESPERA", 
+          "alias_or_role": "Secret Alias Watching From Upper Tiers", 
+          "start_sec": 241, 
+          "end_sec": 253, 
+          "emotion": "urgent dread, alarmed", 
+          "has_aura": true, 
+          "audio_file": "s05_02_vespera.wav", 
+          "text": "No guards… Philip, you fool—look behind you!" 
+        }, 
+        { 
+          "line_id": "s05_03_pausanias", 
+          "speaker": "PAUSANIAS", 
+          "alias_or_role": "Bodyguard Assassin (Celtic Dagger Lunge)", 
+          "start_sec": 253, 
+          "end_sec": 265, 
+          "emotion": "snarling, vengeful", 
+          "has_aura": false, 
+          "audio_file": "s05_03_pausanias.wav", 
+          "text": "For my honor—and your betrayal!" 
+        }, 
+        { 
+          "line_id": "s05_04_vespera", 
+          "speaker": "CLEOPATRA / VESPERA", 
+          "alias_or_role": "Secret Alias in Chaos Aftermath", 
+          "start_sec": 265, 
+          "end_sec": 295, 
+          "emotion": "intense, investigative, sharp", 
+          "has_aura": true, 
+          "audio_file": "s05_04_vespera.wav", 
+          "text": "Dead in seconds. And the killer dies before he can speak a single name. Was it 
+Pausanias’s private grudge… Olympias’s hand… Alexander’s ambition… or Persian gold?" 
+        } 
+      ] 
+    }, 
+    { 
+      "scene_id": "scene_06", 
+      "title": "Alexander's Rise & The Bloodline Paradox", 
+      "start_sec": 295, 
+      "end_sec": 355, 
+      "location_stamp": "MACEDONIA TO EGYPT — 336 BC", 
+      "map_beat": "Alexander's conquest east to Persia and south to Egypt (Ptolemy)", 
+      "dialogue": [ 
+        { 
+          "line_id": "s06_01_alexander", 
+          "speaker": "YOUNG KING ALEXANDER", 
+          "alias_or_role": "Newly Hailed King (Armor & Royal Cloak)", 
+          "start_sec": 295, 
+          "end_sec": 312, 
+          "emotion": "commanding, triumphant, fierce", 
+          "has_aura": false, 
+          "audio_file": "s06_01_alexander.wav", 
+          "text": "My father’s empire does not die with him. We march east—to Persia, and to 
+the ends of the earth!" 
+        }, 
+        { 
+          "line_id": "s06_02_vespera", 
+          "speaker": "CLEOPATRA / VESPERA", 
+          "alias_or_role": "Secret Alias Weighing Bloodline Paradox", 
+          "start_sec": 312, 
+          "end_sec": 355, 
+          "emotion": "conflicted, sharp, resolute", 
+          "has_aura": true, 
+          "audio_file": "s06_02_vespera.wav", 
+          "text": "Twenty years old, and already king. Within two years he’ll shatter Persia and 
+march into Egypt—where his general Ptolemy will found the very dynasty that puts me on 
+the throne three centuries from now. If I had warned Philip… I could have erased my own 
+bloodline." 
+        } 
+      ] 
+    }, 
+    { 
+      "scene_id": "scene_07", 
+      "title": "The Final Dilemma & Bridge", 
+      "start_sec": 355, 
+      "end_sec": 390, 
+      "location_stamp": "TOMBS OF VERGINA & AMPHIPOLIS", 
+      "map_beat": null, 
+      "dialogue": [ 
+        { 
+          "line_id": "s07_01_olympias", 
+          "speaker": "QUEEN OLYMPIAS", 
+          "alias_or_role": "Epirote Queen Confronting Vespera", 
+          "start_sec": 355, 
+          "end_sec": 366, 
+          "emotion": "menacing, piercing challenge", 
+          "has_aura": false, 
+          "audio_file": "s07_01_olympias.wav", 
+          "text": "You see far too much, Vespera. Tell me—whose side are you on?" 
+        }, 
+        { 
+          "line_id": "s07_02_vespera", 
+          "speaker": "CLEOPATRA / VESPERA", 
+          "alias_or_role": "Final Dilemma & Next-Episode Bridge", 
+          "start_sec": 366, 
+          "end_sec": 390, 
+          "emotion": "seductive, fearless half-smile, engaging", 
+          "has_aura": true, 
+          "audio_file": "s07_02_vespera.wav", 
+          "text": "In Ancient Macedonia, every crown rests on a knife’s edge—and every royal 
+tomb hides an unanswered secret. If you were in my sandals right now… would you stay 
+silent to save your future, or strike first against Queen Olympias? Tell me below—and next, 
+we step inside the sealed tombs of Vergina and Amphipolis." 
+        } 
+      ] 
+    } 
+  ] 
+} 
+``` [be4276aa-fe40-4d49-82b5-89540ea7a658] 
+ 
+--- 
+ 
+## Part 2: Antigravity Prompt — Read Uploaded Script, Generate/Sync Voiceover & Animate 
+Speaking Characters 
+ 
+Once you upload `script_cleopatra_vespera_macedonia.json` into `G:\My Drive\Cleopatra` 
+(alongside your extracted character/map folders), paste this prompt into **Google 
+Antigravity**: 
+ 
+```text 
+Read my uploaded script file (`G:\My 
+Drive\Cleopatra\script_cleopatra_vespera_macedonia.json` or `.txt`) and my character/map 
+assets from `G:\My Drive\Cleopatra` to build a complete 16:9 YouTube animated movie 
+project (1920x1080, 30fps, 390 seconds / 6m 30s / 11700 frames) for "Secretive History" 
+where every character speaks their dialogue lines in sync with voiceover audio. 
+ 
+### 1. SCRIPT PARSING & VOICEOVER GENERATION / SYNC 
+- Parse `script_cleopatra_vespera_macedonia.json` (ignoring any `.zip` files in `G:\My 
+Drive\Cleopatra`). 
+- Check if per-line audio files (`s01_01_cleopatra.wav`, `s02_01_philip.wav`, etc.) or 
+`voiceover.wav` / `voiceover.mp3` already exist in `G:\My Drive\Cleopatra` or `./assets/`. 
+- If any character dialogue audio file is missing: 
+  - Check what local TTS / speech synthesis tools or Python/Node audio packages are 
+installed in this environment (e.g., `pyttsx3`, `edge-tts`, `gTTS`, Windows SAPI/PowerShell 
+TTS, or Web/FFmpeg synthesis) and generate distinct voiceover audio files per speaker 
+(`CLEOPATRA / VESPERA`, `KING PHILIP II`, `YOUNG PRINCE ALEXANDER`, `YOUNG 
+KING ALEXANDER`, `QUEEN OLYMPIAS`, `CLEOPATRA EURYDICE`, `PAUSANIAS`) 
+matching each dialogue line's exact `text` and `emotion`—with automatic silent/SFX fallback 
+if no offline/online TTS engine is available so builds never fail. 
+- Duck background music (`bgm.mp3`, if present) to ~ -18dB whenever character dialogue 
+plays. 
+ 
+### 2. SPEAKING CHARACTER & MOVIE SCENE ANIMATION 
+- Map each `dialogue` entry (`start_sec` to `end_sec`) to its matching character folder in `G:
+\My Drive\Cleopatra` (`cleopatra/`, `philip 2/`, `alexander/`, `olympias/`, `cleopatra eurydice/`, 
+`princess cleopatra/`, `pausanias/`, `map/`), with automatic procedural dark-cel-shaded SVG/
+Canvas fallback if a folder or file is missing. 
+- Animate speaking characters like a real animated movie: 
+  - Play `.mp4` clips directly when available, and animate still frames using speech-cadence 
+lip/jaw/brow/head/blink micro-motion synced to each line's audio timing and `emotion`. 
+  - Keep the subtle royal energy aura (`has_aura: true`) exclusively on Cleopatra / Vespera, 
+and keep supporting characters (`has_aura: false`) without an aura. 
+  - Include animated map beats in Scenes 1, 2, and 6, action impact motion on the banquet 
+clash (Scene 4) and Aigai assassination (Scene 5), and clean bottom-third subtitles showing 
+speaker + line. 
+ 
+### 3. BUILD & VERIFICATION 
+- Run `tsc --noEmit -p tsconfig.json` and `remotion bundle src/index.ts` (must exit 0). 
+- Render `output/cleopatra_vespera_speaking_movie.mp4` (H.264, 1920x1080, 30fps, 
+yuv420p, AAC), check video and audio streams with `ffprobe`, and export preview frames 
+from Scenes 1, 2, 3, 4, 5, 6, and 7 to verify character framing and subtitles. 
+``` [be4276aa-fe40-4d49-82b5-89540ea7a658]

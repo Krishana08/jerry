@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --ground: #090707; --ink: #f7ead0; --font-display: 'Playfair Display', serif; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1920" data-height="1080">
+      <div id="s01_goblet_open" class="clip" data-composition-id="s01_goblet_open" data-composition-src="compositions/s01_goblet_open.html" data-start="0.000" data-duration="1.800" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s02_banquet_wide" class="clip" data-composition-id="s02_banquet_wide" data-composition-src="compositions/s02_banquet_wide.html" data-start="1.800" data-duration="2.300" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s03_cleo_speak" class="clip" data-composition-id="s03_cleo_speak" data-composition-src="compositions/s03_cleo_speak.html" data-start="4.100" data-duration="2.400" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s04_cleo_react" class="clip" data-composition-id="s04_cleo_react" data-composition-src="compositions/s04_cleo_react.html" data-start="6.500" data-duration="2.300" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s05_macro_map" class="clip" data-composition-id="s05_macro_map" data-composition-src="compositions/s05_macro_map.html" data-start="8.800" data-duration="2.350" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s06_philip_speak" class="clip" data-composition-id="s06_philip_speak" data-composition-src="compositions/s06_philip_speak.html" data-start="11.150" data-duration="3.900" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s07_cleo_thought" class="clip" data-composition-id="s07_cleo_thought" data-composition-src="compositions/s07_cleo_thought.html" data-start="15.050" data-duration="2.050" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s08_hall_tension" class="clip" data-composition-id="s08_hall_tension" data-composition-src="compositions/s08_hall_tension.html" data-start="17.100" data-duration="1.450" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s09_cleo_reply" class="clip" data-composition-id="s09_cleo_reply" data-composition-src="compositions/s09_cleo_reply.html" data-start="18.550" data-duration="2.600" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s10_cleo_climax" class="clip" data-composition-id="s10_cleo_climax" data-composition-src="compositions/s10_cleo_climax.html" data-start="21.150" data-duration="6.530" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s11_title_sting" class="clip" data-composition-id="s11_title_sting" data-composition-src="compositions/s11_title_sting.html" data-start="27.680" data-duration="2.320" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="captions_overlay" class="clip" data-composition-id="captions_overlay" data-composition-src="compositions/captions_overlay.html" data-start="0" data-duration="30" data-track-index="1" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+      <audio id="vo-line_01" class="clip" src="assets/audio/line_01.wav" data-start="0.800" data-duration="5.163" data-volume="1.05" data-track-index="3"></audio>
+      <audio id="vo-line_02" class="clip" src="assets/audio/line_02.wav" data-start="6.300" data-duration="4.565" data-volume="1.05" data-track-index="3"></audio>
+      <audio id="vo-line_03" class="clip" src="assets/audio/line_03.wav" data-start="11.350" data-duration="3.582" data-volume="1.05" data-track-index="3"></audio>
+      <audio id="vo-line_04" class="clip" src="assets/audio/line_04.wav" data-start="15.250" data-duration="3.119" data-volume="1.05" data-track-index="3"></audio>
+      <audio id="vo-line_05" class="clip" src="assets/audio/line_05.wav" data-start="18.650" data-duration="4.459" data-volume="1.05" data-track-index="3"></audio>
+      <audio id="vo-line_06" class="clip" src="assets/audio/line_06.wav" data-start="23.400" data-duration="4.279" data-volume="1.05" data-track-index="3"></audio>
+      <audio id="sfx-goblet-open" class="clip" src="assets/audio/sfx_goblet.wav" data-start="0.15" data-duration="1.10" data-volume="0.72" data-track-index="2"></audio>
+      <audio id="sfx-whoosh-1" class="clip" src="assets/audio/sfx_whoosh.wav" data-start="6.10" data-duration="0.55" data-volume="0.65" data-track-index="2"></audio>
+      <audio id="sfx-goblet-philip" class="clip" src="assets/audio/sfx_goblet.wav" data-start="11.05" data-duration="1.10" data-volume="0.85" data-track-index="2"></audio>
+      <audio id="sfx-whoosh-2" class="clip" src="assets/audio/sfx_whoosh.wav" data-start="18.25" data-duration="0.55" data-volume="0.65" data-track-index="2"></audio>
+      <audio id="sfx-climax-sting" class="clip" src="assets/audio/sfx_sting.wav" data-start="27.68" data-duration="2.20" data-volume="0.90" data-track-index="2"></audio>
+      <audio id="bgm-underscore" class="clip" src="assets/audio/bgm.wav" data-start="0" data-duration="30" data-volume="0.30" data-fade-in="0.8" data-fade-out="1.4" data-track-index="4"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.to({}, { duration: 30 }, 0);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+{
+  "series": "Secretive History — Cleopatra Chronicles",
+  "engine": "kokoro-onnx",
+  "modelFiles": {
+    "onnx": "tools/models/kokoro/kokoro-v1.0.onnx",
+    "voices": "tools/models/kokoro/voices-v1.0.bin",
+    "modelRelease": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0"
+  },
+  "fallbackEngine": "edge-tts",
+  "lipSyncTools": {
+    "visemes": "tools/rhubarb/Rhubarb-Lip-Sync-1.14.0-Windows/rhubarb.exe",
+    "videoPlates": "Google Flow (.mp4 hero/action clips)"
+  },
+  "lockedCast": {
+    "cleopatra": {
+      "displayName": "CLEOPATRA VII (VESPERA)",
+      "role": "Lead Protagonist & 1st-Person Internal Monologue",
+      "lockedAcrossAllEpisodes": true,
+      "kokoroBlend": [
+        { "voice": "bf_emma", "weight": 0.6 },
+        { "voice": "af_bella", "weight": 0.4 }
+      ],
+      "speed": 0.96,
+      "lang": "en-us",
+      "monologueStyle": { "speed": 0.94, "note": "Calm, intimate, razor-sharp 1st-person inner voice" },
+      "dialogueStyle": { "speed": 0.98, "note": "Controlled, poised, regal court authority" },
+      "edgeTtsFallback": { "voice": "en-GB-SoniaNeural", "rate": "-3%", "pitch": "-2Hz" },
+      "hasRoyalAura": true
+    },
+    "king_philip_ii": {
+      "displayName": "KING PHILIP II",
+      "role": "King of Macedon",
+      "lockedAcrossAllEpisodes": true,
+      "kokoroBlend": [{ "voice": "am_adam", "weight": 1.0 }],
+      "speed": 0.93,
+      "lang": "en-us",
+      "edgeTtsFallback": { "voice": "en-US-ChristopherNeural", "rate": "-5%", "pitch": "-6Hz" },
+      "hasRoyalAura": false
+    },
+    "queen_olympias": {
+      "displayName": "QUEEN OLYMPIAS",
+      "role": "Epirote Queen & Mother of Alexander",
+      "lockedAcrossAllEpisodes": true,
+      "kokoroBlend": [
+        { "voice": "bf_isabella", "weight": 0.65 },
+        { "voice": "af_sarah", "weight": 0.35 }
+      ],
+      "speed": 0.92,
+      "lang": "en-us",
+      "edgeTtsFallback": { "voice": "en-US-AriaNeural", "rate": "-5%", "pitch": "-5Hz" },
+      "hasRoyalAura": false
+    },
+    "alexander": {
+      "displayName": "PRINCE / KING ALEXANDER",
+      "role": "20-Year-Old Macedonian Heir",
+      "lockedAcrossAllEpisodes": true,
+      "kokoroBlend": [{ "voice": "bm_george", "weight": 0.55 }, { "voice": "am_michael", "weight": 0.45 }],
+      "speed": 1.02,
+      "lang": "en-us",
+      "edgeTtsFallback": { "voice": "en-GB-RyanNeural", "rate": "+1%", "pitch": "+0Hz" },
+      "hasRoyalAura": false
+    },
+    "cleopatra_eurydice": {
+      "displayName": "CLEOPATRA EURYDICE",
+      "role": "Philip II's Seventh Wife",
+      "lockedAcrossAllEpisodes": true,
+      "kokoroBlend": [{ "voice": "af_nicole", "weight": 1.0 }],
+      "speed": 0.98,
+      "lang": "en-us",
+      "edgeTtsFallback": { "voice": "en-GB-LibbyNeural", "rate": "-1%", "pitch": "+1Hz" },
+      "hasRoyalAura": false
+    },
+    "princess_cleopatra": {
+      "displayName": "PRINCESS CLEOPATRA",
+      "role": "Philip II's Macedonian Daughter",
+      "lockedAcrossAllEpisodes": true,
+      "kokoroBlend": [{ "voice": "af_sky", "weight": 1.0 }],
+      "speed": 1.0,
+      "lang": "en-us",
+      "edgeTtsFallback": { "voice": "en-US-JennyNeural", "rate": "+0%", "pitch": "+2Hz" },
+      "hasRoyalAura": false
+    },
+    "pausanias": {
+      "displayName": "PAUSANIAS",
+      "role": "Royal Bodyguard Assassin",
+      "lockedAcrossAllEpisodes": true,
+      "kokoroBlend": [{ "voice": "bm_lewis", "weight": 1.0 }],
+      "speed": 0.98,
+      "lang": "en-us",
+      "edgeTtsFallback": { "voice": "en-US-EricNeural", "rate": "-2%", "pitch": "-6Hz" },
+      "hasRoyalAura": false
+    }
+  }
+}

@@ -1,0 +1,1043 @@
+{
+  "voice_locks": {
+    "cleopatra": "60% bf_emma + 40% af_bella (Kokoro-82M)",
+    "king_philip_ii": "100% am_adam (Kokoro-82M)"
+  },
+  "assets": {
+    "bgm": "assets/audio/bgm.wav",
+    "sfx_goblet": "assets/audio/sfx_goblet.wav",
+    "sfx_whoosh": "assets/audio/sfx_whoosh.wav",
+    "sfx_sting": "assets/audio/sfx_sting.wav"
+  },
+  "lines": [
+    {
+      "id": "line_01",
+      "speaker": "cleopatra",
+      "display_name": "CLEOPATRA VII",
+      "alias": "VESPERA",
+      "mode": "monologue",
+      "speed": 0.94,
+      "text": "Three hundred years before Alexandria fell, I woke inside Pella's poisoned feast.",
+      "phrases": [
+        "Three hundred years before Alexandria fell,",
+        "I woke inside Pella's poisoned feast."
+      ],
+      "audio_src": "assets/audio/line_01.wav",
+      "duration": 5.163,
+      "mouthCues": [
+        {
+          "start": 0.0,
+          "end": 0.03,
+          "value": "X"
+        },
+        {
+          "start": 0.03,
+          "end": 0.26,
+          "value": "B"
+        },
+        {
+          "start": 0.26,
+          "end": 0.4,
+          "value": "D"
+        },
+        {
+          "start": 0.4,
+          "end": 0.61,
+          "value": "B"
+        },
+        {
+          "start": 0.61,
+          "end": 0.75,
+          "value": "C"
+        },
+        {
+          "start": 0.75,
+          "end": 0.82,
+          "value": "E"
+        },
+        {
+          "start": 0.82,
+          "end": 0.89,
+          "value": "B"
+        },
+        {
+          "start": 0.89,
+          "end": 0.99,
+          "value": "A"
+        },
+        {
+          "start": 0.99,
+          "end": 1.06,
+          "value": "B"
+        },
+        {
+          "start": 1.06,
+          "end": 1.12,
+          "value": "G"
+        },
+        {
+          "start": 1.12,
+          "end": 1.19,
+          "value": "E"
+        },
+        {
+          "start": 1.19,
+          "end": 1.26,
+          "value": "B"
+        },
+        {
+          "start": 1.26,
+          "end": 1.33,
+          "value": "C"
+        },
+        {
+          "start": 1.33,
+          "end": 1.54,
+          "value": "B"
+        },
+        {
+          "start": 1.54,
+          "end": 1.68,
+          "value": "C"
+        },
+        {
+          "start": 1.68,
+          "end": 2.03,
+          "value": "B"
+        },
+        {
+          "start": 2.03,
+          "end": 2.1,
+          "value": "C"
+        },
+        {
+          "start": 2.1,
+          "end": 2.31,
+          "value": "E"
+        },
+        {
+          "start": 2.31,
+          "end": 2.66,
+          "value": "C"
+        },
+        {
+          "start": 2.66,
+          "end": 2.7,
+          "value": "B"
+        },
+        {
+          "start": 2.7,
+          "end": 2.74,
+          "value": "C"
+        },
+        {
+          "start": 2.74,
+          "end": 2.81,
+          "value": "B"
+        },
+        {
+          "start": 2.81,
+          "end": 2.88,
+          "value": "F"
+        },
+        {
+          "start": 2.88,
+          "end": 2.95,
+          "value": "E"
+        },
+        {
+          "start": 2.95,
+          "end": 3.37,
+          "value": "B"
+        },
+        {
+          "start": 3.37,
+          "end": 3.44,
+          "value": "D"
+        },
+        {
+          "start": 3.44,
+          "end": 3.51,
+          "value": "C"
+        },
+        {
+          "start": 3.51,
+          "end": 3.59,
+          "value": "A"
+        },
+        {
+          "start": 3.59,
+          "end": 3.75,
+          "value": "C"
+        },
+        {
+          "start": 3.75,
+          "end": 3.96,
+          "value": "B"
+        },
+        {
+          "start": 3.96,
+          "end": 4.04,
+          "value": "A"
+        },
+        {
+          "start": 4.04,
+          "end": 4.23,
+          "value": "E"
+        },
+        {
+          "start": 4.23,
+          "end": 4.58,
+          "value": "B"
+        },
+        {
+          "start": 4.58,
+          "end": 4.65,
+          "value": "G"
+        },
+        {
+          "start": 4.65,
+          "end": 5.14,
+          "value": "B"
+        },
+        {
+          "start": 5.14,
+          "end": 5.16,
+          "value": "X"
+        }
+      ],
+      "subtitleCues": [
+        {
+          "text": "Three hundred years before Alexandria fell,",
+          "start": 0.03,
+          "end": 2.777
+        },
+        {
+          "text": "I woke inside Pella's poisoned feast.",
+          "start": 2.777,
+          "end": 5.2
+        }
+      ]
+    },
+    {
+      "id": "line_02",
+      "speaker": "cleopatra",
+      "display_name": "CLEOPATRA VII",
+      "alias": "VESPERA",
+      "mode": "monologue",
+      "speed": 0.94,
+      "text": "Here, Philip's courtiers watch every breath. One slip, and my bloodline ends.",
+      "phrases": [
+        "Here, Philip's courtiers watch every breath.",
+        "One slip, and my bloodline ends."
+      ],
+      "audio_src": "assets/audio/line_02.wav",
+      "duration": 4.565,
+      "mouthCues": [
+        {
+          "start": 0.0,
+          "end": 0.09,
+          "value": "B"
+        },
+        {
+          "start": 0.09,
+          "end": 0.23,
+          "value": "C"
+        },
+        {
+          "start": 0.23,
+          "end": 0.37,
+          "value": "E"
+        },
+        {
+          "start": 0.37,
+          "end": 0.44,
+          "value": "G"
+        },
+        {
+          "start": 0.44,
+          "end": 0.51,
+          "value": "C"
+        },
+        {
+          "start": 0.51,
+          "end": 0.58,
+          "value": "H"
+        },
+        {
+          "start": 0.58,
+          "end": 0.72,
+          "value": "B"
+        },
+        {
+          "start": 0.72,
+          "end": 0.93,
+          "value": "E"
+        },
+        {
+          "start": 0.93,
+          "end": 1.21,
+          "value": "B"
+        },
+        {
+          "start": 1.21,
+          "end": 1.28,
+          "value": "F"
+        },
+        {
+          "start": 1.28,
+          "end": 1.35,
+          "value": "D"
+        },
+        {
+          "start": 1.35,
+          "end": 1.42,
+          "value": "F"
+        },
+        {
+          "start": 1.42,
+          "end": 1.49,
+          "value": "B"
+        },
+        {
+          "start": 1.49,
+          "end": 1.56,
+          "value": "C"
+        },
+        {
+          "start": 1.56,
+          "end": 1.63,
+          "value": "G"
+        },
+        {
+          "start": 1.63,
+          "end": 1.7,
+          "value": "B"
+        },
+        {
+          "start": 1.7,
+          "end": 1.81,
+          "value": "A"
+        },
+        {
+          "start": 1.81,
+          "end": 1.87,
+          "value": "B"
+        },
+        {
+          "start": 1.87,
+          "end": 2.06,
+          "value": "C"
+        },
+        {
+          "start": 2.06,
+          "end": 2.2,
+          "value": "B"
+        },
+        {
+          "start": 2.2,
+          "end": 2.59,
+          "value": "X"
+        },
+        {
+          "start": 2.59,
+          "end": 2.97,
+          "value": "B"
+        },
+        {
+          "start": 2.97,
+          "end": 3.04,
+          "value": "H"
+        },
+        {
+          "start": 3.04,
+          "end": 3.11,
+          "value": "C"
+        },
+        {
+          "start": 3.11,
+          "end": 3.25,
+          "value": "B"
+        },
+        {
+          "start": 3.25,
+          "end": 3.32,
+          "value": "C"
+        },
+        {
+          "start": 3.32,
+          "end": 3.34,
+          "value": "A"
+        },
+        {
+          "start": 3.34,
+          "end": 3.42,
+          "value": "C"
+        },
+        {
+          "start": 3.42,
+          "end": 3.49,
+          "value": "A"
+        },
+        {
+          "start": 3.49,
+          "end": 3.62,
+          "value": "H"
+        },
+        {
+          "start": 3.62,
+          "end": 3.69,
+          "value": "C"
+        },
+        {
+          "start": 3.69,
+          "end": 3.76,
+          "value": "B"
+        },
+        {
+          "start": 3.76,
+          "end": 3.83,
+          "value": "H"
+        },
+        {
+          "start": 3.83,
+          "end": 3.9,
+          "value": "D"
+        },
+        {
+          "start": 3.9,
+          "end": 4.32,
+          "value": "C"
+        },
+        {
+          "start": 4.32,
+          "end": 4.53,
+          "value": "B"
+        },
+        {
+          "start": 4.53,
+          "end": 4.56,
+          "value": "X"
+        }
+      ],
+      "subtitleCues": [
+        {
+          "text": "Here, Philip's courtiers watch every breath.",
+          "start": 0.0,
+          "end": 2.395
+        },
+        {
+          "text": "One slip, and my bloodline ends.",
+          "start": 2.395,
+          "end": 4.59
+        }
+      ]
+    },
+    {
+      "id": "line_03",
+      "speaker": "king_philip_ii",
+      "display_name": "KING PHILIP II",
+      "alias": "OF MACEDON",
+      "mode": "dialogue",
+      "speed": 0.93,
+      "text": "You have an Egyptian tongue, Vespera. Who sent you to my table?",
+      "phrases": [
+        "You have an Egyptian tongue, Vespera.",
+        "Who sent you to my table?"
+      ],
+      "audio_src": "assets/audio/line_03.wav",
+      "duration": 3.582,
+      "mouthCues": [
+        {
+          "start": 0.0,
+          "end": 0.14,
+          "value": "F"
+        },
+        {
+          "start": 0.14,
+          "end": 0.21,
+          "value": "C"
+        },
+        {
+          "start": 0.21,
+          "end": 0.29,
+          "value": "A"
+        },
+        {
+          "start": 0.29,
+          "end": 0.63,
+          "value": "B"
+        },
+        {
+          "start": 0.63,
+          "end": 0.71,
+          "value": "A"
+        },
+        {
+          "start": 0.71,
+          "end": 1.01,
+          "value": "B"
+        },
+        {
+          "start": 1.01,
+          "end": 1.36,
+          "value": "E"
+        },
+        {
+          "start": 1.36,
+          "end": 1.45,
+          "value": "A"
+        },
+        {
+          "start": 1.45,
+          "end": 1.63,
+          "value": "C"
+        },
+        {
+          "start": 1.63,
+          "end": 1.76,
+          "value": "A"
+        },
+        {
+          "start": 1.76,
+          "end": 2.01,
+          "value": "B"
+        },
+        {
+          "start": 2.01,
+          "end": 2.31,
+          "value": "X"
+        },
+        {
+          "start": 2.31,
+          "end": 2.38,
+          "value": "B"
+        },
+        {
+          "start": 2.38,
+          "end": 2.45,
+          "value": "F"
+        },
+        {
+          "start": 2.45,
+          "end": 2.52,
+          "value": "B"
+        },
+        {
+          "start": 2.52,
+          "end": 2.66,
+          "value": "C"
+        },
+        {
+          "start": 2.66,
+          "end": 2.87,
+          "value": "B"
+        },
+        {
+          "start": 2.87,
+          "end": 2.95,
+          "value": "A"
+        },
+        {
+          "start": 2.95,
+          "end": 3.21,
+          "value": "C"
+        },
+        {
+          "start": 3.21,
+          "end": 3.36,
+          "value": "A"
+        },
+        {
+          "start": 3.36,
+          "end": 3.54,
+          "value": "B"
+        },
+        {
+          "start": 3.54,
+          "end": 3.58,
+          "value": "X"
+        }
+      ],
+      "subtitleCues": [
+        {
+          "text": "You have an Egyptian tongue, Vespera.",
+          "start": 0.0,
+          "end": 2.16
+        },
+        {
+          "text": "Who sent you to my table?",
+          "start": 2.16,
+          "end": 3.6
+        }
+      ]
+    },
+    {
+      "id": "line_04",
+      "speaker": "cleopatra",
+      "display_name": "CLEOPATRA VII",
+      "alias": "VESPERA",
+      "mode": "monologue",
+      "speed": 0.95,
+      "text": "He doesn't know he raised the dynasty that claims his crown.",
+      "phrases": [
+        "He doesn't know he raised the dynasty",
+        "that claims his crown."
+      ],
+      "audio_src": "assets/audio/line_04.wav",
+      "duration": 3.119,
+      "mouthCues": [
+        {
+          "start": 0.0,
+          "end": 0.08,
+          "value": "B"
+        },
+        {
+          "start": 0.08,
+          "end": 0.22,
+          "value": "C"
+        },
+        {
+          "start": 0.22,
+          "end": 0.29,
+          "value": "B"
+        },
+        {
+          "start": 0.29,
+          "end": 0.43,
+          "value": "C"
+        },
+        {
+          "start": 0.43,
+          "end": 0.57,
+          "value": "E"
+        },
+        {
+          "start": 0.57,
+          "end": 0.64,
+          "value": "F"
+        },
+        {
+          "start": 0.64,
+          "end": 0.92,
+          "value": "B"
+        },
+        {
+          "start": 0.92,
+          "end": 1.06,
+          "value": "C"
+        },
+        {
+          "start": 1.06,
+          "end": 1.34,
+          "value": "B"
+        },
+        {
+          "start": 1.34,
+          "end": 1.41,
+          "value": "C"
+        },
+        {
+          "start": 1.41,
+          "end": 2.18,
+          "value": "B"
+        },
+        {
+          "start": 2.18,
+          "end": 2.25,
+          "value": "C"
+        },
+        {
+          "start": 2.25,
+          "end": 2.74,
+          "value": "B"
+        },
+        {
+          "start": 2.74,
+          "end": 2.88,
+          "value": "C"
+        },
+        {
+          "start": 2.88,
+          "end": 2.95,
+          "value": "E"
+        },
+        {
+          "start": 2.95,
+          "end": 3.09,
+          "value": "C"
+        },
+        {
+          "start": 3.09,
+          "end": 3.11,
+          "value": "X"
+        }
+      ],
+      "subtitleCues": [
+        {
+          "text": "He doesn't know he raised the dynasty",
+          "start": 0.0,
+          "end": 1.938
+        },
+        {
+          "text": "that claims his crown.",
+          "start": 1.938,
+          "end": 3.15
+        }
+      ]
+    },
+    {
+      "id": "line_05",
+      "speaker": "cleopatra",
+      "display_name": "CLEOPATRA VII",
+      "alias": "VESPERA",
+      "mode": "dialogue",
+      "speed": 0.98,
+      "text": "Just a Macedonian exile, my King. Cleopatra never stepped foot here.",
+      "phrases": [
+        "Just a Macedonian exile, my King.",
+        "Cleopatra never stepped foot here."
+      ],
+      "audio_src": "assets/audio/line_05.wav",
+      "duration": 4.459,
+      "mouthCues": [
+        {
+          "start": 0.0,
+          "end": 0.1,
+          "value": "B"
+        },
+        {
+          "start": 0.1,
+          "end": 0.17,
+          "value": "C"
+        },
+        {
+          "start": 0.17,
+          "end": 0.31,
+          "value": "B"
+        },
+        {
+          "start": 0.31,
+          "end": 0.39,
+          "value": "A"
+        },
+        {
+          "start": 0.39,
+          "end": 0.54,
+          "value": "C"
+        },
+        {
+          "start": 0.54,
+          "end": 0.68,
+          "value": "B"
+        },
+        {
+          "start": 0.68,
+          "end": 0.75,
+          "value": "C"
+        },
+        {
+          "start": 0.75,
+          "end": 0.82,
+          "value": "E"
+        },
+        {
+          "start": 0.82,
+          "end": 0.89,
+          "value": "F"
+        },
+        {
+          "start": 0.89,
+          "end": 1.1,
+          "value": "B"
+        },
+        {
+          "start": 1.1,
+          "end": 1.24,
+          "value": "C"
+        },
+        {
+          "start": 1.24,
+          "end": 1.38,
+          "value": "B"
+        },
+        {
+          "start": 1.38,
+          "end": 1.45,
+          "value": "D"
+        },
+        {
+          "start": 1.45,
+          "end": 1.52,
+          "value": "C"
+        },
+        {
+          "start": 1.52,
+          "end": 1.66,
+          "value": "B"
+        },
+        {
+          "start": 1.66,
+          "end": 1.75,
+          "value": "A"
+        },
+        {
+          "start": 1.75,
+          "end": 1.85,
+          "value": "B"
+        },
+        {
+          "start": 1.85,
+          "end": 1.99,
+          "value": "C"
+        },
+        {
+          "start": 1.99,
+          "end": 2.27,
+          "value": "B"
+        },
+        {
+          "start": 2.27,
+          "end": 2.69,
+          "value": "X"
+        },
+        {
+          "start": 2.69,
+          "end": 2.82,
+          "value": "B"
+        },
+        {
+          "start": 2.82,
+          "end": 2.9,
+          "value": "A"
+        },
+        {
+          "start": 2.9,
+          "end": 3.04,
+          "value": "D"
+        },
+        {
+          "start": 3.04,
+          "end": 3.25,
+          "value": "B"
+        },
+        {
+          "start": 3.25,
+          "end": 3.46,
+          "value": "C"
+        },
+        {
+          "start": 3.46,
+          "end": 3.53,
+          "value": "G"
+        },
+        {
+          "start": 3.53,
+          "end": 3.95,
+          "value": "B"
+        },
+        {
+          "start": 3.95,
+          "end": 4.02,
+          "value": "G"
+        },
+        {
+          "start": 4.02,
+          "end": 4.09,
+          "value": "F"
+        },
+        {
+          "start": 4.09,
+          "end": 4.16,
+          "value": "B"
+        },
+        {
+          "start": 4.16,
+          "end": 4.23,
+          "value": "C"
+        },
+        {
+          "start": 4.23,
+          "end": 4.37,
+          "value": "E"
+        },
+        {
+          "start": 4.37,
+          "end": 4.44,
+          "value": "C"
+        },
+        {
+          "start": 4.44,
+          "end": 4.45,
+          "value": "X"
+        }
+      ],
+      "subtitleCues": [
+        {
+          "text": "Just a Macedonian exile, my King.",
+          "start": 0.0,
+          "end": 2.48
+        },
+        {
+          "text": "Cleopatra never stepped foot here.",
+          "start": 2.48,
+          "end": 4.5
+        }
+      ]
+    },
+    {
+      "id": "line_06",
+      "speaker": "cleopatra",
+      "display_name": "CLEOPATRA VII",
+      "alias": "VESPERA",
+      "mode": "monologue",
+      "speed": 0.94,
+      "text": "Let Philip drink. Tonight, history forgets his heir and learns my name.",
+      "phrases": [
+        "Let Philip drink.",
+        "Tonight, history forgets his heir and learns my name."
+      ],
+      "audio_src": "assets/audio/line_06.wav",
+      "duration": 4.279,
+      "mouthCues": [
+        {
+          "start": 0.0,
+          "end": 0.01,
+          "value": "X"
+        },
+        {
+          "start": 0.01,
+          "end": 0.08,
+          "value": "H"
+        },
+        {
+          "start": 0.08,
+          "end": 0.15,
+          "value": "C"
+        },
+        {
+          "start": 0.15,
+          "end": 0.22,
+          "value": "B"
+        },
+        {
+          "start": 0.22,
+          "end": 0.29,
+          "value": "G"
+        },
+        {
+          "start": 0.29,
+          "end": 0.36,
+          "value": "C"
+        },
+        {
+          "start": 0.36,
+          "end": 0.43,
+          "value": "H"
+        },
+        {
+          "start": 0.43,
+          "end": 0.99,
+          "value": "B"
+        },
+        {
+          "start": 0.99,
+          "end": 1.39,
+          "value": "X"
+        },
+        {
+          "start": 1.39,
+          "end": 1.48,
+          "value": "B"
+        },
+        {
+          "start": 1.48,
+          "end": 1.55,
+          "value": "C"
+        },
+        {
+          "start": 1.55,
+          "end": 1.62,
+          "value": "D"
+        },
+        {
+          "start": 1.62,
+          "end": 2.32,
+          "value": "B"
+        },
+        {
+          "start": 2.32,
+          "end": 2.39,
+          "value": "G"
+        },
+        {
+          "start": 2.39,
+          "end": 2.53,
+          "value": "C"
+        },
+        {
+          "start": 2.53,
+          "end": 2.81,
+          "value": "B"
+        },
+        {
+          "start": 2.81,
+          "end": 3.02,
+          "value": "C"
+        },
+        {
+          "start": 3.02,
+          "end": 3.58,
+          "value": "B"
+        },
+        {
+          "start": 3.58,
+          "end": 3.66,
+          "value": "A"
+        },
+        {
+          "start": 3.66,
+          "end": 3.73,
+          "value": "E"
+        },
+        {
+          "start": 3.73,
+          "end": 3.93,
+          "value": "C"
+        },
+        {
+          "start": 3.93,
+          "end": 4.07,
+          "value": "B"
+        },
+        {
+          "start": 4.07,
+          "end": 4.16,
+          "value": "A"
+        },
+        {
+          "start": 4.16,
+          "end": 4.24,
+          "value": "B"
+        },
+        {
+          "start": 4.24,
+          "end": 4.27,
+          "value": "X"
+        }
+      ],
+      "subtitleCues": [
+        {
+          "text": "Let Philip drink.",
+          "start": 0.01,
+          "end": 1.19
+        },
+        {
+          "text": "Tonight, history forgets his heir and learns my name.",
+          "start": 1.19,
+          "end": 4.3
+        }
+      ]
+    }
+  ]
+}
